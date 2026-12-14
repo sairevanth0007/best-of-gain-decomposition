@@ -49,6 +49,9 @@ data/
 figures/
   fig_*.pdf          every figure of the article and of its supplement
   src/               pgfplots sources of the four drawn figures
+supplement/
+  supplementary.pdf  the article's supplementary material (figures and tables cited with an S)
+  supplement_20261113_part*.zip   the supplement archive: data, pipeline logs, run records
 ABLATION.md          design, computation and checks of the component ablation (s81)
 run_all.sh, run_all.bat   regenerate everything, then verify
 ```
@@ -76,20 +79,27 @@ matplotlib is needed, and only for the figures.
 
 ## Getting the supplementary archive
 
-The first stage of the pipeline (`s1` to `s10`) reads the pipeline logs of the
-audited runs, which are too large for this repository. They are in the Zenodo
-record of this release ({{ZENODO_DOI}}) as three zip files:
+The supplementary material of the article is published with the data and code
+in this repository and in its Zenodo record ({{ZENODO_DOI}}). It has two
+parts, both in `supplement/`:
 
-- `supplement_20261113_part1_data.zip` (everything except the logs)
-- `supplement_20261113_part2_logs.zip` (audited runs, monitored loop, full-training jobs)
-- `supplement_20261113_part3_logs.zip` (gated-signal, v3, validation-selection,
-  frozen-generator, screening, Qwen3.5-9B and phase-B runs)
+- `supplementary.pdf`, the document with the figures and tables the article
+  cites with an S;
+- the supplement archive, three zip files that the first stage of the pipeline
+  (`s1` to `s10`) reads:
+  - `supplement_20261113_part1_data.zip` (everything except the logs)
+  - `supplement_20261113_part2_logs.zip` (audited runs, monitored loop, full-training jobs)
+  - `supplement_20261113_part3_logs.zip` (gated-signal, v3, validation-selection,
+    frozen-generator, screening, Qwen3.5-9B and phase-B runs)
+
+The zip files are published as the authors produced them. Their logs and job
+scripts keep the file paths and node names of the compute cluster the runs used.
 
 Unzip all three into the **same** folder; they produce one directory,
 `supplementary_min/`:
 
 ```bash
-for z in supplement_20261113_part*.zip; do unzip -q "$z" -d supp; done
+for z in supplement/supplement_20261113_part*.zip; do unzip -q "$z" -d supp; done
 # -> supp/supplementary_min/
 ```
 
