@@ -166,6 +166,11 @@ def main():
         _fa=load('fig_ablation_patch')
         _fa.fig_ablation(a.out,a.figures); _fa.fig_ablation_deff(a.out,a.figures)
         print('wrote fig_ablation.pdf and fig_ablation_deff.pdf to',a.figures)
+        print('\n'+'='*78)
+        # Figures S15 and S25, from the plot data shipped in data/
+        _fs=load('fig_summary_params')
+        _fs.fig_summary(a.data,a.figures); _fs.fig_params(a.data,a.figures)
+        print('wrote fig_summary.pdf and fig_params.pdf to',a.figures)
     path=a.log or os.path.join(a.out,
         'run_all_stage2_output.txt' if a.stage2 else 'run_all_output.txt')
     open(path,'w').write(buf.getvalue())

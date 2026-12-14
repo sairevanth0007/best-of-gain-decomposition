@@ -4,8 +4,8 @@ Every script in this folder reads only files that are already in the
 supplementary material of the article (no new experiment, no new run) and
 writes its numbers to `analysis/results/` and, where a figure uses them, the
 plot data to `data/`. They have no third-party dependencies beyond the Python
-standard library, except the two figure scripts (make_figures.py and
-fig_ablation_patch.py), which use matplotlib.
+standard library, except the three figure scripts (make_figures.py, fig_ablation_patch.py
+and fig_summary_params.py), which use matplotlib.
 
 The scripts come in two stages. `s1` to `s10` read the supplementary archive.
 `s11` to `s81` read only the reports and plot data that the first stage wrote

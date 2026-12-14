@@ -26,7 +26,7 @@ numbers the article states against the regenerated reports and exits non-zero
 on any disagreement.
 
 Nothing here needs a GPU. The analysis scripts use only the Python standard
-library; the two figure scripts use matplotlib.
+library; the three figure scripts use matplotlib.
 
 ---
 
@@ -137,9 +137,18 @@ one of the 21,110 numeric values in the committed reports to within 8.4e-11
 last floating-point digit. Figures are regenerated with new embedded
 timestamps, so the PDF bytes differ while the content does not.
 
-**Two figures not produced by a script.** `fig_summary.pdf` (Figure S15) and
-`fig_params.pdf` (Figure S25) ship as rendered PDFs with no source. The four
-pgfplots figures are rebuilt from `figures/src/`, from inside `figures/` because
+**Figures S15 and S25.** `fig_summary.pdf` and `fig_params.pdf` are drawn by
+`analysis/scripts/fig_summary_params.py`, which `run_all.py` calls last. Its
+plotting code is that of `make_fig_summary.py` and `make_fig_params.py` in
+`supplementary_min/scripts/article_numbers/` of the supplement, reading the
+shipped `data/` files; the values it prints equal the supplement's
+`make_fig_*_output.txt` logs. The panel (b) legend of `fig_summary.pdf` is at
+the upper right as in the article, not at the lower left where the
+supplement's script puts it. The committed PDFs were made with matplotlib
+3.10.8: with that version the script reproduces `fig_summary.pdf` pixel for
+pixel and `fig_params.pdf` up to 7 of 258,000 pixels (120 dpi) in its
+rasterized scatter; with the pinned 3.11.2 the content is the same and text
+and margins shift slightly. The four pgfplots figures are rebuilt from `figures/src/`, from inside `figures/` because
 they read `../data/`:
 
 ```bash
@@ -205,7 +214,7 @@ lists which report every script reads.
 | Figure S12 | `figures/fig_sigaudit.pdf` | `make_figures.py` (`fig_sigaudit`) | `s44_significance_audit.json` |
 | Figure S13 | `figures/fig_calib.pdf` | `make_figures.py` (`fig_calib`) | `s49_interval_calibration.json` |
 | Figure S14 | `figures/fig_recovery.pdf` | `make_figures.py` (`fig_recovery`) | `s60_instrument_recovery.json` |
-| Figure S15 | `figures/fig_summary.pdf` | no source: shipped as a rendered PDF | n/a |
+| Figure S15 | `figures/fig_summary.pdf` | `fig_summary_params.py` (`fig_summary`) | `trend_ci.dat`, `percycle50.dat`, `h_V4_*.dat` |
 | Figure S16 | `figures/fig_errors.pdf` | `make_figures.py` (`fig_errors`) | `errorblocks.dat`, `errorpooled.dat` |
 | Figure S17 | `figures/fig_yieldhump.pdf` | `make_figures.py` (`fig_yieldhump`) | `s13_yield_hump.json`, `yieldhump.dat` |
 | Figure S18 | `figures/fig_breakdown.pdf` | `make_figures.py` (`fig_breakdown`) | `s48_yardstick_breakdown.json` |
@@ -215,7 +224,7 @@ lists which report every script reads.
 | Figure S22 | `figures/fig_seqstop.pdf` | `make_figures.py` (`fig_seqstop`) | `s45_conformal_stop.json`, `seqstop.dat` |
 | Figure S23 | `figures/fig_turncov.pdf` | `make_figures.py` (`fig_turncov`) | `s64_turn_covariate.json` |
 | Figure S24 | `figures/fig_proxy.pdf` | `figures/src/fig_proxy.tex (pgfplots)` | see the source |
-| Figure S25 | `figures/fig_params.pdf` | no source: shipped as a rendered PDF | n/a |
+| Figure S25 | `figures/fig_params.pdf` | `fig_summary_params.py` (`fig_params`) | `params_full.dat`, `params_onepoch.dat` |
 | Figure S26 | `figures/fig_scoreres.pdf` | `make_figures.py` (`fig_scoreres`) | `s18_score_resolution.json`, `scoreres.dat` |
 | Figure S27 | `figures/fig_funnel.pdf` | `make_figures.py` (`fig_funnel`) | `proxy_pooled.dat`, `s31_funnel_decomposition.json`, `s32_tie_band.json` |
 | Figure S28 | `figures/fig_ordnoise.pdf` | `make_figures.py` (`fig_ordnoise`) | `s67_ordering_noise.json` |
