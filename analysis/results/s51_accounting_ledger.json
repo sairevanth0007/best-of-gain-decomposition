@@ -1,0 +1,288 @@
+{
+ "operating_points": {
+  "cycle": {
+   "n": 25,
+   "e_max": 0.6520605857410622,
+   "headroom": 0.07127135188939804
+  },
+  "run25": {
+   "n": 625,
+   "e_max": 0.6952656507519545,
+   "headroom": 0.028066286878505764
+  },
+  "run50": {
+   "n": 1250,
+   "e_max": 0.700403700612809,
+   "headroom": 0.022928237017651232,
+   "spent_share": 0.6782965888842369
+  },
+  "endpoint": 0.7233319376304602,
+  "endpoint_ci_architectures": [
+   0.6846437396913677,
+   0.8274293338091843
+  ]
+ },
+ "terms": {
+  "T1": {
+   "term": "T1 throughput",
+   "lever": "fine-tuning against the frozen generator",
+   "given": "sampling multiplier",
+   "multiplier": 1.5037040270759592,
+   "logfit": 0.011569973110876442,
+   "bounded_cycle": 0.008023550210800368,
+   "bounded_run25": 0.003149332662960025,
+   "bounded_run50": 0.002573815296569304,
+   "share_of_headroom_cycle": 0.11251992743675336,
+   "share_of_headroom_run25": 0.11203109720212533,
+   "share_of_headroom_run50": 0.11203099853435165,
+   "share_spread": 0.0007707284498178896,
+   "exceeds_headroom_run25": false,
+   "order_statistics_cycle": 0.011552838087857564,
+   "curve_cycle": 0.011569973110876442,
+   "two_route_abs": 0.0002201610999466013,
+   "two_route_rel": 0.030342689447019473,
+   "measured_directly": {
+    "qwen": {
+     "per_cycle_diff": 0.001,
+     "ci": [
+      -0.012,
+      0.014
+     ],
+     "interval_contains_zero": true,
+     "best_frozen": 0.6779,
+     "best_finetuned_lo": 0.6681,
+     "best_finetuned_hi": 0.6839,
+     "frozen_at_least_as_good": true,
+     "frozen_above_all_finetuned": false
+    },
+    "deepseek": {
+     "per_cycle_diff": -0.0276,
+     "ci": [
+      -0.062,
+      0.007
+     ],
+     "interval_contains_zero": true,
+     "best_frozen": 0.6795,
+     "best_finetuned_lo": 0.6601,
+     "best_finetuned_hi": 0.6717,
+     "frozen_at_least_as_good": true,
+     "frozen_above_all_finetuned": true
+    },
+    "intervals_containing_zero": 2
+   },
+   "per_generator_pooled": {
+    "gain": 0.011329304835327257,
+    "ci": [
+     -0.0032784250663505763,
+     0.025937034737005094
+    ],
+    "df": 2
+   }
+  },
+  "T2": {
+   "term": "T2 selection fidelity",
+   "lever": "removing the selection score's own resolution",
+   "given": "accuracy",
+   "run25_lo": 0.016695081438589665,
+   "run25_hi": 0.03203289852527058,
+   "run50_lo": 0.01769681551008273,
+   "run50_hi": 0.04405877270429703,
+   "routes": "mixture and Richardson-Lucy recovery, at sigma_e and sigma_w",
+   "logfit_priced_lo": 0.07183283821052812,
+   "logfit_priced_hi": 0.08421771058478911,
+   "logfit_inflation_lo": 4.302634789459061,
+   "logfit_inflation_hi": 2.6291005329520902,
+   "cycle_valid_lo": 0.014562767707975837,
+   "cycle_valid_hi": 0.018505343004656137,
+   "cycle_generated_lo": 0.02240592760873799,
+   "cycle_generated_hi": 0.027730277296623786,
+   "budget_converted_lo": 0.07944697431872459,
+   "budget_converted_hi": 0.05133777651288343,
+   "share_of_random_loss_avoided_lo": 0.8055009982897574,
+   "share_of_random_loss_avoided_hi": 0.8730726178005755,
+   "oracle_agreement": 0.9743350684449776,
+   "observed_agreement": 0.6390532544378699,
+   "criterion_share_of_shortfall": 0.07110448250489804,
+   "exceeds_headroom_run25": false,
+   "exceeds_headroom_run25_at_top": true,
+   "share_of_headroom_run25_lo": 0.5948446800554653,
+   "share_of_headroom_run25_hi": 1.1413301183706848,
+   "share_of_headroom_run50_lo": 0.7718349865477617,
+   "share_of_headroom_run50_hi": 1.9215944370419114,
+   "sigma_share_at_which_it_exceeds_the_headroom": 0.43483125288184493
+  },
+  "T3": [
+   {
+    "term": "T3 proposal distribution",
+    "lever": "matching the corpus's own size distribution",
+    "given": "sampling multiplier",
+    "multiplier": 1.1739444153245964,
+    "logfit": 0.004548483574539292,
+    "bounded_cycle": 0.0029509986199700577,
+    "bounded_run25": 0.001285284528242503,
+    "bounded_run50": 0.0010461283543082844,
+    "share_of_headroom_cycle": 0.041383943748246055,
+    "share_of_headroom_run25": 0.04572138015441888,
+    "share_of_headroom_run50": 0.04553504841022277,
+    "share_spread": 0.0045753233745757585,
+    "exceeds_headroom_run25": false
+   },
+   {
+    "term": "T3 proposal distribution",
+    "lever": "generating only in 10^6-10^7",
+    "given": "sampling multiplier",
+    "multiplier": 2.2824,
+    "logfit": 0.023405552651695093,
+    "bounded_cycle": 0.014974683862397198,
+    "bounded_run25": 0.006001518372415582,
+    "bounded_run50": 0.004906196460101819,
+    "share_of_headroom_cycle": 0.21000059790454983,
+    "share_of_headroom_run25": 0.2134917965473009,
+    "share_of_headroom_run50": 0.21355304289454793,
+    "share_spread": 0.003552444989998099,
+    "exceeds_headroom_run25": false
+   },
+   {
+    "term": "T3 proposal distribution",
+    "lever": "generating only in 10^6.5-10^7",
+    "given": "sampling multiplier",
+    "multiplier": 3.2624,
+    "logfit": 0.03353766341033269,
+    "bounded_cycle": 0.020589136908610306,
+    "bounded_run25": 0.008187412890015566,
+    "bounded_run50": 0.006690249965158435,
+    "share_of_headroom_cycle": 0.28873604951381204,
+    "share_of_headroom_run25": 0.291250543362148,
+    "share_of_headroom_run50": 0.29120791419654574,
+    "share_spread": 0.0025144938483359636,
+    "exceeds_headroom_run25": false
+   }
+  ],
+  "T3_no_fit": {
+   "band_cycle_no_fit": 0.016310204935030437,
+   "band_run_no_fit": 0.006970860850405991,
+   "band_5000": 0.0014766434508249882,
+   "best_band_rate": 0.1619047619047619,
+   "worst_populated_band_rate": 0.014,
+   "in_band_endpoint": 0.7433726845219173,
+   "out_band_endpoint": 0.6528880724332147
+  },
+  "T4": {
+   "term": "T4 endpoint",
+   "lever": "raising the ceiling of the proposal distribution",
+   "endpoint": 0.7233319376304602,
+   "gamma": -0.29193025062327616,
+   "gamma_ci_architectures": [
+    -0.5492854610728792,
+    -0.09965764703410895
+   ],
+   "all_variants_bounded": true,
+   "bounded_share_cluster": 0.999,
+   "headroom_cycle": 0.07127135188939804,
+   "headroom_run25": 0.028066286878505764,
+   "headroom_run50": 0.022928237017651232,
+   "spent_share_run50": 0.6782965888842369,
+   "observational_lower_bound": 0.700403700612809
+  }
+ },
+ "ledger_run25": {
+  "budget": 625,
+  "headroom": 0.028066286878505764,
+  "T1_throughput": 0.003149332662960025,
+  "T3_best_single": 0.008187412890015566,
+  "T3_best_single_lever": "generating only in 10^6.5-10^7",
+  "T3_free_lever": 0.001285284528242503,
+  "T2_resolution_lo": 0.016695081438589665,
+  "T2_resolution_hi": 0.03203289852527058,
+  "T2_logfit_priced_lo": 0.07183283821052812,
+  "T2_logfit_priced_hi": 0.08421771058478911,
+  "purchasable_sum_T1_T3": 0.011336745552975591,
+  "learner_share_of_purchasable": 0.27779865467064396,
+  "learner_share_of_headroom": 0.11203109720212533,
+  "T2_over_T1_bounded_lo": 5.301148917973667,
+  "T2_over_T1_bounded_hi": 10.171328961851618,
+  "T2_over_best_T3_lo": 2.039115611104587,
+  "T2_over_best_T3_hi": 3.9124567131986523,
+  "T3_over_T1": 2.599729455801694,
+  "T2_over_headroom_run25_lo": 0.5948446800554653,
+  "T2_over_headroom_run25_hi": 1.1413301183706848,
+  "T2_over_headroom_run50_lo": 0.7718349865477617,
+  "T2_over_headroom_run50_hi": 1.9215944370419114,
+  "sigma_share_for_T2_over_T1": 0.07986696481503276,
+  "sigma_share_for_T2_over_best_T3": 0.14198571522672487,
+  "sigma_share_for_T2_over_headroom": 0.43483125288184493,
+  "ordering": [
+   "T2 selection fidelity",
+   "T3 proposal distribution",
+   "T1 throughput"
+  ]
+ },
+ "predictions": {
+  "P1_mean_unchanged": {
+   "predicted": 0.0,
+   "measured_rho": -0.137998161745238,
+   "ci": [
+    -0.4015321377911313,
+    0.14664077077827484
+   ],
+   "holds": true
+  },
+  "P2_two_routes_agree": {
+   "order_statistics": 0.007035659130854577,
+   "budget_curve": 0.007255820230801178,
+   "abs": 0.0002201610999466013,
+   "rel": 0.030342689447019473,
+   "holds": true
+  },
+  "P3_exchange_rate": {
+   "measured": 0.018745792086322464,
+   "predicted": 0.01669941503101834,
+   "logfit": 0.02836257119977441,
+   "ratio": 0.8908353914371414,
+   "tail_improvement": 16.492758172130912,
+   "holds": true
+  },
+  "P4_constant_share": {
+   "max_share_spread": 0.0045753233745757585,
+   "holds": true
+  },
+  "P5_bounded": {
+   "bounded_share_architectures": 0.999,
+   "all_dedup_variants_bounded": true,
+   "holds": true
+  }
+ },
+ "non_additivity": {
+  "note": "levers of one mechanism cannot be stacked; across mechanisms the pair is worth less than its parts on a concave bounded curve",
+  "from_s47": {
+   "per_cycle_never_pays": true,
+   "lam_star_1250": 0.4607903063297272,
+   "lam_star_625": 0.545306533575058,
+   "one_epoch_cells": 30,
+   "cells": 50,
+   "stack_factor": 4.905684017932609,
+   "stack_sum_25": 0.028612687119410674,
+   "stack_joint_25": 0.026210529259209525,
+   "stack_share_lost_25": 0.08395429098204266,
+   "stack_sum_1250": 0.009264065261727739,
+   "stack_joint_1250": 0.008512514452045039,
+   "stack_share_lost_1250": 0.0811253794581469,
+   "reaches_1250": 0.7088703169748894,
+   "short_of_endpoint_1250": 0.014461620655570773,
+   "worst_pair_deficit": 0.0024021578602011484,
+   "headroom_share_band657_25": 0.28873604951381204,
+   "headroom_share_band657_5000": 0.2909465247062798,
+   "headroom_shares_constant": 0.0045753233745757585,
+   "headroom_share_yield": 0.11251992743675336,
+   "headroom_share_corpus": 0.041383943748246055,
+   "headroom_share_band67": 0.21000059790454983
+  }
+ },
+ "corpus_input": {
+  "free_lever_factor": 1.1739444153245964,
+  "free_lever_accuracy_run25": 0.001285284528242503,
+  "rows": 444,
+  "distinct_programs": 222,
+  "unknown_size_share": 0.4009009009009009
+ }
+}

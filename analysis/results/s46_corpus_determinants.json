@@ -1,0 +1,496 @@
+{
+ "effective_size": {
+  "rows": 444,
+  "distinct_programs": 222,
+  "presentations_per_program": [
+   2
+  ],
+  "rows_per_distinct": 2.0,
+  "example_types": {
+   "full": 222,
+   "infill": 222
+  },
+  "sources": 222,
+  "families": {
+   "fractal": 12,
+   "resnet": 428,
+   "vgg": 4
+  },
+  "family_entropy_nats": 0.17539937110126844,
+  "effective_families": 1.19172206093868,
+  "largest_family_share": 0.963963963963964
+ },
+ "dilution": {
+  "per_run": [
+   {
+    "run": "p4-deepseek-llmatic-r1",
+    "ratio_rows": 9.242298084929226,
+    "ratio_programs": 4.621149042464613,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1201
+   },
+   {
+    "run": "p4-deepseek-llmatic-r2",
+    "ratio_rows": 7.778556412053258,
+    "ratio_programs": 3.889278206026629,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1427
+   },
+   {
+    "run": "p4-deepseek-llmatic-r3",
+    "ratio_rows": 8.83054892601432,
+    "ratio_programs": 4.41527446300716,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1257
+   },
+   {
+    "run": "p4-deepseek-vanilla-r1",
+    "ratio_rows": 9.120788824979458,
+    "ratio_programs": 4.560394412489729,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1217
+   },
+   {
+    "run": "p4-mistral-llmatic-r1",
+    "ratio_rows": 5.489614243323442,
+    "ratio_programs": 2.744807121661721,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 2022
+   },
+   {
+    "run": "p4-mistral-llmatic-r2",
+    "ratio_rows": 5.654610290371879,
+    "ratio_programs": 2.8273051451859397,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1963
+   },
+   {
+    "run": "p4-mistral-llmatic-r3",
+    "ratio_rows": 7.052096569250318,
+    "ratio_programs": 3.526048284625159,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1574
+   },
+   {
+    "run": "p4-mistral-vanilla-r1",
+    "ratio_rows": 4.279105628373169,
+    "ratio_programs": 2.1395528141865845,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 2594
+   },
+   {
+    "run": "p4-qwen-llmatic-r1",
+    "ratio_rows": 6.9461827284105135,
+    "ratio_programs": 3.4730913642052568,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1598
+   },
+   {
+    "run": "p4-qwen-llmatic-r2",
+    "ratio_rows": 7.855626326963907,
+    "ratio_programs": 3.9278131634819533,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1413
+   },
+   {
+    "run": "p4-qwen-llmatic-r3",
+    "ratio_rows": 5.89171974522293,
+    "ratio_programs": 2.945859872611465,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1884
+   },
+   {
+    "run": "p4-qwen-vanilla-r1",
+    "ratio_rows": 8.591331269349846,
+    "ratio_programs": 4.295665634674923,
+    "base_presentations": 11100,
+    "base_programs": 5550.0,
+    "own_presentations": 1292
+   }
+  ],
+  "mean_ratio_rows": 7.227706587436855,
+  "mean_ratio_programs": 3.6138532937184276,
+  "factor": 2.0,
+  "caveat": "the factor applies to the base side, which the shipped corpus resolves into distinct programs; whether the generated side carries the same duplication the shipped data cannot say, and if it does the ratio is unchanged and only both counts halve"
+ },
+ "redundancy": {
+  "rows": [
+   {
+    "tokenisation": "word",
+    "shingle": 10,
+    "within_median": 0.38235294117647056,
+    "within_max": 0.8533333333333334,
+    "within_at_cap": {
+     "0.5": 58,
+     "0.7": 24,
+     "0.8": 8,
+     "0.9": 0
+    },
+    "n_distinct": 222,
+    "dev": {
+     "n": 56,
+     "median": 0.4056148026615623,
+     "max": 0.7649769585253456,
+     "at_cap": {
+      "0.5": 20,
+      "0.7": 6,
+      "0.8": 0,
+      "0.9": 0
+     },
+     "above_shipped_cap": 0,
+     "shipped_near_copy": 36
+    },
+    "test": {
+     "n": 54,
+     "median": 0.38028169014084506,
+     "max": 0.7333333333333333,
+     "at_cap": {
+      "0.5": 10,
+      "0.7": 2,
+      "0.8": 0,
+      "0.9": 0
+     },
+     "above_shipped_cap": 0,
+     "shipped_near_copy": 26
+    },
+    "cross_minus_within_median": 0.02326186148509174,
+    "within_max_exceeds_cross": true
+   },
+   {
+    "tokenisation": "ident",
+    "shingle": 10,
+    "within_median": 0.6375404530744336,
+    "within_max": 0.9578059071729957,
+    "within_at_cap": {
+     "0.5": 188,
+     "0.7": 79,
+     "0.8": 45,
+     "0.9": 9
+    },
+    "n_distinct": 222,
+    "dev": {
+     "n": 56,
+     "median": 0.6815256104277585,
+     "max": 0.9177489177489178,
+     "at_cap": {
+      "0.5": 48,
+      "0.7": 26,
+      "0.8": 16,
+      "0.9": 2
+     },
+     "above_shipped_cap": 16,
+     "shipped_near_copy": 36
+    },
+    "test": {
+     "n": 54,
+     "median": 0.6327212020033389,
+     "max": 0.8998589562764457,
+     "at_cap": {
+      "0.5": 44,
+      "0.7": 20,
+      "0.8": 4,
+      "0.9": 0
+     },
+     "above_shipped_cap": 4,
+     "shipped_near_copy": 26
+    },
+    "cross_minus_within_median": 0.043985157353324866,
+    "within_max_exceeds_cross": true
+   },
+   {
+    "tokenisation": "ident",
+    "shingle": 20,
+    "within_median": 0.482979527899314,
+    "within_max": 0.9041095890410958,
+    "within_at_cap": {
+     "0.5": 100,
+     "0.7": 39,
+     "0.8": 15,
+     "0.9": 2
+    },
+    "n_distinct": 222,
+    "dev": {
+     "n": 56,
+     "median": 0.5081230816914262,
+     "max": 0.8563758389261745,
+     "at_cap": {
+      "0.5": 32,
+      "0.7": 12,
+      "0.8": 6,
+      "0.9": 0
+     },
+     "above_shipped_cap": 6,
+     "shipped_near_copy": 36
+    },
+    "test": {
+     "n": 54,
+     "median": 0.4776470588235294,
+     "max": 0.8249027237354085,
+     "at_cap": {
+      "0.5": 24,
+      "0.7": 2,
+      "0.8": 2,
+      "0.9": 0
+     },
+     "above_shipped_cap": 2,
+     "shipped_near_copy": 26
+    },
+    "cross_minus_within_median": 0.025143553792112194,
+    "within_max_exceeds_cross": true
+   },
+   {
+    "tokenisation": "char",
+    "shingle": 40,
+    "within_median": 0.5387431360585723,
+    "within_max": 0.9336188436830836,
+    "within_at_cap": {
+     "0.5": 143,
+     "0.7": 52,
+     "0.8": 23,
+     "0.9": 6
+    },
+    "n_distinct": 222,
+    "dev": {
+     "n": 56,
+     "median": 0.5986141953887743,
+     "max": 0.872852233676976,
+     "at_cap": {
+      "0.5": 36,
+      "0.7": 18,
+      "0.8": 8,
+      "0.9": 0
+     },
+     "above_shipped_cap": 8,
+     "shipped_near_copy": 36
+    },
+    "test": {
+     "n": 54,
+     "median": 0.543335325762104,
+     "max": 0.8541468064823642,
+     "at_cap": {
+      "0.5": 38,
+      "0.7": 4,
+      "0.8": 2,
+      "0.9": 0
+     },
+     "above_shipped_cap": 2,
+     "shipped_near_copy": 26
+    },
+    "cross_minus_within_median": 0.05987105933020198,
+    "within_max_exceeds_cross": true
+   },
+   {
+    "tokenisation": "line",
+    "shingle": 3,
+    "within_median": 0.4693366708385482,
+    "within_max": 0.8717948717948718,
+    "within_at_cap": {
+     "0.5": 90,
+     "0.7": 23,
+     "0.8": 4,
+     "0.9": 0
+    },
+    "n_distinct": 222,
+    "dev": {
+     "n": 56,
+     "median": 0.5136363636363637,
+     "max": 0.75,
+     "at_cap": {
+      "0.5": 30,
+      "0.7": 6,
+      "0.8": 0,
+      "0.9": 0
+     },
+     "above_shipped_cap": 0,
+     "shipped_near_copy": 36
+    },
+    "test": {
+     "n": 54,
+     "median": 0.46296296296296297,
+     "max": 0.7164179104477612,
+     "at_cap": {
+      "0.5": 22,
+      "0.7": 2,
+      "0.8": 0,
+      "0.9": 0
+     },
+     "above_shipped_cap": 0,
+     "shipped_near_copy": 26
+    },
+    "cross_minus_within_median": 0.04429969279781548,
+    "within_max_exceeds_cross": true
+   }
+  ],
+  "metrics": 5,
+  "metrics_with_within_max_higher": 5,
+  "max_cross_minus_within": 0.05987105933020198,
+  "dev_above_cap_range": [
+   0,
+   16
+  ],
+  "test_above_cap_range": [
+   0,
+   4
+  ],
+  "shipped_dev": 36,
+  "shipped_test": 26,
+  "reading": "the cap of 0.8 selects more near-copies than any tokenisation tried here finds, so the screened subsets are conservative under every one of them, and the memorisation rise measured on them is if anything understated"
+ },
+ "size_prior": {
+  "n_rows": 444,
+  "unknown_size": 178,
+  "unknown_share": 0.4009009009009009,
+  "known": 266,
+  "bands": [
+   {
+    "band": 3.5,
+    "corpus_n": 4,
+    "corpus_share": 0.015037593984962405,
+    "gen_share": 0.001697775399748935,
+    "rate": 0.0,
+    "gen_n": 4,
+    "shift": -0.01333981858521347
+   },
+   {
+    "band": 4.0,
+    "corpus_n": 8,
+    "corpus_share": 0.03007518796992481,
+    "gen_share": 0.03871956866215298,
+    "rate": 0.0,
+    "gen_n": 91,
+    "shift": 0.00864438069222817
+   },
+   {
+    "band": 4.5,
+    "corpus_n": 30,
+    "corpus_share": 0.11278195488721804,
+    "gen_share": 0.14553536517605417,
+    "rate": 0.0,
+    "gen_n": 342,
+    "shift": 0.03275341028883613
+   },
+   {
+    "band": 5.0,
+    "corpus_n": 22,
+    "corpus_share": 0.08270676691729323,
+    "gen_share": 0.07063774617743296,
+    "rate": 0.0,
+    "gen_n": 166,
+    "shift": -0.01206902073986027
+   },
+   {
+    "band": 5.5,
+    "corpus_n": 70,
+    "corpus_share": 0.2631578947368421,
+    "gen_share": 0.32596258720391824,
+    "rate": 0.01436,
+    "gen_n": 766,
+    "shift": 0.06280469246707615
+   },
+   {
+    "band": 6.0,
+    "corpus_n": 66,
+    "corpus_share": 0.24812030075187969,
+    "gen_share": 0.2604284567736093,
+    "rate": 0.08824,
+    "gen_n": 612,
+    "shift": 0.012308156021729633
+   },
+   {
+    "band": 6.5,
+    "corpus_n": 50,
+    "corpus_share": 0.18796992481203006,
+    "gen_share": 0.1340419401971477,
+    "rate": 0.1619,
+    "gen_n": 315,
+    "shift": -0.05392798461488235
+   },
+   {
+    "band": 7.0,
+    "corpus_n": 16,
+    "corpus_share": 0.06015037593984962,
+    "gen_share": 0.022976560409935586,
+    "rate": 0.05556,
+    "gen_n": 54,
+    "shift": -0.037173815529914035
+   }
+  ],
+  "hit_quantile": 0.95,
+  "rate_generated": 0.050638997592245785,
+  "rate_corpus_matched": 0.059447368421052624,
+  "factor": 1.1739444153245964,
+  "worth_logfit": 0.004548483574539292,
+  "worth_bounded": 0.0013584206343321137,
+  "worth_bounded_curve": [
+   {
+    "n": 25,
+    "e_max": 0.6520021513916562,
+    "e_max_lever": 0.6549488874934594,
+    "gain": 0.0029467361018031824
+   },
+   {
+    "n": 125,
+    "e_max": 0.6789008802411797,
+    "e_max_lever": 0.6811016042534832,
+    "gain": 0.0022007240123035343
+   },
+   {
+    "n": 625,
+    "e_max": 0.6970886294173174,
+    "e_max_lever": 0.6984470500516495,
+    "gain": 0.0013584206343321137
+   },
+   {
+    "n": 1250,
+    "e_max": 0.7023737393021646,
+    "e_max_lever": 0.7034060025093947,
+    "gain": 0.0010322632072300442
+   },
+   {
+    "n": 5000,
+    "e_max": 0.70946940038832,
+    "e_max_lever": 0.7099382215525555,
+    "gain": 0.0004688211642355222
+   }
+  ],
+  "worth_bounded_25": 0.0029467361018031824,
+  "operating_n": 625,
+  "e_max_at_operating": 0.6970886294173174,
+  "band_into": 5.5,
+  "band_into_shift": 0.06280469246707615,
+  "band_into_rate": 0.01436,
+  "band_out_of": 6.5,
+  "band_out_of_shift": -0.05392798461488235,
+  "band_out_of_rate": 0.1619,
+  "yardstick": 0.0116,
+  "caveat": "the per-band rates are quantiles of the same pool, so they are in-sample, and where the shift between the corpus and the output arises -- pretraining, prompt or fine-tuning -- the shipped data cannot say"
+ },
+ "headline": {
+  "rows": 444,
+  "distinct_programs": 222,
+  "effective_families": 1.19172206093868,
+  "largest_family_share": 0.963963963963964,
+  "mean_ratio_rows": 7.227706587436855,
+  "mean_ratio_programs": 3.6138532937184276,
+  "metrics": 5,
+  "metrics_with_within_max_higher": 5,
+  "dev_above_cap_max": 16,
+  "shipped_dev": 36,
+  "unknown_share": 0.4009009009009009,
+  "corpus_factor": 1.1739444153245964,
+  "corpus_worth_logfit": 0.004548483574539292,
+  "corpus_worth_bounded": 0.0013584206343321137,
+  "corpus_worth_bounded_25": 0.0029467361018031824
+ }
+}

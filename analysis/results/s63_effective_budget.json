@@ -1,0 +1,361 @@
+{
+ "pool": {
+  "n": 2418,
+  "distinct": 575,
+  "candidates_per_key": 4.205217391304348
+ },
+ "budgets": [
+  {
+   "nominal": 25,
+   "effective": 21.514844696694468,
+   "ratio": 0.8605937878677787,
+   "effective_with_replacement": 21.42098151149643,
+   "e_max_nominal": 0.6520021513916562,
+   "e_max_effective": 0.6488890642097309,
+   "cost": 0.003113087181925267,
+   "e_max_arch_at_nominal": 0.6631442188878381,
+   "e_max_arch_at_effective": 0.6603276619720564
+  },
+  {
+   "nominal": 125,
+   "effective": 80.96919375714947,
+   "ratio": 0.6477535500571957,
+   "effective_with_replacement": 79.39185293072448,
+   "e_max_nominal": 0.6789008802411797,
+   "e_max_effective": 0.6725912727485043,
+   "cost": 0.006309607492675395,
+   "e_max_arch_at_nominal": 0.6863785630309298,
+   "e_max_arch_at_effective": 0.6808897221102492
+  },
+  {
+   "nominal": 625,
+   "effective": 251.18572609175163,
+   "ratio": 0.4018971617468026,
+   "effective_with_replacement": 231.50043608331111,
+   "e_max_nominal": 0.6970886294173174,
+   "e_max_effective": 0.6877854077664992,
+   "cost": 0.009303221650818205,
+   "e_max_arch_at_nominal": 0.7048676256837902,
+   "e_max_arch_at_effective": 0.6949352767899769
+  },
+  {
+   "nominal": 1250,
+   "effective": 387.1673428305237,
+   "ratio": 0.30973387426441895,
+   "effective_with_replacement": 332.6537594984863,
+   "e_max_nominal": 0.7023737393021647,
+   "e_max_effective": 0.6925331761659986,
+   "cost": 0.009840563136166103,
+   "e_max_arch_at_nominal": 0.7093248254238732,
+   "e_max_arch_at_effective": 0.700017829352104
+  },
+  {
+   "nominal": 2418,
+   "effective": 575.0,
+   "ratio": 0.23779983457402812,
+   "effective_with_replacement": 437.34394541499694,
+   "e_max_nominal": 0.7062893961228749,
+   "e_max_effective": 0.6963502006612635,
+   "cost": 0.009939195461611372,
+   "e_max_arch_at_nominal": 0.7107996460642542,
+   "e_max_arch_at_effective": 0.7041109032967654
+  },
+  {
+   "nominal": 5000,
+   "effective": 861.8163403088288,
+   "ratio": 0.17236326806176575,
+   "effective_with_replacement": 530.7215935531935,
+   "e_max_nominal": 0.70946940038832,
+   "e_max_effective": 0.6997198267257368,
+   "cost": 0.00974957366258311,
+   "e_max_arch_at_nominal": 0.7109977912080865,
+   "e_max_arch_at_effective": 0.7073536274581288
+  }
+ ],
+ "dedup_lever": [
+  {
+   "budget": 25,
+   "effective": 21.514844696694468,
+   "multiplier": 1.1619884016100284,
+   "gain_candidate_curve": 0.003113087181925267,
+   "gain_architecture_curve": 0.002816556915781754
+  },
+  {
+   "budget": 625,
+   "effective": 251.18572609175163,
+   "multiplier": 2.4881987114654107,
+   "gain_candidate_curve": 0.009303221650818205,
+   "gain_architecture_curve": 0.009932348893813336
+  },
+  {
+   "budget": 1250,
+   "effective": 387.1673428305237,
+   "multiplier": 3.228578089415892,
+   "gain_candidate_curve": 0.009840563136166103,
+   "gain_architecture_curve": 0.009306996071769214
+  }
+ ],
+ "repriced": {
+  "25": {
+   "rows": [
+    {
+     "row": "T1_throughput",
+     "label": "fine-tuning against the frozen generator",
+     "multiplier": 1.5037,
+     "nominal": 0.00782564347515935,
+     "effective": 0.0070996905219344875,
+     "retained": 0.9072340880939405
+    },
+    {
+     "row": "T3_corpus",
+     "label": "matching the corpus's own size distribution",
+     "multiplier": 1.1739,
+     "nominal": 0.0031780270305600267,
+     "effective": 0.0029048100848492187,
+     "retained": 0.914029382669328
+    },
+    {
+     "row": "T3_band67",
+     "label": "restricting generation to 1e6-1e7",
+     "multiplier": 2.28,
+     "nominal": 0.01502764339048912,
+     "effective": 0.013481566572274062,
+     "retained": 0.8971178129503953
+    },
+    {
+     "row": "T3_band657",
+     "label": "restricting generation to 1e6.5-1e7",
+     "multiplier": 3.26,
+     "nominal": 0.02068861925714227,
+     "effective": 0.018400357536434875,
+     "retained": 0.8893951455983499
+    }
+   ],
+   "retained_min": 0.8893951455983499,
+   "retained_max": 0.914029382669328,
+   "retained_span": 0.024634237070978116,
+   "ordering_unchanged": true
+  },
+  "625": {
+   "rows": [
+    {
+     "row": "T1_throughput",
+     "label": "fine-tuning against the frozen generator",
+     "multiplier": 1.5037,
+     "nominal": 0.00328476172228076,
+     "effective": 0.002894420419287891,
+     "retained": 0.881166021771029
+    },
+    {
+     "row": "T3_corpus",
+     "label": "matching the corpus's own size distribution",
+     "multiplier": 1.1739,
+     "nominal": 0.0013549345223441422,
+     "effective": 0.0011739615685306681,
+     "retained": 0.8664341701912084
+    },
+    {
+     "row": "T3_band67",
+     "label": "restricting generation to 1e6-1e7",
+     "multiplier": 2.28,
+     "nominal": 0.00613440089759365,
+     "effective": 0.005556129686260736,
+     "retained": 0.9057330583725374
+    },
+    {
+     "row": "T3_band657",
+     "label": "restricting generation to 1e6.5-1e7",
+     "multiplier": 3.26,
+     "nominal": 0.008266675533414536,
+     "effective": 0.007633693635571648,
+     "retained": 0.923429691260492
+    }
+   ],
+   "retained_min": 0.8664341701912084,
+   "retained_max": 0.923429691260492,
+   "retained_span": 0.05699552106928363,
+   "ordering_unchanged": true
+  }
+ },
+ "p4_on_corrected_curve": {
+  "rows": [
+   {
+    "nominal": 25,
+    "effective": 21.514844696694468,
+    "headroom": 0.060628412416269484,
+    "levers": {
+     "T1_throughput": {
+      "gain": 0.0070996905219344875,
+      "share": 0.1171017059326677
+     },
+     "T3_corpus": {
+      "gain": 0.0029048100848492187,
+      "share": 0.047911696333148915
+     },
+     "T3_band67": {
+      "gain": 0.013481566572274062,
+      "share": 0.22236383957591996
+     },
+     "T3_band657": {
+      "gain": 0.018400357536434875,
+      "share": 0.3034939692977543
+     }
+    }
+   },
+   {
+    "nominal": 125,
+    "effective": 80.96919375714947,
+    "headroom": 0.03692620387749612,
+    "levers": {
+     "T1_throughput": {
+      "gain": 0.0045244321925417275,
+      "share": 0.12252632866220632
+     },
+     "T3_corpus": {
+      "gain": 0.0018380615344958384,
+      "share": 0.04977661772636221
+     },
+     "T3_band67": {
+      "gain": 0.008640830898531293,
+      "share": 0.2340026862007676
+     },
+     "T3_band657": {
+      "gain": 0.011804277722866519,
+      "share": 0.3196721158239713
+     }
+    }
+   },
+   {
+    "nominal": 625,
+    "effective": 251.18572609175163,
+    "headroom": 0.021732068859501186,
+    "levers": {
+     "T1_throughput": {
+      "gain": 0.002894420419287891,
+      "share": 0.13318660261940318
+     },
+     "T3_corpus": {
+      "gain": 0.0011739615685306681,
+      "share": 0.05401977953044338
+     },
+     "T3_band67": {
+      "gain": 0.005556129686260736,
+      "share": 0.2556650138641363
+     },
+     "T3_band657": {
+      "gain": 0.007633693635571648,
+      "share": 0.3512640091895449
+     }
+    }
+   },
+   {
+    "nominal": 1250,
+    "effective": 387.1673428305237,
+    "headroom": 0.016984300460001767,
+    "levers": {
+     "T1_throughput": {
+      "gain": 0.0024331816312502808,
+      "share": 0.14326063278145915
+     },
+     "T3_corpus": {
+      "gain": 0.0009855943952749024,
+      "share": 0.05802973149209113
+     },
+     "T3_band67": {
+      "gain": 0.004670283355236782,
+      "share": 0.27497649174514754
+     },
+     "T3_band657": {
+      "gain": 0.006352117152567116,
+      "share": 0.3739993394209216
+     }
+    }
+   },
+   {
+    "nominal": 2418,
+    "effective": 575.0,
+    "headroom": 0.01316727596473688,
+    "levers": {
+     "T1_throughput": {
+      "gain": 0.002027809985472695,
+      "share": 0.1540037583250589
+     },
+     "T3_corpus": {
+      "gain": 0.000832791195774063,
+      "share": 0.06324703742857299
+     },
+     "T3_band67": {
+      "gain": 0.003731770124086764,
+      "share": 0.2834124639052733
+     },
+     "T3_band657": {
+      "gain": 0.004845241023128666,
+      "share": 0.36797596071538613
+     }
+    }
+   },
+   {
+    "nominal": 5000,
+    "effective": 861.8163403088288,
+    "headroom": 0.00979764990026355,
+    "levers": {
+     "T1_throughput": {
+      "gain": 0.0013478405228243284,
+      "share": 0.1375677368088109
+     },
+     "T3_corpus": {
+      "gain": 0.0005815899451330209,
+      "share": 0.05936014769392572
+     },
+     "T3_band67": {
+      "gain": 0.0022678895065308957,
+      "share": 0.2314728051744216
+     },
+     "T3_band657": {
+      "gain": 0.0027130720042222167,
+      "share": 0.2769104868861702
+     }
+    }
+   }
+  ],
+  "share_spans": {
+   "T1_throughput": {
+    "lo": 0.1171017059326677,
+    "hi": 0.1540037583250589,
+    "span": 0.036902052392391194
+   },
+   "T3_corpus": {
+    "lo": 0.047911696333148915,
+    "hi": 0.06324703742857299,
+    "span": 0.015335341095424074
+   },
+   "T3_band67": {
+    "lo": 0.22236383957591996,
+    "hi": 0.2834124639052733,
+    "span": 0.061048624329353346
+   },
+   "T3_band657": {
+    "lo": 0.2769104868861702,
+    "hi": 0.3739993394209216,
+    "span": 0.09708885253475141
+   }
+  },
+  "ceiling": 0.7095174766260004
+ },
+ "headline": {
+  "nominal": 625,
+  "effective": 251.18572609175163,
+  "ratio": 0.4018971617468026,
+  "dedup_gain": 0.009303221650818205,
+  "dedup_multiplier": 2.4881987114654107,
+  "retained_span": 0.05699552106928363,
+  "retained_min": 0.8664341701912084,
+  "retained_max": 0.923429691260492,
+  "ordering_unchanged": true,
+  "finetuning_run25": 0.003149332662960025,
+  "dedup_over_finetuning": 2.9540295187724643,
+  "dedup_share_of_gpd_headroom": 0.3314731902759452,
+  "t3_best_single": 0.008187412890015566,
+  "dedup_over_best_proposal_lever": 1.1362834360245044
+ }
+}

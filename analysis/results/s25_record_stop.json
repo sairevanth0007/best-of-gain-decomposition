@@ -1,0 +1,1059 @@
+{
+ "patience": [
+  {
+   "k": 3,
+   "mean_forgone": 0.026150000000000007,
+   "max_forgone": 0.07399999999999995,
+   "zero_cost_runs": 2,
+   "mean_cycles": 6.5,
+   "mean_saved_share": 0.87,
+   "mean_saved": 1087.5,
+   "runs": [
+    {
+     "run": "Qwen V",
+     "stop": 7,
+     "forgone": 0.006099999999999994,
+     "saved": 1075,
+     "last_record": 4
+    },
+    {
+     "run": "Qwen L",
+     "stop": 8,
+     "forgone": 0.0,
+     "saved": 1050,
+     "last_record": 5
+    },
+    {
+     "run": "DeepSeek V",
+     "stop": 4,
+     "forgone": 0.07399999999999995,
+     "saved": 1150,
+     "last_record": 1
+    },
+    {
+     "run": "DeepSeek L",
+     "stop": 8,
+     "forgone": 0.056400000000000006,
+     "saved": 1050,
+     "last_record": 5
+    },
+    {
+     "run": "Mistral V",
+     "stop": 7,
+     "forgone": 0.0,
+     "saved": 1075,
+     "last_record": 4
+    },
+    {
+     "run": "Mistral L",
+     "stop": 5,
+     "forgone": 0.020400000000000085,
+     "saved": 1125,
+     "last_record": 2
+    }
+   ]
+  },
+  {
+   "k": 5,
+   "mean_forgone": 0.012800000000000014,
+   "max_forgone": 0.056400000000000006,
+   "zero_cost_runs": 4,
+   "mean_cycles": 10.0,
+   "mean_saved_share": 0.8,
+   "mean_saved": 1000.0,
+   "runs": [
+    {
+     "run": "Qwen V",
+     "stop": 13,
+     "forgone": 0.0,
+     "saved": 925,
+     "last_record": 8
+    },
+    {
+     "run": "Qwen L",
+     "stop": 10,
+     "forgone": 0.0,
+     "saved": 1000,
+     "last_record": 5
+    },
+    {
+     "run": "DeepSeek V",
+     "stop": 11,
+     "forgone": 0.0,
+     "saved": 975,
+     "last_record": 6
+    },
+    {
+     "run": "DeepSeek L",
+     "stop": 10,
+     "forgone": 0.056400000000000006,
+     "saved": 1000,
+     "last_record": 5
+    },
+    {
+     "run": "Mistral V",
+     "stop": 9,
+     "forgone": 0.0,
+     "saved": 1025,
+     "last_record": 4
+    },
+    {
+     "run": "Mistral L",
+     "stop": 7,
+     "forgone": 0.020400000000000085,
+     "saved": 1075,
+     "last_record": 2
+    }
+   ]
+  },
+  {
+   "k": 8,
+   "mean_forgone": 0.012800000000000014,
+   "max_forgone": 0.056400000000000006,
+   "zero_cost_runs": 4,
+   "mean_cycles": 13.0,
+   "mean_saved_share": 0.74,
+   "mean_saved": 925.0,
+   "runs": [
+    {
+     "run": "Qwen V",
+     "stop": 16,
+     "forgone": 0.0,
+     "saved": 850,
+     "last_record": 8
+    },
+    {
+     "run": "Qwen L",
+     "stop": 13,
+     "forgone": 0.0,
+     "saved": 925,
+     "last_record": 5
+    },
+    {
+     "run": "DeepSeek V",
+     "stop": 14,
+     "forgone": 0.0,
+     "saved": 900,
+     "last_record": 6
+    },
+    {
+     "run": "DeepSeek L",
+     "stop": 13,
+     "forgone": 0.056400000000000006,
+     "saved": 925,
+     "last_record": 5
+    },
+    {
+     "run": "Mistral V",
+     "stop": 12,
+     "forgone": 0.0,
+     "saved": 950,
+     "last_record": 4
+    },
+    {
+     "run": "Mistral L",
+     "stop": 10,
+     "forgone": 0.020400000000000085,
+     "saved": 1000,
+     "last_record": 2
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "mean_forgone": 0.011983333333333346,
+   "max_forgone": 0.056400000000000006,
+   "zero_cost_runs": 4,
+   "mean_cycles": 16.5,
+   "mean_saved_share": 0.6699999999999999,
+   "mean_saved": 837.5,
+   "runs": [
+    {
+     "run": "Qwen V",
+     "stop": 18,
+     "forgone": 0.0,
+     "saved": 800,
+     "last_record": 8
+    },
+    {
+     "run": "Qwen L",
+     "stop": 15,
+     "forgone": 0.0,
+     "saved": 875,
+     "last_record": 5
+    },
+    {
+     "run": "DeepSeek V",
+     "stop": 16,
+     "forgone": 0.0,
+     "saved": 850,
+     "last_record": 6
+    },
+    {
+     "run": "DeepSeek L",
+     "stop": 15,
+     "forgone": 0.056400000000000006,
+     "saved": 875,
+     "last_record": 5
+    },
+    {
+     "run": "Mistral V",
+     "stop": 14,
+     "forgone": 0.0,
+     "saved": 900,
+     "last_record": 4
+    },
+    {
+     "run": "Mistral L",
+     "stop": 21,
+     "forgone": 0.01550000000000007,
+     "saved": 725,
+     "last_record": 11
+    }
+   ]
+  },
+  {
+   "k": 12,
+   "mean_forgone": 0.011983333333333346,
+   "max_forgone": 0.056400000000000006,
+   "zero_cost_runs": 4,
+   "mean_cycles": 18.5,
+   "mean_saved_share": 0.63,
+   "mean_saved": 787.5,
+   "runs": [
+    {
+     "run": "Qwen V",
+     "stop": 20,
+     "forgone": 0.0,
+     "saved": 750,
+     "last_record": 8
+    },
+    {
+     "run": "Qwen L",
+     "stop": 17,
+     "forgone": 0.0,
+     "saved": 825,
+     "last_record": 5
+    },
+    {
+     "run": "DeepSeek V",
+     "stop": 18,
+     "forgone": 0.0,
+     "saved": 800,
+     "last_record": 6
+    },
+    {
+     "run": "DeepSeek L",
+     "stop": 17,
+     "forgone": 0.056400000000000006,
+     "saved": 825,
+     "last_record": 5
+    },
+    {
+     "run": "Mistral V",
+     "stop": 16,
+     "forgone": 0.0,
+     "saved": 850,
+     "last_record": 4
+    },
+    {
+     "run": "Mistral L",
+     "stop": 23,
+     "forgone": 0.01550000000000007,
+     "saved": 675,
+     "last_record": 11
+    }
+   ]
+  },
+  {
+   "k": 15,
+   "mean_forgone": 0.011983333333333346,
+   "max_forgone": 0.056400000000000006,
+   "zero_cost_runs": 4,
+   "mean_cycles": 21.5,
+   "mean_saved_share": 0.5700000000000001,
+   "mean_saved": 712.5,
+   "runs": [
+    {
+     "run": "Qwen V",
+     "stop": 23,
+     "forgone": 0.0,
+     "saved": 675,
+     "last_record": 8
+    },
+    {
+     "run": "Qwen L",
+     "stop": 20,
+     "forgone": 0.0,
+     "saved": 750,
+     "last_record": 5
+    },
+    {
+     "run": "DeepSeek V",
+     "stop": 21,
+     "forgone": 0.0,
+     "saved": 725,
+     "last_record": 6
+    },
+    {
+     "run": "DeepSeek L",
+     "stop": 20,
+     "forgone": 0.056400000000000006,
+     "saved": 750,
+     "last_record": 5
+    },
+    {
+     "run": "Mistral V",
+     "stop": 19,
+     "forgone": 0.0,
+     "saved": 775,
+     "last_record": 4
+    },
+    {
+     "run": "Mistral L",
+     "stop": 26,
+     "forgone": 0.01550000000000007,
+     "saved": 600,
+     "last_record": 11
+    }
+   ]
+  },
+  {
+   "k": 20,
+   "mean_forgone": 0.0,
+   "max_forgone": 0.0,
+   "zero_cost_runs": 6,
+   "mean_cycles": 33.833333333333336,
+   "mean_saved_share": 0.32333333333333325,
+   "mean_saved": 404.1666666666667,
+   "runs": [
+    {
+     "run": "Qwen V",
+     "stop": 28,
+     "forgone": 0.0,
+     "saved": 550,
+     "last_record": 8
+    },
+    {
+     "run": "Qwen L",
+     "stop": 25,
+     "forgone": 0.0,
+     "saved": 625,
+     "last_record": 5
+    },
+    {
+     "run": "DeepSeek V",
+     "stop": 26,
+     "forgone": 0.0,
+     "saved": 600,
+     "last_record": 6
+    },
+    {
+     "run": "DeepSeek L",
+     "stop": 50,
+     "forgone": 0.0,
+     "saved": 0,
+     "last_record": 40
+    },
+    {
+     "run": "Mistral V",
+     "stop": 24,
+     "forgone": 0.0,
+     "saved": 650,
+     "last_record": 4
+    },
+    {
+     "run": "Mistral L",
+     "stop": 50,
+     "forgone": 0.0,
+     "saved": 0,
+     "last_record": 31
+    }
+   ]
+  },
+  {
+   "k": 25,
+   "mean_forgone": 0.0,
+   "max_forgone": 0.0,
+   "zero_cost_runs": 6,
+   "mean_cycles": 37.166666666666664,
+   "mean_saved_share": 0.2566666666666667,
+   "mean_saved": 320.8333333333333,
+   "runs": [
+    {
+     "run": "Qwen V",
+     "stop": 33,
+     "forgone": 0.0,
+     "saved": 425,
+     "last_record": 8
+    },
+    {
+     "run": "Qwen L",
+     "stop": 30,
+     "forgone": 0.0,
+     "saved": 500,
+     "last_record": 5
+    },
+    {
+     "run": "DeepSeek V",
+     "stop": 31,
+     "forgone": 0.0,
+     "saved": 475,
+     "last_record": 6
+    },
+    {
+     "run": "DeepSeek L",
+     "stop": 50,
+     "forgone": 0.0,
+     "saved": 0,
+     "last_record": 40
+    },
+    {
+     "run": "Mistral V",
+     "stop": 29,
+     "forgone": 0.0,
+     "saved": 525,
+     "last_record": 4
+    },
+    {
+     "run": "Mistral L",
+     "stop": 50,
+     "forgone": 0.0,
+     "saved": 0,
+     "last_record": 31
+    }
+   ]
+  }
+ ],
+ "per_run": [
+  {
+   "run": "p4-qwen-vanilla-r1",
+   "horizon": 25,
+   "records": 4,
+   "last_record": 8,
+   "fire_3": 7,
+   "further_record_prob_3": 0.72,
+   "fire_5": 13,
+   "further_record_prob_5": 0.48,
+   "fire_8": 16,
+   "further_record_prob_8": 0.36,
+   "fire_10": 18,
+   "further_record_prob_10": 0.28,
+   "fire_12": 20,
+   "further_record_prob_12": 0.2,
+   "fire_15": 23,
+   "further_record_prob_15": 0.08,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-qwen-llmatic-r1",
+   "horizon": 25,
+   "records": 5,
+   "last_record": 5,
+   "fire_3": 8,
+   "further_record_prob_3": 0.68,
+   "fire_5": 10,
+   "further_record_prob_5": 0.6,
+   "fire_8": 13,
+   "further_record_prob_8": 0.48,
+   "fire_10": 15,
+   "further_record_prob_10": 0.4,
+   "fire_12": 17,
+   "further_record_prob_12": 0.32,
+   "fire_15": 20,
+   "further_record_prob_15": 0.2,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-qwen-llmatic-r2",
+   "horizon": 25,
+   "records": 3,
+   "last_record": 5,
+   "fire_3": 8,
+   "further_record_prob_3": 0.68,
+   "fire_5": 10,
+   "further_record_prob_5": 0.6,
+   "fire_8": 13,
+   "further_record_prob_8": 0.48,
+   "fire_10": 15,
+   "further_record_prob_10": 0.4,
+   "fire_12": 17,
+   "further_record_prob_12": 0.32,
+   "fire_15": 20,
+   "further_record_prob_15": 0.2,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-qwen-llmatic-r3",
+   "horizon": 25,
+   "records": 6,
+   "last_record": 25,
+   "fire_3": 7,
+   "further_record_prob_3": 0.72,
+   "fire_5": 9,
+   "further_record_prob_5": 0.64,
+   "fire_8": 12,
+   "further_record_prob_8": 0.52,
+   "fire_10": 14,
+   "further_record_prob_10": 0.44,
+   "fire_12": 25,
+   "further_record_prob_12": 0.0,
+   "fire_15": 25,
+   "further_record_prob_15": 0.0,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-deepseek-vanilla-r1",
+   "horizon": 25,
+   "records": 2,
+   "last_record": 6,
+   "fire_3": 4,
+   "further_record_prob_3": 0.84,
+   "fire_5": 11,
+   "further_record_prob_5": 0.56,
+   "fire_8": 14,
+   "further_record_prob_8": 0.44,
+   "fire_10": 16,
+   "further_record_prob_10": 0.36,
+   "fire_12": 18,
+   "further_record_prob_12": 0.28,
+   "fire_15": 21,
+   "further_record_prob_15": 0.16,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-deepseek-llmatic-r1",
+   "horizon": 25,
+   "records": 7,
+   "last_record": 25,
+   "fire_3": 8,
+   "further_record_prob_3": 0.68,
+   "fire_5": 10,
+   "further_record_prob_5": 0.6,
+   "fire_8": 13,
+   "further_record_prob_8": 0.48,
+   "fire_10": 15,
+   "further_record_prob_10": 0.4,
+   "fire_12": 17,
+   "further_record_prob_12": 0.32,
+   "fire_15": 20,
+   "further_record_prob_15": 0.2,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-deepseek-llmatic-r2",
+   "horizon": 25,
+   "records": 5,
+   "last_record": 15,
+   "fire_3": 7,
+   "further_record_prob_3": 0.72,
+   "fire_5": 13,
+   "further_record_prob_5": 0.48,
+   "fire_8": 23,
+   "further_record_prob_8": 0.08,
+   "fire_10": 25,
+   "further_record_prob_10": 0.0,
+   "fire_12": 25,
+   "further_record_prob_12": 0.0,
+   "fire_15": 25,
+   "further_record_prob_15": 0.0,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-deepseek-llmatic-r3",
+   "horizon": 25,
+   "records": 5,
+   "last_record": 24,
+   "fire_3": 5,
+   "further_record_prob_3": 0.8,
+   "fire_5": 7,
+   "further_record_prob_5": 0.72,
+   "fire_8": 10,
+   "further_record_prob_8": 0.6,
+   "fire_10": 12,
+   "further_record_prob_10": 0.52,
+   "fire_12": 25,
+   "further_record_prob_12": 0.0,
+   "fire_15": 25,
+   "further_record_prob_15": 0.0,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-mistral-vanilla-r1",
+   "horizon": 25,
+   "records": 2,
+   "last_record": 4,
+   "fire_3": 7,
+   "further_record_prob_3": 0.72,
+   "fire_5": 9,
+   "further_record_prob_5": 0.64,
+   "fire_8": 12,
+   "further_record_prob_8": 0.52,
+   "fire_10": 14,
+   "further_record_prob_10": 0.44,
+   "fire_12": 16,
+   "further_record_prob_12": 0.36,
+   "fire_15": 19,
+   "further_record_prob_15": 0.24,
+   "fire_20": 24,
+   "further_record_prob_20": 0.04,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-mistral-llmatic-r1",
+   "horizon": 25,
+   "records": 3,
+   "last_record": 11,
+   "fire_3": 5,
+   "further_record_prob_3": 0.8,
+   "fire_5": 7,
+   "further_record_prob_5": 0.72,
+   "fire_8": 10,
+   "further_record_prob_8": 0.6,
+   "fire_10": 21,
+   "further_record_prob_10": 0.16,
+   "fire_12": 23,
+   "further_record_prob_12": 0.08,
+   "fire_15": 25,
+   "further_record_prob_15": 0.0,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-mistral-llmatic-r2",
+   "horizon": 25,
+   "records": 5,
+   "last_record": 10,
+   "fire_3": 8,
+   "further_record_prob_3": 0.68,
+   "fire_5": 15,
+   "further_record_prob_5": 0.4,
+   "fire_8": 18,
+   "further_record_prob_8": 0.28,
+   "fire_10": 20,
+   "further_record_prob_10": 0.2,
+   "fire_12": 22,
+   "further_record_prob_12": 0.12,
+   "fire_15": 25,
+   "further_record_prob_15": 0.0,
+   "fire_20": 25,
+   "further_record_prob_20": 0.0,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "p4-mistral-llmatic-r3",
+   "horizon": 25,
+   "records": 3,
+   "last_record": 4,
+   "fire_3": 7,
+   "further_record_prob_3": 0.72,
+   "fire_5": 9,
+   "further_record_prob_5": 0.64,
+   "fire_8": 12,
+   "further_record_prob_8": 0.52,
+   "fire_10": 14,
+   "further_record_prob_10": 0.44,
+   "fire_12": 16,
+   "further_record_prob_12": 0.36,
+   "fire_15": 19,
+   "further_record_prob_15": 0.24,
+   "fire_20": 24,
+   "further_record_prob_20": 0.04,
+   "fire_25": 25,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "qwen-vanilla",
+   "horizon": 50,
+   "records": 4,
+   "last_record": 8,
+   "fire_3": 7,
+   "further_record_prob_3": 0.86,
+   "fire_5": 13,
+   "further_record_prob_5": 0.74,
+   "fire_8": 16,
+   "further_record_prob_8": 0.68,
+   "fire_10": 18,
+   "further_record_prob_10": 0.64,
+   "fire_12": 20,
+   "further_record_prob_12": 0.6,
+   "fire_15": 23,
+   "further_record_prob_15": 0.54,
+   "fire_20": 28,
+   "further_record_prob_20": 0.44,
+   "fire_25": 33,
+   "further_record_prob_25": 0.34
+  },
+  {
+   "run": "qwen-llmatic",
+   "horizon": 50,
+   "records": 5,
+   "last_record": 5,
+   "fire_3": 8,
+   "further_record_prob_3": 0.84,
+   "fire_5": 10,
+   "further_record_prob_5": 0.8,
+   "fire_8": 13,
+   "further_record_prob_8": 0.74,
+   "fire_10": 15,
+   "further_record_prob_10": 0.7,
+   "fire_12": 17,
+   "further_record_prob_12": 0.66,
+   "fire_15": 20,
+   "further_record_prob_15": 0.6,
+   "fire_20": 25,
+   "further_record_prob_20": 0.5,
+   "fire_25": 30,
+   "further_record_prob_25": 0.4
+  },
+  {
+   "run": "deepseek-vanilla",
+   "horizon": 50,
+   "records": 2,
+   "last_record": 6,
+   "fire_3": 4,
+   "further_record_prob_3": 0.92,
+   "fire_5": 11,
+   "further_record_prob_5": 0.78,
+   "fire_8": 14,
+   "further_record_prob_8": 0.72,
+   "fire_10": 16,
+   "further_record_prob_10": 0.68,
+   "fire_12": 18,
+   "further_record_prob_12": 0.64,
+   "fire_15": 21,
+   "further_record_prob_15": 0.58,
+   "fire_20": 26,
+   "further_record_prob_20": 0.48,
+   "fire_25": 31,
+   "further_record_prob_25": 0.38
+  },
+  {
+   "run": "deepseek-llmatic",
+   "horizon": 50,
+   "records": 10,
+   "last_record": 40,
+   "fire_3": 8,
+   "further_record_prob_3": 0.84,
+   "fire_5": 10,
+   "further_record_prob_5": 0.8,
+   "fire_8": 13,
+   "further_record_prob_8": 0.74,
+   "fire_10": 15,
+   "further_record_prob_10": 0.7,
+   "fire_12": 17,
+   "further_record_prob_12": 0.66,
+   "fire_15": 20,
+   "further_record_prob_15": 0.6,
+   "fire_20": 50,
+   "further_record_prob_20": 0.0,
+   "fire_25": 50,
+   "further_record_prob_25": 0.0
+  },
+  {
+   "run": "mistral-vanilla",
+   "horizon": 50,
+   "records": 2,
+   "last_record": 4,
+   "fire_3": 7,
+   "further_record_prob_3": 0.86,
+   "fire_5": 9,
+   "further_record_prob_5": 0.82,
+   "fire_8": 12,
+   "further_record_prob_8": 0.76,
+   "fire_10": 14,
+   "further_record_prob_10": 0.72,
+   "fire_12": 16,
+   "further_record_prob_12": 0.68,
+   "fire_15": 19,
+   "further_record_prob_15": 0.62,
+   "fire_20": 24,
+   "further_record_prob_20": 0.52,
+   "fire_25": 29,
+   "further_record_prob_25": 0.42
+  },
+  {
+   "run": "mistral-llmatic",
+   "horizon": 50,
+   "records": 4,
+   "last_record": 31,
+   "fire_3": 5,
+   "further_record_prob_3": 0.9,
+   "fire_5": 7,
+   "further_record_prob_5": 0.86,
+   "fire_8": 10,
+   "further_record_prob_8": 0.8,
+   "fire_10": 21,
+   "further_record_prob_10": 0.58,
+   "fire_12": 23,
+   "further_record_prob_12": 0.54,
+   "fire_15": 26,
+   "further_record_prob_15": 0.48,
+   "fire_20": 50,
+   "further_record_prob_20": 0.0,
+   "fire_25": 50,
+   "further_record_prob_25": 0.0
+  }
+ ],
+ "theory": [
+  {
+   "k": 3,
+   "at": [
+    {
+     "c": 10,
+     "p_no_record_next_k": 0.7692307692307693,
+     "p_record_in_remaining": 0.8
+    },
+    {
+     "c": 20,
+     "p_no_record_next_k": 0.8695652173913043,
+     "p_record_in_remaining": 0.6
+    },
+    {
+     "c": 30,
+     "p_no_record_next_k": 0.9090909090909091,
+     "p_record_in_remaining": 0.4
+    },
+    {
+     "c": 40,
+     "p_no_record_next_k": 0.9302325581395349,
+     "p_record_in_remaining": 0.2
+    }
+   ]
+  },
+  {
+   "k": 5,
+   "at": [
+    {
+     "c": 10,
+     "p_no_record_next_k": 0.6666666666666666,
+     "p_record_in_remaining": 0.8
+    },
+    {
+     "c": 20,
+     "p_no_record_next_k": 0.8,
+     "p_record_in_remaining": 0.6
+    },
+    {
+     "c": 30,
+     "p_no_record_next_k": 0.8571428571428571,
+     "p_record_in_remaining": 0.4
+    },
+    {
+     "c": 40,
+     "p_no_record_next_k": 0.8888888888888888,
+     "p_record_in_remaining": 0.2
+    }
+   ]
+  },
+  {
+   "k": 8,
+   "at": [
+    {
+     "c": 10,
+     "p_no_record_next_k": 0.5555555555555556,
+     "p_record_in_remaining": 0.8
+    },
+    {
+     "c": 20,
+     "p_no_record_next_k": 0.7142857142857143,
+     "p_record_in_remaining": 0.6
+    },
+    {
+     "c": 30,
+     "p_no_record_next_k": 0.7894736842105263,
+     "p_record_in_remaining": 0.4
+    },
+    {
+     "c": 40,
+     "p_no_record_next_k": 0.8333333333333334,
+     "p_record_in_remaining": 0.2
+    }
+   ]
+  },
+  {
+   "k": 10,
+   "at": [
+    {
+     "c": 10,
+     "p_no_record_next_k": 0.5,
+     "p_record_in_remaining": 0.8
+    },
+    {
+     "c": 20,
+     "p_no_record_next_k": 0.6666666666666666,
+     "p_record_in_remaining": 0.6
+    },
+    {
+     "c": 30,
+     "p_no_record_next_k": 0.75,
+     "p_record_in_remaining": 0.4
+    },
+    {
+     "c": 40,
+     "p_no_record_next_k": 0.8,
+     "p_record_in_remaining": 0.2
+    }
+   ]
+  },
+  {
+   "k": 12,
+   "at": [
+    {
+     "c": 10,
+     "p_no_record_next_k": 0.45454545454545453,
+     "p_record_in_remaining": 0.8
+    },
+    {
+     "c": 20,
+     "p_no_record_next_k": 0.625,
+     "p_record_in_remaining": 0.6
+    },
+    {
+     "c": 30,
+     "p_no_record_next_k": 0.7142857142857143,
+     "p_record_in_remaining": 0.4
+    }
+   ]
+  },
+  {
+   "k": 15,
+   "at": [
+    {
+     "c": 10,
+     "p_no_record_next_k": 0.4,
+     "p_record_in_remaining": 0.8
+    },
+    {
+     "c": 20,
+     "p_no_record_next_k": 0.5714285714285714,
+     "p_record_in_remaining": 0.6
+    },
+    {
+     "c": 30,
+     "p_no_record_next_k": 0.6666666666666666,
+     "p_record_in_remaining": 0.4
+    }
+   ]
+  },
+  {
+   "k": 20,
+   "at": [
+    {
+     "c": 10,
+     "p_no_record_next_k": 0.3333333333333333,
+     "p_record_in_remaining": 0.8
+    },
+    {
+     "c": 20,
+     "p_no_record_next_k": 0.5,
+     "p_record_in_remaining": 0.6
+    },
+    {
+     "c": 30,
+     "p_no_record_next_k": 0.6,
+     "p_record_in_remaining": 0.4
+    }
+   ]
+  },
+  {
+   "k": 25,
+   "at": [
+    {
+     "c": 10,
+     "p_no_record_next_k": 0.2857142857142857,
+     "p_record_in_remaining": 0.8
+    },
+    {
+     "c": 20,
+     "p_no_record_next_k": 0.4444444444444444,
+     "p_record_in_remaining": 0.6
+    }
+   ]
+  }
+ ],
+ "candidates_per_cycle": 25,
+ "recommended": {
+  "k": 20,
+  "mean_forgone": 0.0,
+  "mean_cycles": 33.833333333333336,
+  "saved_share": 0.32333333333333325,
+  "zero_cost_runs": 6
+ },
+ "aggressive": {
+  "k": 10,
+  "mean_forgone": 0.011983333333333346,
+  "mean_cycles": 16.5,
+  "saved_share": 0.6699999999999999,
+  "zero_cost_runs": 4
+ },
+ "records_per_run": {
+  "Qwen V": [
+   1,
+   2,
+   4,
+   8
+  ],
+  "Qwen L": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "DeepSeek V": [
+   1,
+   6
+  ],
+  "DeepSeek L": [
+   1,
+   3,
+   4,
+   5,
+   21,
+   22,
+   25,
+   28,
+   35,
+   40
+  ],
+  "Mistral V": [
+   1,
+   4
+  ],
+  "Mistral L": [
+   1,
+   2,
+   11,
+   31
+  ]
+ }
+}

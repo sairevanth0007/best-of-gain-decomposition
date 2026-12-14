@@ -1,0 +1,106 @@
+{
+ "components": {
+  "probe_cycle_min": {
+   "description": "cycle of the minimum",
+   "mean": 27.333333333333332,
+   "sd": 7.31209044437134,
+   "cv": 0.2675155040623661,
+   "ss_between_generator": 264.3333333333333,
+   "ss_within_arm": 3.0,
+   "ss_total": 267.3333333333333,
+   "share_between_generator": 0.9887780548628429,
+   "share_within_arm": 0.011221945137157107,
+   "per_generator": {
+    "Qwen": 29.0,
+    "DeepSeek": 34.5,
+    "Mistral": 18.5
+   },
+   "max_arm_difference": 2.0
+  },
+  "H_min": {
+   "description": "depth of the minimum",
+   "mean": 0.03924183333333333,
+   "sd": 0.007496797167235263,
+   "cv": 0.19104095121027978,
+   "ss_between_generator": 0.00028082365433333337,
+   "ss_within_arm": 1.8618450000000258e-07,
+   "ss_total": 0.0002810098388333334,
+   "share_between_generator": 0.9993374449066517,
+   "share_within_arm": 0.0006625550933482738,
+   "per_generator": {
+    "Qwen": 0.037339,
+    "DeepSeek": 0.031978,
+    "Mistral": 0.0484085
+   },
+   "max_arm_difference": 0.0006010000000000043
+  },
+  "hp_at_min": {
+   "description": "H/P at the minimum",
+   "mean": 1.9581666666666668,
+   "sd": 0.08368611991642741,
+   "cv": 0.04273697501902838,
+   "ss_between_generator": 0.003600333333333366,
+   "ss_within_arm": 0.0314165,
+   "ss_total": 0.035016833333333365,
+   "share_between_generator": 0.10281721648159778,
+   "share_within_arm": 0.8971827835184022,
+   "per_generator": {
+    "Qwen": 1.9369999999999998,
+    "DeepSeek": 1.945,
+    "Mistral": 1.9925000000000002
+   },
+   "max_arm_difference": 0.24
+  },
+  "rise_pct": {
+   "description": "rise from the minimum to cycle 50 (%)",
+   "mean": 18.485,
+   "sd": 7.251233688138868,
+   "cv": 0.39227663987767747,
+   "ss_between_generator": 231.5541000000001,
+   "ss_within_arm": 31.347850000000005,
+   "ss_total": 262.9019500000001,
+   "share_between_generator": 0.8807622005085927,
+   "share_within_arm": 0.11923779949140731,
+   "per_generator": {
+    "Qwen": 23.865000000000002,
+    "DeepSeek": 9.78,
+    "Mistral": 21.810000000000002
+   },
+   "max_arm_difference": 6.659999999999999
+  },
+  "hp_minus": {
+   "description": "H - P at the minimum",
+   "mean": 0.019210166666666667,
+   "sd": 0.004027438114566959,
+   "cv": 0.2096513884783383,
+   "ss_between_generator": 7.810605433333334e-05,
+   "ss_within_arm": 2.995234499999993e-06,
+   "ss_total": 8.110128883333333e-05,
+   "share_between_generator": 0.963067979028603,
+   "share_within_arm": 0.036932020971397014,
+   "per_generator": {
+    "Qwen": 0.017988000000000004,
+    "DeepSeek": 0.015531,
+    "Mistral": 0.0241115
+   },
+   "max_arm_difference": 0.0023539999999999985
+  }
+ },
+ "generator_bound": [
+  "probe_cycle_min",
+  "H_min",
+  "rise_pct",
+  "hp_minus"
+ ],
+ "threshold": {
+  "mean": 1.9581666666666668,
+  "sd": 0.08368611991642741,
+  "cv": 0.04273697501902838,
+  "share_between_generator": 0.10281721648159778
+ },
+ "ratio_vs_difference": {
+  "cv_ratio": 0.04273697501902838,
+  "cv_difference": 0.2096513884783383,
+  "factor": 4.905620680569748
+ }
+}

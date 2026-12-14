@@ -1,0 +1,1188 @@
+{
+ "title_claims": {
+  "text": "Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework",
+  "claims": [
+   {
+    "id": "T-a",
+    "claim": "a reported best-of gain decomposes into exactly four terms, because the reported outcome is an order statistic (\"Four-Term\")",
+    "rests_on": "the identity of Section 3 and its five predictions, all of which hold",
+    "value": 4,
+    "source": "s51/s54"
+   },
+   {
+    "id": "T-b",
+    "claim": "the framework that prices those four terms is supplied: the instruments that estimate each term from logs, and one ledger filled in completely (\"Accounting Framework\")",
+    "rests_on": "the standalone instruments of Section 12, each reading logs alone, and all four rows priced at one operating point in Section 11, which the five conditions of Table 1 are what make possible",
+    "value": 28,
+    "source": "sec:instruments, s51/s52"
+   }
+  ],
+  "asserts_an_ordering": false,
+  "reading": "the title asks where the gains come from and states two counts -- four terms and twenty-eight instruments behind one completed ledger -- and no superlative; the answer to the question, the ordering of the terms, is a result and is registered under `ordering', which the abstract's Conclusions and Section 15.1 state"
+ },
+ "ordering": {
+  "stated_in": [
+   "the abstract's Conclusions",
+   "Section 15.1 (N4)",
+   "Section 11 (the ledger)"
+  ],
+  "terms_priced": 3,
+  "operating_points": {
+   "cycle_generated": {
+    "basis": "per candidate generated",
+    "T1": 0.008023550210800368,
+    "T3_best": 0.020589136908610306,
+    "T3_best_lever": "generating only in 10^6.5-10^7",
+    "T3_levers": {
+     "matching the corpus's own size distribution": 0.0029509986199700577,
+     "generating only in 10^6-10^7": 0.014974683862397198,
+     "generating only in 10^6.5-10^7": 0.020589136908610306
+    },
+    "T2_lo": 0.02240592760873799,
+    "T2_hi": 0.027730277296623786,
+    "headroom": 0.07127135188939804,
+    "ordering_smallest_first": [
+     "T1 throughput",
+     "T3 proposal",
+     "T2 resolution"
+    ],
+    "learner_is_smallest": true,
+    "resolution_is_largest": true,
+    "resolution_exceeds_headroom": false
+   },
+   "cycle_valid": {
+    "basis": "per valid candidate",
+    "T1": 0.008023550210800368,
+    "T3_best": 0.020589136908610306,
+    "T3_best_lever": "generating only in 10^6.5-10^7",
+    "T3_levers": {
+     "matching the corpus's own size distribution": 0.0029509986199700577,
+     "generating only in 10^6-10^7": 0.014974683862397198,
+     "generating only in 10^6.5-10^7": 0.020589136908610306
+    },
+    "T2_lo": 0.014562767707975837,
+    "T2_hi": 0.018505343004656137,
+    "headroom": 0.07127135188939804,
+    "ordering_smallest_first": [
+     "T1 throughput",
+     "T2 resolution",
+     "T3 proposal"
+    ],
+    "learner_is_smallest": true,
+    "resolution_is_largest": false,
+    "resolution_exceeds_headroom": false
+   },
+   "run25": {
+    "basis": "at a 25-cycle run, as the ledger quotes it",
+    "T1": 0.003149332662960025,
+    "T3_best": 0.008187412890015566,
+    "T3_best_lever": "generating only in 10^6.5-10^7",
+    "T3_levers": {
+     "matching the corpus's own size distribution": 0.001285284528242503,
+     "generating only in 10^6-10^7": 0.006001518372415582,
+     "generating only in 10^6.5-10^7": 0.008187412890015566
+    },
+    "T2_lo": 0.016695081438589665,
+    "T2_hi": 0.03203289852527058,
+    "headroom": 0.028066286878505764,
+    "ordering_smallest_first": [
+     "T1 throughput",
+     "T3 proposal",
+     "T2 resolution"
+    ],
+    "learner_is_smallest": true,
+    "resolution_is_largest": true,
+    "resolution_exceeds_headroom": false
+   },
+   "run50": {
+    "basis": "at a 50-cycle run",
+    "T1": 0.002573815296569304,
+    "T3_best": 0.006690249965158435,
+    "T3_best_lever": "generating only in 10^6.5-10^7",
+    "T3_levers": {
+     "matching the corpus's own size distribution": 0.0010461283543082844,
+     "generating only in 10^6-10^7": 0.004906196460101819,
+     "generating only in 10^6.5-10^7": 0.006690249965158435
+    },
+    "T2_lo": 0.01769681551008273,
+    "T2_hi": 0.04405877270429703,
+    "headroom": 0.022928237017651232,
+    "ordering_smallest_first": [
+     "T1 throughput",
+     "T3 proposal",
+     "T2 resolution"
+    ],
+    "learner_is_smallest": true,
+    "resolution_is_largest": true,
+    "resolution_exceeds_headroom": false
+   }
+  },
+  "learner_smallest_everywhere": true,
+  "resolution_largest_at": [
+   "cycle_generated",
+   "run25",
+   "run50"
+  ],
+  "resolution_not_largest_at": [
+   "cycle_valid"
+  ],
+  "resolution_largest_at_headline_points": true,
+  "resolution_exceeds_headroom_at_run_budgets": false,
+  "ordering_run25": [
+   "T1 throughput",
+   "T3 proposal",
+   "T2 resolution"
+  ],
+  "share_spread": 0.0045753233745757585,
+  "budget_lo": 25,
+  "budget_hi": 5000,
+  "reading": "the ordering holds at both run budgets and at a cycle's budget priced per candidate generated; on the per-valid-candidate basis at a cycle's budget the resolution sits just below the tightest size band, which is why the ledger's headline operating point is a run and not a cycle"
+ },
+ "claims": [
+  {
+   "id": "A1",
+   "section": "objectives",
+   "where": "abstract",
+   "claim": "an order statistic has exactly four inputs",
+   "value": 4,
+   "written": "4",
+   "unit": "terms of the identity",
+   "source": "s51"
+  },
+  {
+   "id": "A2",
+   "section": "objectives",
+   "where": "abstract",
+   "claim": "five observability conditions, all met here",
+   "value": 5,
+   "written": "5",
+   "unit": "conditions",
+   "source": "s52"
+  },
+  {
+   "id": "A3",
+   "section": "objectives",
+   "where": "abstract",
+   "claim": "rows a setting that misses the binding condition still returns",
+   "value": 3,
+   "written": "3",
+   "unit": "rows still measurable",
+   "source": "s52"
+  },
+  {
+   "id": "A4",
+   "section": "objectives",
+   "where": "abstract",
+   "claim": "instruments that read nothing but logs such a loop already keeps",
+   "value": 28,
+   "written": "28",
+   "unit": "standalone instruments",
+   "source": "sec:instruments"
+  },
+  {
+   "id": "A5",
+   "section": "objectives",
+   "where": "contributions",
+   "claim": "a budget model closer to the measured curve than the logarithmic fit",
+   "value": 16.492758172130912,
+   "written": "16x",
+   "unit": "times closer beyond 150 candidates",
+   "source": "s39"
+  },
+  {
+   "id": "A6",
+   "section": "objectives",
+   "where": "contributions",
+   "claim": "the bounded curve deflates every price against the logarithmic fit",
+   "value": 3.8022158108026582,
+   "written": "3.8x",
+   "unit": "mean factor over the four levers",
+   "source": "s47/s54"
+  },
+  {
+   "id": "A7",
+   "section": "objectives",
+   "where": "contributions",
+   "claim": "the row a testbed that cannot measure its own criterion loses",
+   "value": 0.5948446800554653,
+   "written": "0.6x",
+   "unit": "times the whole headroom",
+   "source": "s52"
+  },
+  {
+   "id": "A8",
+   "section": "methods",
+   "where": "abstract",
+   "claim": "code generators",
+   "value": 3,
+   "written": "3",
+   "unit": "7B code generators",
+   "source": "s53"
+  },
+  {
+   "id": "A9",
+   "section": "methods",
+   "where": "abstract",
+   "claim": "seeding arms",
+   "value": 2,
+   "written": "2",
+   "unit": "arms",
+   "source": "s53"
+  },
+  {
+   "id": "A10",
+   "section": "methods",
+   "where": "abstract",
+   "claim": "runs at the 25-cycle horizon",
+   "value": 12,
+   "written": "12",
+   "unit": "runs",
+   "source": "s53"
+  },
+  {
+   "id": "A11",
+   "section": "methods",
+   "where": "abstract",
+   "claim": "runs extended to 50 cycles",
+   "value": 6,
+   "written": "6",
+   "unit": "runs",
+   "source": "s53"
+  },
+  {
+   "id": "A12",
+   "section": "methods",
+   "where": "abstract",
+   "claim": "candidates scored",
+   "value": 2418,
+   "written": "2,418",
+   "unit": "candidates",
+   "source": "s39/s53"
+  },
+  {
+   "id": "A13",
+   "section": "methods",
+   "where": "abstract",
+   "claim": "candidates trained in full",
+   "value": 19,
+   "written": "19",
+   "unit": "models",
+   "source": "s30"
+  },
+  {
+   "id": "A14",
+   "section": "methods",
+   "where": "abstract",
+   "claim": "stated tests, none of them estimated over tasks",
+   "value": 0,
+   "written": "0",
+   "unit": "tests taking the task as the unit",
+   "source": "s53"
+  },
+  {
+   "id": "A15",
+   "section": "results",
+   "where": "abstract",
+   "claim": "all five predictions hold",
+   "value": 5,
+   "written": "5",
+   "unit": "predictions that hold",
+   "source": "s54"
+  },
+  {
+   "id": "A16",
+   "section": "results",
+   "where": "abstract",
+   "claim": "two routes to the throughput term agree",
+   "value": 0.0002201610999466013,
+   "written": "0.0002",
+   "unit": "accuracy",
+   "source": "s42"
+  },
+  {
+   "id": "A17",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the pool predicts the exchange rate to within",
+   "value": 0.10916460856285859,
+   "written": "11%",
+   "unit": "share of the measured rate",
+   "source": "s39"
+  },
+  {
+   "id": "A18",
+   "section": "results",
+   "where": "abstract",
+   "claim": "candidates of a 25-cycle run",
+   "value": 625,
+   "written": "625",
+   "unit": "candidates",
+   "source": "s51"
+  },
+  {
+   "id": "A19",
+   "section": "results",
+   "where": "abstract",
+   "claim": "headroom at that operating point",
+   "value": 0.028066286878505764,
+   "written": "0.0281",
+   "unit": "best one-epoch accuracy",
+   "source": "s51"
+  },
+  {
+   "id": "A20",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the pool's fitted upper endpoint",
+   "value": 0.7233319376304602,
+   "written": "0.7233",
+   "unit": "best one-epoch accuracy",
+   "source": "s39"
+  },
+  {
+   "id": "A21",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the fine-tuning",
+   "value": 0.003149332662960025,
+   "written": "+0.0031",
+   "unit": "best one-epoch accuracy at 625 candidates",
+   "source": "s51"
+  },
+  {
+   "id": "A22",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the fine-tuning's share of the headroom",
+   "value": 0.11203109720212533,
+   "written": "11.2%",
+   "unit": "share",
+   "source": "s51"
+  },
+  {
+   "id": "A23",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the generator's inherited size prior, free lever",
+   "value": 0.001285284528242503,
+   "written": "+0.0013",
+   "unit": "best one-epoch accuracy at 625 candidates",
+   "source": "s51"
+  },
+  {
+   "id": "A24",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the generator's inherited size prior, tightest band",
+   "value": 0.008187412890015566,
+   "written": "+0.0082",
+   "unit": "best one-epoch accuracy at 625 candidates",
+   "source": "s51"
+  },
+  {
+   "id": "A25",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the one-epoch score's own resolution",
+   "value": 0.016695081438589665,
+   "written": "+0.0167 to +0.0320",
+   "unit": "best one-epoch accuracy over a run",
+   "source": "s59/s51",
+   "value_hi": 0.03203289852527058
+  },
+  {
+   "id": "A78",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the generator's inherited size prior, wider band",
+   "value": 0.006001518372415582,
+   "written": "+0.0060",
+   "unit": "best one-epoch accuracy at 625 candidates",
+   "source": "s51"
+  },
+  {
+   "id": "A79",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the resolution with each route corrected by its measured bias",
+   "value": 0.008931453088264166,
+   "written": "+0.0089 to +0.0404",
+   "unit": "best one-epoch accuracy over a run",
+   "source": "s70",
+   "value_hi": 0.0403918469455305
+  },
+  {
+   "id": "A80",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the headroom the counted ceiling leaves",
+   "value": 0.014251825874045942,
+   "written": "+0.0143",
+   "unit": "best one-epoch accuracy at 625 candidates",
+   "source": "s62"
+  },
+  {
+   "id": "A81",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the headroom the distribution-free anchor leaves",
+   "value": 0.01573434924804551,
+   "written": "+0.0157",
+   "unit": "best one-epoch accuracy at 625 candidates",
+   "source": "s75"
+  },
+  {
+   "id": "A26",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the resolution against the fine-tuning",
+   "value": 5.301148917973667,
+   "written": "5 to 10x",
+   "unit": "times the fine-tuning",
+   "source": "s51",
+   "value_hi": 10.171328961851618
+  },
+  {
+   "id": "A27",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the resolution against the whole headroom",
+   "value": 0.5948446800554653,
+   "written": "0.6 to 1.1x",
+   "unit": "times the headroom",
+   "source": "s52",
+   "value_hi": 1.1413301183706848
+  },
+  {
+   "id": "A28",
+   "section": "results",
+   "where": "abstract",
+   "claim": "trainable share of generated answers, frozen control",
+   "value": 0.34728580771746237,
+   "written": "34.7%",
+   "unit": "share",
+   "source": "s4"
+  },
+  {
+   "id": "A29",
+   "section": "results",
+   "where": "abstract",
+   "claim": "trainable share of generated answers, fine-tuned",
+   "value": 0.5222150676110754,
+   "written": "52.2%",
+   "unit": "share",
+   "source": "s4"
+  },
+  {
+   "id": "A30",
+   "section": "results",
+   "where": "abstract",
+   "claim": "pooled per-candidate accuracy trend",
+   "value": -0.137998161745238,
+   "written": "-0.138",
+   "unit": "rank correlation with the cycle index",
+   "source": "s6/s51"
+  },
+  {
+   "id": "A31",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the score difference below which agreement is chance",
+   "value": 0.01,
+   "written": "0.01",
+   "unit": "one-epoch score",
+   "source": "s30"
+  },
+  {
+   "id": "A32",
+   "section": "results",
+   "where": "abstract",
+   "claim": "full training agrees with the score below d = 0.01",
+   "value": 0.5111111111111111,
+   "written": "51.1%",
+   "unit": "share of ordered pairs",
+   "source": "s30"
+  },
+  {
+   "id": "A33",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the whole range the loop selects over",
+   "value": 0.06059999999999999,
+   "written": "0.0606",
+   "unit": "one-epoch score",
+   "source": "s38"
+  },
+  {
+   "id": "A34",
+   "section": "results",
+   "where": "abstract",
+   "claim": "what the score mostly reads is architecture size",
+   "value": 0.4839964676691899,
+   "written": "+0.484",
+   "unit": "rank correlation over 2,418 candidates",
+   "source": "s17"
+  },
+  {
+   "id": "A35",
+   "section": "results",
+   "where": "abstract",
+   "claim": "earliest held-out minimum",
+   "value": 18,
+   "written": "18",
+   "unit": "cycle",
+   "source": "s1"
+  },
+  {
+   "id": "A36",
+   "section": "results",
+   "where": "abstract",
+   "claim": "latest held-out minimum",
+   "value": 35,
+   "written": "35",
+   "unit": "cycle",
+   "source": "s1"
+  },
+  {
+   "id": "A37",
+   "section": "results",
+   "where": "abstract",
+   "claim": "runs that turn, across two pipelines",
+   "value": 12,
+   "written": "12",
+   "unit": "runs",
+   "source": "s36"
+  },
+  {
+   "id": "A38",
+   "section": "results",
+   "where": "abstract",
+   "claim": "sign test over the runs that turn",
+   "value": 0.00048828125,
+   "written": "4.9e-4",
+   "unit": "p",
+   "source": "s36"
+  },
+  {
+   "id": "A39",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the leave-one-run-out threshold locates the minimum within",
+   "value": 2,
+   "written": "2",
+   "unit": "cycles late",
+   "source": "s40"
+  },
+  {
+   "id": "A40",
+   "section": "results",
+   "where": "abstract",
+   "claim": "best accuracy forgone by the rule",
+   "value": 0.005466666666666675,
+   "written": "0.0055",
+   "unit": "best one-epoch accuracy",
+   "source": "s2"
+  },
+  {
+   "id": "A41",
+   "section": "results",
+   "where": "abstract",
+   "claim": "distribution-free risk of stopping a further run early",
+   "value": 0.14285714285714285,
+   "written": "1/7",
+   "unit": "probability",
+   "source": "s45"
+  },
+  {
+   "id": "A42",
+   "section": "results",
+   "where": "contributions",
+   "claim": "the ratio of the two losses at every minimum",
+   "value": 1.817115982938912,
+   "written": "1.82 to 2.06",
+   "unit": "held-out over training loss",
+   "source": "s1/s40",
+   "value_hi": 2.0572425049477805
+  },
+  {
+   "id": "A43",
+   "section": "results",
+   "where": "contributions",
+   "claim": "evaluation budget returned by the rule",
+   "value": 0.3,
+   "written": "30 to 64%",
+   "unit": "share of a run's evaluations",
+   "source": "s2",
+   "value_hi": 0.64
+  },
+  {
+   "id": "A44",
+   "section": "results",
+   "where": "contributions",
+   "claim": "leave-one-run-out folds",
+   "value": 108,
+   "written": "108",
+   "unit": "folds",
+   "source": "s49"
+  },
+  {
+   "id": "A45",
+   "section": "results",
+   "where": "contributions",
+   "claim": "folds the prediction interval covers",
+   "value": 102,
+   "written": "102",
+   "unit": "folds",
+   "source": "s49"
+  },
+  {
+   "id": "A46",
+   "section": "results",
+   "where": "contributions",
+   "claim": "folds the confidence interval for the mean covers",
+   "value": 53,
+   "written": "53",
+   "unit": "folds",
+   "source": "s49"
+  },
+  {
+   "id": "A47",
+   "section": "results",
+   "where": "contributions",
+   "claim": "one run with a free choice of metric reports an improvement",
+   "value": 0.3888888888888889,
+   "written": "39%",
+   "unit": "share of single-run horizons",
+   "source": "s22"
+  },
+  {
+   "id": "A48",
+   "section": "conclusions",
+   "where": "contributions",
+   "claim": "share of the total already spent by a 50-cycle run",
+   "value": 0.6782965888842369,
+   "written": "two thirds",
+   "unit": "share",
+   "source": "s39"
+  },
+  {
+   "id": "A49",
+   "section": "conclusions",
+   "where": "contributions",
+   "claim": "the size band against the fine-tuning at a run's budget",
+   "value": 2.599729455801694,
+   "written": "2.6 times",
+   "unit": "times the fine-tuning",
+   "source": "s51"
+  },
+  {
+   "id": "A50",
+   "section": "conclusions",
+   "where": "contributions",
+   "claim": "worth lost by the strongest pair of levers against its parts",
+   "value": 0.08395429098204266,
+   "written": "8%",
+   "unit": "share",
+   "source": "s47"
+  },
+  {
+   "id": "A52",
+   "section": "results",
+   "where": "abstract",
+   "claim": "distinct architectures the generator reaches",
+   "value": 1313.8461538461538,
+   "written": "1314",
+   "unit": "architectures",
+   "source": "s62"
+  },
+  {
+   "id": "A53",
+   "section": "results",
+   "where": "abstract",
+   "claim": "distinct architectures already drawn",
+   "value": 575,
+   "written": "575",
+   "unit": "parameter counts",
+   "source": "s62"
+  },
+  {
+   "id": "A54",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the best the generator can ever report, counted over its reachable set",
+   "value": 0.7095174766260004,
+   "written": "0.7095",
+   "unit": "best one-epoch accuracy",
+   "source": "s62"
+  },
+  {
+   "id": "A55",
+   "section": "results",
+   "where": "abstract",
+   "claim": "what sampling has left to collect at a 25-cycle run",
+   "value": 0.014251825874045942,
+   "written": "+0.0124",
+   "unit": "best one-epoch accuracy",
+   "source": "s62"
+  },
+  {
+   "id": "A56",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the fitted endpoint against the counted ceiling",
+   "value": 1.9693116605934256,
+   "written": "2.1",
+   "unit": "times the counted headroom",
+   "source": "s62"
+  },
+  {
+   "id": "A57",
+   "section": "results",
+   "where": "abstract",
+   "claim": "splits in which a held-out architecture passes the fitted endpoint",
+   "value": 0.425,
+   "written": "42.5%",
+   "unit": "share of half-splits",
+   "source": "s62"
+  },
+  {
+   "id": "A58",
+   "section": "results",
+   "where": "abstract",
+   "claim": "distinct architectures a 25-cycle run reaches",
+   "value": 251.18572609175163,
+   "written": "251",
+   "unit": "architectures",
+   "source": "s63"
+  },
+  {
+   "id": "A59",
+   "section": "results",
+   "where": "abstract",
+   "claim": "what the repeats alone are worth",
+   "value": 0.009303221650818205,
+   "written": "+0.0093",
+   "unit": "best one-epoch accuracy at 625 candidates",
+   "source": "s63"
+  },
+  {
+   "id": "A60",
+   "section": "conclusions",
+   "where": "abstract",
+   "claim": "the score's resolution against everything sampling can still yield",
+   "value": 1.1714345646751934,
+   "written": "1.3 to 2.6x",
+   "unit": "times the counted headroom",
+   "source": "s62/s51",
+   "value_hi": 2.2476347106938643
+  },
+  {
+   "id": "A51",
+   "section": "conclusions",
+   "where": "contributions",
+   "claim": "a deeper score never pays at a cycle's budget",
+   "value": 1.0,
+   "written": "true",
+   "unit": "indicator",
+   "source": "s47"
+  },
+  {
+   "id": "A61",
+   "section": "results",
+   "where": "abstract",
+   "claim": "share of the corpus pool's 200 largest scores resting on distinct keys",
+   "value": 0.75,
+   "written": "75%",
+   "unit": "share of the tail",
+   "source": "s69"
+  },
+  {
+   "id": "A62",
+   "section": "results",
+   "where": "abstract",
+   "claim": "share of the generated pool's 200 largest scores resting on distinct keys",
+   "value": 0.39,
+   "written": "39%",
+   "unit": "share of the tail",
+   "source": "s69"
+  },
+  {
+   "id": "A63",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the two routes to the total on the second pool",
+   "value": 0.002882408433558803,
+   "written": "+0.0029",
+   "unit": "best one-epoch accuracy",
+   "source": "s69"
+  },
+  {
+   "id": "A64",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the two routes to the total on the generated pool",
+   "value": 0.01201527320961493,
+   "written": "+0.0120",
+   "unit": "best one-epoch accuracy",
+   "source": "s69"
+  },
+  {
+   "id": "A65",
+   "section": "results",
+   "where": "abstract",
+   "claim": "how much less the repeats inside a budget are worth on the second pool",
+   "value": 16.817306125370926,
+   "written": "17",
+   "unit": "times less",
+   "source": "s69"
+  },
+  {
+   "id": "A66",
+   "section": "results",
+   "where": "contributions",
+   "claim": "corpus models in the second pool",
+   "value": 3630,
+   "written": "3,630",
+   "unit": "models",
+   "source": "s69"
+  },
+  {
+   "id": "A67",
+   "section": "conclusions",
+   "where": "abstract",
+   "claim": "draws in which the learner is the smallest row",
+   "value": 0.987,
+   "written": "98.7%",
+   "unit": "share of draws",
+   "source": "s71"
+  },
+  {
+   "id": "A68",
+   "section": "conclusions",
+   "where": "abstract",
+   "claim": "draws in which the score's resolution is the largest row",
+   "value": 0.949,
+   "written": "94.9%",
+   "unit": "share of draws",
+   "source": "s71"
+  },
+  {
+   "id": "A69",
+   "section": "results",
+   "where": "abstract",
+   "claim": "splits in which a held-out architecture passes the fitted endpoint",
+   "value": 0.425,
+   "written": "42.5%",
+   "unit": "share of splits",
+   "source": "s62"
+  },
+  {
+   "id": "A70",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the agreement any score of this error scale could reach inside the band the loop selects in",
+   "value": 0.5875011697438637,
+   "written": "58.8%",
+   "unit": "share of ordered pairs",
+   "source": "s76"
+  },
+  {
+   "id": "A71",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the agreement full training and the one-epoch score reach inside one funnel",
+   "value": 0.5405405405405406,
+   "written": "54.1%",
+   "unit": "share of ordered pairs",
+   "source": "s76"
+  },
+  {
+   "id": "A72",
+   "section": "results",
+   "where": "abstract",
+   "claim": "the standard error with which each run's turn is located",
+   "value": 0.32158592285646037,
+   "written": "0.32",
+   "unit": "cycles",
+   "source": "s78"
+  },
+  {
+   "id": "A73",
+   "section": "results",
+   "where": "abstract",
+   "claim": "schedule statistics of the six runs inside the memoryless null band",
+   "value": 12,
+   "written": "12",
+   "unit": "of 12 statistics",
+   "source": "s77"
+  },
+  {
+   "id": "A74",
+   "section": "conclusions",
+   "where": "abstract",
+   "claim": "common readings priced against the reading the data support",
+   "value": 6,
+   "written": "6",
+   "unit": "readings",
+   "source": "s80"
+  },
+  {
+   "id": "A75",
+   "section": "conclusions",
+   "where": "abstract",
+   "claim": "readings of the six that are wrong by more than a hundredfold",
+   "value": 2,
+   "written": "2",
+   "unit": "readings",
+   "source": "s80"
+  },
+  {
+   "id": "A76",
+   "section": "results",
+   "where": "contributions",
+   "claim": "the de-duplication row under the two readings of the repeat key",
+   "value": 120.48375060058298,
+   "written": "120x",
+   "unit": "factor between them",
+   "source": "s73"
+  },
+  {
+   "id": "A77",
+   "section": "results",
+   "where": "contributions",
+   "claim": "the probability that a further architecture passes the observed maximum",
+   "value": 0.001736111111111111,
+   "written": "0.17%",
+   "unit": "probability",
+   "source": "s75"
+  }
+ ],
+ "novelty_statements": [
+  {
+   "id": "N1",
+   "sentence": "four terms that exhaust the ways a best-of can move, and five predictions that can fail before any price is believed",
+   "replaces": "a verdict on one pipeline, with the gain attributed to the fine-tuning in the aggregate",
+   "factor": 16.492758172130912,
+   "factor_label": "times closer to the measured budget curve than the logarithmic fit, beyond 150 candidates"
+  },
+  {
+   "id": "N2",
+   "sentence": "every effect quoted as the sampling multiplier that would buy it and converted on the expected maximum of n draws from the loop's own pool, whose fitted upper endpoint supplies the total the other terms are shares of",
+   "replaces": "gains reported in their own units, and budget curves fitted to an observed sweep, which no finite budget ever reaches the end of",
+   "factor": 3.8022158108026582,
+   "factor_label": "the factor by which the bounded curve deflates every price the logarithmic fit would report at a 25-cycle run"
+  },
+  {
+   "id": "N3",
+   "sentence": "the observability condition of every row, the one most settings fail, and the price of failing it",
+   "replaces": "a setting chosen for convenience, and no statement of what it has to admit before an attribution is identified",
+   "factor": 0.5948446800554653,
+   "factor_label": "times the whole headroom, the worth of the row a testbed that cannot measure its own criterion loses"
+  },
+  {
+   "id": "N4",
+   "sentence": "all four terms priced at one operating point, the learner at 11% of the headroom and the resolution of the one-epoch score above the whole of it",
+   "replaces": "the fine-tuning credited with the result, and the selection score treated as a fixed part of the apparatus",
+   "factor": 5.301148917973667,
+   "factor_label": "times the fine-tuning, the worth of the selection score's own resolution"
+  },
+  {
+   "id": "N5",
+   "sentence": "a stopping rule with the distribution-free risk its runs support, every interval scored by leaving one run out, the article's two estimates of the learner reconciled, and every remaining question priced in runs, candidates, architectures or models",
+   "replaces": "a threshold the reporting runs happen to maximise, intervals offered without coverage, two estimates of one quantity both reported, and open questions left unpriced",
+   "factor": 1.9245283018867925,
+   "factor_label": "times the coverage of the confidence interval for the mean, over the same 108 leave-one-run-out folds"
+  }
+ ],
+ "summary": {
+  "n_title_claims": 2,
+  "n_claims": 81,
+  "n_in_abstract": 65,
+  "n_in_contributions": 16,
+  "n_with_range": 7,
+  "by_section": {
+   "objectives": 7,
+   "methods": 7,
+   "results": 58,
+   "conclusions": 9
+  },
+  "sources": [
+   "s1",
+   "s1/s40",
+   "s17",
+   "s2",
+   "s22",
+   "s30",
+   "s36",
+   "s38",
+   "s39",
+   "s39/s53",
+   "s4",
+   "s40",
+   "s42",
+   "s45",
+   "s47",
+   "s47/s54",
+   "s49",
+   "s51",
+   "s52",
+   "s53",
+   "s54",
+   "s59/s51",
+   "s6/s51",
+   "s62",
+   "s62/s51",
+   "s63",
+   "s69",
+   "s70",
+   "s71",
+   "s73",
+   "s75",
+   "s76",
+   "s77",
+   "s78",
+   "s80",
+   "sec:instruments"
+  ],
+  "reading": "the front matter states no quantity that is not established by a report of this analysis, and none of its roundings moves a value outside the verifier's tolerance for that quantity"
+ },
+ "title": {
+  "terms": 4,
+  "instruments": 28,
+  "rows_filled": 4,
+  "asserts_an_ordering": 0
+ },
+ "order": {
+  "terms_priced": 3,
+  "learner_smallest_everywhere": 1,
+  "resolution_largest_at_headline_points": 1,
+  "resolution_exceeds_headroom_at_run_budgets": 0,
+  "n_points_resolution_largest": 3,
+  "T1_run25": 0.003149332662960025,
+  "T3_best_run25": 0.008187412890015566,
+  "T2_lo_run25": 0.016695081438589665,
+  "T2_hi_run25": 0.03203289852527058,
+  "headroom_run25": 0.028066286878505764,
+  "T1_cycle": 0.008023550210800368,
+  "T3_best_cycle": 0.020589136908610306,
+  "T2_lo_cycle_generated": 0.02240592760873799,
+  "T2_hi_cycle_valid": 0.018505343004656137,
+  "share_spread": 0.0045753233745757585
+ },
+ "front_matter": {
+  "terms": 4,
+  "predictions": 5,
+  "predictions_hold": 5,
+  "tail_improvement": 16.492758172130912,
+  "deflation_mean": 3.8022158108026582,
+  "at_risk_share": 0.5948446800554653,
+  "at_risk_share_hi": 1.1413301183706848,
+  "conditions": 5,
+  "rows_without_i2": 3,
+  "instruments": 28,
+  "generators": 3,
+  "arms": 2,
+  "runs25": 12,
+  "runs50": 6,
+  "candidates": 2418,
+  "full_trainings": 19,
+  "tests_with_task_unit": 0,
+  "two_route_abs": 0.0002201610999466013,
+  "exchange_rate_error": 0.10916460856285859,
+  "budget": 625,
+  "headroom": 0.028066286878505764,
+  "endpoint": 0.7233319376304602,
+  "T1": 0.003149332662960025,
+  "learner_share_of_headroom": 0.11203109720212533,
+  "T3_free": 0.001285284528242503,
+  "T3_best": 0.008187412890015566,
+  "T2_lo": 0.016695081438589665,
+  "T2_hi": 0.03203289852527058,
+  "T2_over_T1_lo": 5.301148917973667,
+  "T2_over_T1_hi": 10.171328961851618,
+  "valid_fz": 0.34728580771746237,
+  "valid_ft": 0.5222150676110754,
+  "mean_trend": -0.137998161745238,
+  "tie_band_hi": 0.01,
+  "tie_band_agreement": 0.5111111111111111,
+  "selected_span": 0.06059999999999999,
+  "size_rho": 0.4839964676691899,
+  "turn_lo": 18,
+  "turn_hi": 35,
+  "turn_runs": 12,
+  "turn_sign_p": 0.00048828125,
+  "hp_lo": 1.817115982938912,
+  "hp_hi": 2.0572425049477805,
+  "loro_offset_max": 2,
+  "forgone": 0.005466666666666675,
+  "share_saved_lo": 0.3,
+  "share_saved_hi": 0.64,
+  "risk_bound": 0.14285714285714285,
+  "folds": 108,
+  "pi_covered": 102,
+  "ci_covered": 53,
+  "single_run_rate": 0.3888888888888889,
+  "spent_share_run50": 0.6782965888842369,
+  "T3_over_T1": 2.599729455801694,
+  "pair_loss": 0.08395429098204266,
+  "deeper_score_never_pays_per_cycle": true
+ },
+ "abstract": {
+  "terms": 4,
+  "predictions": 5,
+  "predictions_hold": 5,
+  "tail_improvement": 16.492758172130912,
+  "deflation_mean": 3.8022158108026582,
+  "at_risk_share": 0.5948446800554653,
+  "at_risk_share_hi": 1.1413301183706848,
+  "conditions": 5,
+  "rows_without_i2": 3,
+  "instruments": 28,
+  "generators": 3,
+  "arms": 2,
+  "runs25": 12,
+  "runs50": 6,
+  "candidates": 2418,
+  "full_trainings": 19,
+  "tests_with_task_unit": 0,
+  "two_route_abs": 0.0002201610999466013,
+  "exchange_rate_error": 0.10916460856285859,
+  "budget": 625,
+  "headroom": 0.028066286878505764,
+  "endpoint": 0.7233319376304602,
+  "T1": 0.003149332662960025,
+  "learner_share_of_headroom": 0.11203109720212533,
+  "T3_free": 0.001285284528242503,
+  "T3_best": 0.008187412890015566,
+  "T2_lo": 0.016695081438589665,
+  "T2_hi": 0.03203289852527058,
+  "T2_over_T1_lo": 5.301148917973667,
+  "T2_over_T1_hi": 10.171328961851618,
+  "valid_fz": 0.34728580771746237,
+  "valid_ft": 0.5222150676110754,
+  "mean_trend": -0.137998161745238,
+  "tie_band_hi": 0.01,
+  "tie_band_agreement": 0.5111111111111111,
+  "selected_span": 0.06059999999999999,
+  "size_rho": 0.4839964676691899,
+  "turn_lo": 18,
+  "turn_hi": 35,
+  "turn_runs": 12,
+  "turn_sign_p": 0.00048828125,
+  "hp_lo": 1.817115982938912,
+  "hp_hi": 2.0572425049477805,
+  "loro_offset_max": 2,
+  "forgone": 0.005466666666666675,
+  "share_saved_lo": 0.3,
+  "share_saved_hi": 0.64,
+  "risk_bound": 0.14285714285714285,
+  "folds": 108,
+  "pi_covered": 102,
+  "ci_covered": 53,
+  "single_run_rate": 0.3888888888888889,
+  "spent_share_run50": 0.6782965888842369,
+  "T3_over_T1": 2.599729455801694,
+  "pair_loss": 0.08395429098204266,
+  "deeper_score_never_pays_per_cycle": true
+ }
+}

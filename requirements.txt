@@ -1,0 +1,14 @@
+# The analysis scripts use only the Python standard library (tested with Python 3.13.5).
+# The two figure scripts (make_figures.py, fig_ablation_patch.py) need matplotlib.
+# Versions below are the exact environment the committed outputs were produced with.
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+numpy==2.5.5
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6

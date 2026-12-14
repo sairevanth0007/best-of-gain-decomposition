@@ -1,0 +1,39 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.17}
+\setlength{\columnwidth}{252pt}
+% Data: ../data/h_*.dat, the per-state held-out loss shipped with the article.
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 1, horizontal sep=4mm, yticklabels at=edge left},
+  scale only axis, width=0.25\columnwidth, height=30mm, xmin=-3, xmax=53,
+  ymode=log, ymin=0.02, ymax=0.7, xtick={0,25,50}, ytick={0.03,0.1,0.3}, yticklabels={0.03,0.1,0.3},
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  title style={font=\footnotesize, yshift=-1mm}, every axis plot/.append style={mark size=1.3pt},
+  legend style={font=\tiny, draw=none, fill=none}]
+\nextgroupplot[title={Qwen}, ylabel={Target-token $H$}, legend columns=4, legend to name=hleg,
+  legend style={/tikz/every even column/.append style={column sep=2mm}}]
+\addplot[black, thick, mark=*] table[x=c, y=value] {../data/h_V2_qwen_vanilla.dat};
+\addplot[black!50, thick, mark=o] table[x=c, y=value] {../data/h_V2_qwen_llmatic.dat};
+\addplot[black, thick, densely dashed, mark=square*, mark options={solid}] table[x=c, y=value] {../data/h_V4_qwen_vanilla.dat};
+\addplot[black!50, thick, densely dashed, mark=square, mark options={solid}] table[x=c, y=value] {../data/h_V4_qwen_llmatic.dat};
+\legend{Vanilla dev, LLMatic dev, Vanilla test, LLMatic test}
+\nextgroupplot[title={DeepSeek}, xlabel={Adapter after cycle (0: base model)}]
+\addplot[black, thick, mark=*] table[x=c, y=value] {../data/h_V2_deepseek_vanilla.dat};
+\addplot[black!50, thick, mark=o] table[x=c, y=value] {../data/h_V2_deepseek_llmatic.dat};
+\addplot[black, thick, densely dashed, mark=square*, mark options={solid}] table[x=c, y=value] {../data/h_V4_deepseek_vanilla.dat};
+\addplot[black!50, thick, densely dashed, mark=square, mark options={solid}] table[x=c, y=value] {../data/h_V4_deepseek_llmatic.dat};
+\nextgroupplot[title={Mistral}]
+\addplot[black, thick, mark=*] table[x=c, y=value] {../data/h_V2_mistral_vanilla.dat};
+\addplot[black!50, thick, mark=o] table[x=c, y=value] {../data/h_V2_mistral_llmatic.dat};
+\addplot[black, thick, densely dashed, mark=square*, mark options={solid}] table[x=c, y=value] {../data/h_V4_mistral_vanilla.dat};
+\addplot[black!50, thick, densely dashed, mark=square, mark options={solid}] table[x=c, y=value] {../data/h_V4_mistral_llmatic.dat};
+\end{groupplot}
+\node[anchor=north] at ([yshift=-7mm]group c2r1.south) {\pgfplotslegendfromname{hleg}};
+\end{tikzpicture}
+\end{document}

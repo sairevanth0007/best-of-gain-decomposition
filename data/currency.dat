@@ -1,0 +1,6 @@
+row lever accuracy multiplier
+T1 "fine-tuning against the frozen generator" 0.003149 1.504
+T3 "matching the corpus's own size distribution" 0.001285 1.174
+T3 "generating only in 10^6-10^7" 0.006002 2.282
+T3 "generating only in 10^6.5-10^7" 0.008187 3.262
+T2 "removing the selection score's own resolution" 0.016695 unreachable

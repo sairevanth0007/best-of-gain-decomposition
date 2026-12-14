@@ -1,0 +1,168 @@
+{
+ "pool_n": 2418,
+ "sigma_used": 0.04000000000000003,
+ "operating_point": 625,
+ "headroom_run25": 0.028066286878505764,
+ "drift": {
+  "measured_half_to_half": {
+   "point": 0.0006,
+   "ci_lo": -0.0195,
+   "ci_hi": 0.0207
+  },
+  "rows": [
+   {
+    "drift": "no drift",
+    "total_shift": 0.0,
+    "emax_exact_product": 0.6970710889531961,
+    "emax_pooled_mixture": 0.6970710889531974,
+    "gap_exact_minus_pooled": -1.2212453270876722e-15,
+    "pooled_understates": true,
+    "gap_as_share_of_headroom": -4.351289261647748e-14,
+    "emax_change_against_no_drift": 0.0
+   },
+   {
+    "drift": "measured point estimate",
+    "total_shift": 0.0006,
+    "emax_exact_product": 0.6974033107599938,
+    "emax_pooled_mixture": 0.6974032891540722,
+    "gap_exact_minus_pooled": 2.1605921607381617e-08,
+    "pooled_understates": true,
+    "gap_as_share_of_headroom": 7.698176000591035e-07,
+    "emax_change_against_no_drift": 0.00033222180679770563
+   },
+   {
+    "drift": "upper end of the interval",
+    "total_shift": 0.0207,
+    "emax_exact_product": 0.7092846095413984,
+    "emax_pooled_mixture": 0.709281707410378,
+    "gap_exact_minus_pooled": 2.9021310203880546e-06,
+    "pooled_understates": true,
+    "gap_as_share_of_headroom": 0.00010340274197833478,
+    "emax_change_against_no_drift": 0.012213520588202242
+   },
+   {
+    "drift": "twice the upper end",
+    "total_shift": 0.0414,
+    "emax_exact_product": 0.7241873492238798,
+    "emax_pooled_mixture": 0.7241777263379092,
+    "gap_exact_minus_pooled": 9.622885970617112e-06,
+    "pooled_understates": true,
+    "gap_as_share_of_headroom": 0.00034286280947219585,
+    "emax_change_against_no_drift": 0.0271162602706837
+   },
+   {
+    "drift": "lower end of the interval",
+    "total_shift": -0.0195,
+    "emax_exact_product": 0.6890067411349824,
+    "emax_pooled_mixture": 0.6890041244755903,
+    "gap_exact_minus_pooled": 2.616659392051801e-06,
+    "pooled_understates": true,
+    "gap_as_share_of_headroom": 9.323140618418388e-05,
+    "emax_change_against_no_drift": -0.008064347818213746
+   }
+  ],
+  "largest_gap": {
+   "drift": "twice the upper end",
+   "total_shift": 0.0414,
+   "emax_exact_product": 0.7241873492238798,
+   "emax_pooled_mixture": 0.7241777263379092,
+   "gap_exact_minus_pooled": 9.622885970617112e-06,
+   "pooled_understates": true,
+   "gap_as_share_of_headroom": 0.00034286280947219585,
+   "emax_change_against_no_drift": 0.0271162602706837
+  },
+  "direction_holds_in_all_rows": true
+ },
+ "distortion": {
+  "sigma": 0.04000000000000003,
+  "sigma_small": 0.002,
+  "displacement_measured": 0.058,
+  "rows": [
+   {
+    "phi": "phi(M) = M (A3 holds)",
+    "is_monotone_on_grid": true,
+    "oracle": 0.6360458488429069,
+    "delivered": 0.604484403714061,
+    "lambda": 0.031561445128845955,
+    "lambda_near_zero_noise": 0.003055360262135376,
+    "excess_over_baseline": 0.0,
+    "excess_near_zero_noise": 0.0
+   },
+   {
+    "phi": "a constant displacement of 0.058",
+    "is_monotone_on_grid": true,
+    "oracle": 0.6360458488429069,
+    "delivered": 0.6044844037140631,
+    "lambda": 0.031561445128843846,
+    "lambda_near_zero_noise": 0.0030553602620928544,
+    "excess_over_baseline": -2.1094237467877974e-15,
+    "excess_near_zero_noise": -4.2521541843143495e-14
+   },
+   {
+    "phi": "a monotone compression to 0.70 of merit",
+    "is_monotone_on_grid": true,
+    "oracle": 0.6360458488429069,
+    "delivered": 0.600075513506298,
+    "lambda": 0.03597033533660898,
+    "lambda_near_zero_noise": 0.001826590169848763,
+    "excess_over_baseline": 0.004408890207763028,
+    "excess_near_zero_noise": -0.001228770092286613
+   },
+   {
+    "phi": "a monotone compression to 0.40 of merit",
+    "is_monotone_on_grid": true,
+    "oracle": 0.6360458488429069,
+    "delivered": 0.5920476057356568,
+    "lambda": 0.04399824310725009,
+    "lambda_near_zero_noise": 0.0016073532983035266,
+    "excess_over_baseline": 0.012436797978404135,
+    "excess_near_zero_noise": -0.0014480069638318493
+   },
+   {
+    "phi": "a monotone convex distortion",
+    "is_monotone_on_grid": true,
+    "oracle": 0.6360458488429069,
+    "delivered": 0.6069320313466807,
+    "lambda": 0.029113817496226213,
+    "lambda_near_zero_noise": 0.0022187873389983848,
+    "excess_over_baseline": -0.002447627632619742,
+    "excess_near_zero_noise": -0.0008365729231369912
+   },
+   {
+    "phi": "a reversal over a window of 0.058",
+    "is_monotone_on_grid": false,
+    "oracle": 0.6360458488429069,
+    "delivered": 0.4484688631989036,
+    "lambda": 0.18757698564400332,
+    "lambda_near_zero_noise": 0.17535037149293053,
+    "excess_over_baseline": 0.15601554051515737,
+    "excess_near_zero_noise": 0.17229501123079516
+   },
+   {
+    "phi": "a reversal over a window of 0.116",
+    "is_monotone_on_grid": false,
+    "oracle": 0.6360458488429069,
+    "delivered": 0.3884374291717854,
+    "lambda": 0.24760841967112152,
+    "lambda_near_zero_noise": 0.25190412501747395,
+    "excess_over_baseline": 0.21604697454227556,
+    "excess_near_zero_noise": 0.24884876475533857
+   }
+  ],
+  "max_monotone_deviation": 0.012436797978404135,
+  "max_nonmonotone_excess": 0.21604697454227556,
+  "monotone_cost_at_zero_noise": 0.003055360262135376,
+  "nonmonotone_cost_at_zero_noise": 0.17535037149293053
+ },
+ "headline": {
+  "drift_largest_gap": 9.622885970617112e-06,
+  "drift_largest_gap_share_of_headroom": 0.00034286280947219585,
+  "drift_pooled_understates_everywhere": true,
+  "monotone_bias_changes_shortfall_by_at_most": 0.012436797978404135,
+  "displacement_changes_shortfall_by": -2.1094237467877974e-15,
+  "monotone_cost_at_zero_noise": 0.003055360262135376,
+  "nonmonotone_cost_at_zero_noise": 0.17535037149293053,
+  "baseline_shortfall": 0.031561445128845955,
+  "shortfall_from_s59_mixture_route": 0.03203289852527058
+ }
+}

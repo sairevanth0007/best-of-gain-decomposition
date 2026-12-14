@@ -1,0 +1,17 @@
+reading share
+learner_is_smallest 0.9870
+resolution_is_largest 0.9490
+full_ordering_T1_lt_T3_lt_T2 0.9490
+resolution_above_fine_tuning 0.9870
+resolution_above_best_proposal_lever 0.9490
+resolution_above_counted_total 0.9180
+resolution_above_fitted_total 0.5070
+sampling_rows_keep_their_order 1.0000
+# quantity median lo hi
+# T1_throughput 0.00296 0.00145 0.00399
+# T3_corpus 0.00118 0.00060 0.00160
+# T3_band67 0.00544 0.00247 0.00723
+# T3_band657 0.00737 0.00317 0.00975
+# t2 0.02255 0.00680 0.04337
+# headroom_fitted 0.02174 -0.00282 0.13882
+# headroom_counted 0.01043 0.00368 0.01421

@@ -1,0 +1,294 @@
+{
+  "ceilings": [
+    {
+      "ceiling": [
+        {
+          "agreement": 1.0,
+          "sigma": 0.0
+        },
+        {
+          "agreement": 0.9645303015358679,
+          "sigma": 0.01
+        },
+        {
+          "agreement": 0.9299816502591164,
+          "sigma": 0.02
+        },
+        {
+          "agreement": 0.9027010606215421,
+          "sigma": 0.0283
+        },
+        {
+          "agreement": 0.8670233383673807,
+          "sigma": 0.04
+        },
+        {
+          "agreement": 0.8419966913035758,
+          "sigma": 0.049
+        },
+        {
+          "agreement": 0.837508973792026,
+          "sigma": 0.0507
+        },
+        {
+          "agreement": 0.8142781480932172,
+          "sigma": 0.06
+        },
+        {
+          "agreement": 0.7713757520369827,
+          "sigma": 0.08
+        }
+      ],
+      "cut": -1.0,
+      "keys": 575,
+      "mean_gap": 0.10542060055445188,
+      "median_gap": 0.08629999999999993,
+      "share": 1.0
+    },
+    {
+      "ceiling": [
+        {
+          "agreement": 1.0,
+          "sigma": 0.0
+        },
+        {
+          "agreement": 0.9150136010101343,
+          "sigma": 0.01
+        },
+        {
+          "agreement": 0.8417894851217688,
+          "sigma": 0.02
+        },
+        {
+          "agreement": 0.7916044476964127,
+          "sigma": 0.0283
+        },
+        {
+          "agreement": 0.7365392625875666,
+          "sigma": 0.04
+        },
+        {
+          "agreement": 0.7044576640666204,
+          "sigma": 0.049
+        },
+        {
+          "agreement": 0.699211142308125,
+          "sigma": 0.0507
+        },
+        {
+          "agreement": 0.6742310662075452,
+          "sigma": 0.06
+        },
+        {
+          "agreement": 0.6361227061284185,
+          "sigma": 0.08
+        }
+      ],
+      "cut": 0.5333,
+      "keys": 245,
+      "mean_gap": 0.04092660816983363,
+      "median_gap": 0.035499999999999976,
+      "share": 0.5
+    },
+    {
+      "ceiling": [
+        {
+          "agreement": 1.0,
+          "sigma": 0.0
+        },
+        {
+          "agreement": 0.7622191248077705,
+          "sigma": 0.01
+        },
+        {
+          "agreement": 0.6624934192843565,
+          "sigma": 0.02
+        },
+        {
+          "agreement": 0.620512914435481,
+          "sigma": 0.0283
+        },
+        {
+          "agreement": 0.5875011697438637,
+          "sigma": 0.04
+        },
+        {
+          "agreement": 0.5720727714756716,
+          "sigma": 0.049
+        },
+        {
+          "agreement": 0.5697392376853591,
+          "sigma": 0.0507
+        },
+        {
+          "agreement": 0.5592166703367193,
+          "sigma": 0.06
+        },
+        {
+          "agreement": 0.544651163665066,
+          "sigma": 0.08
+        }
+      ],
+      "cut": 0.6367,
+      "keys": 30,
+      "mean_gap": 0.012751328295319695,
+      "median_gap": 0.010633333333333272,
+      "share": 0.1
+    },
+    {
+      "ceiling": [
+        {
+          "agreement": 1.0,
+          "sigma": 0.0
+        },
+        {
+          "agreement": 0.5870618990865817,
+          "sigma": 0.01
+        },
+        {
+          "agreement": 0.5439583962682277,
+          "sigma": 0.02
+        },
+        {
+          "agreement": 0.5311170375157978,
+          "sigma": 0.0283
+        },
+        {
+          "agreement": 0.5220333450113407,
+          "sigma": 0.04
+        },
+        {
+          "agreement": 0.5179913340763327,
+          "sigma": 0.049
+        },
+        {
+          "agreement": 0.5173887021165782,
+          "sigma": 0.0507
+        },
+        {
+          "agreement": 0.5146956026739637,
+          "sigma": 0.06
+        },
+        {
+          "agreement": 0.5110234635075932,
+          "sigma": 0.08
+        }
+      ],
+      "cut": 0.6694,
+      "keys": 3,
+      "mean_gap": 0.00312681538692264,
+      "median_gap": 0.0035000000000000586,
+      "share": 0.02
+    }
+  ],
+  "headline": {
+    "ceiling_top_decile": 0.5875011697438637,
+    "ceiling_top_two_percent": 0.5220333450113407,
+    "ceiling_whole_pool": 0.8670233383673807,
+    "observed_all_pairs": 0.6390532544378699,
+    "observed_within_funnel": 0.5405405405405406,
+    "share_of_attainable_all_pairs": 0.7370658045274973,
+    "validation_reliability": -4.35342904153075,
+    "validation_sd_over_sigma": 0.4321992159649319,
+    "within_funnel_over_top_decile_ceiling": 0.9200671732725284
+  },
+  "merit": {
+    "keys": 575,
+    "mean_gap": 0.10542060055445188,
+    "median_gap": 0.08629999999999993,
+    "sd": 0.0945962479602267
+  },
+  "observed": {
+    "all_pairs": 0.6390532544378699,
+    "below_001": 0.5111111111111111,
+    "within_funnel": 0.5405405405405406
+  },
+  "pair_draws": 400000,
+  "restriction": {
+    "design": [
+      {
+        "reliability": 0.0,
+        "sd_needed": 0.04,
+        "times_the_set_used": 2.3137478344734865
+      },
+      {
+        "reliability": 0.25,
+        "sd_needed": 0.046188021535170064,
+        "times_the_set_used": 2.6716858701403625
+      },
+      {
+        "reliability": 0.5,
+        "sd_needed": 0.056568542494923796,
+        "times_the_set_used": 3.2721335674237837
+      },
+      {
+        "reliability": 0.8,
+        "sd_needed": 0.0894427190999916,
+        "times_the_set_used": 5.173697440675649
+      },
+      {
+        "reliability": 0.9,
+        "sd_needed": 0.1264911064067352,
+        "times_the_set_used": 7.316713088218473
+      }
+    ],
+    "identified": false,
+    "reliability": -4.35342904153075,
+    "seed_sd_of_the_criterion": 0.002563479777846623,
+    "sets": [
+      {
+        "name": "the 19 fully trained models",
+        "reliability": -4.35342904153075,
+        "sd": 0.017287968638597277
+      },
+      {
+        "name": "the whole generated pool",
+        "reliability": 0.8296060113349121,
+        "sd": 0.09690202588189323
+      },
+      {
+        "keys": 58,
+        "name": "the top 10% of architecture means",
+        "reliability": -5.657325025021588,
+        "sd": 0.01550279881177332
+      },
+      {
+        "keys": 12,
+        "name": "the top 2% of architecture means",
+        "reliability": -17.843872270407434,
+        "sd": 0.009214566644556324
+      }
+    ],
+    "validation_n": 19,
+    "validation_sd": 0.017287968638597277
+  },
+  "seed": 20261206,
+  "share_of_attainable": {
+    "all_pairs": 0.7370658045274973,
+    "below_001": 0.5895009839914365,
+    "within_funnel": 0.6234440488746097
+  },
+  "sigma_e": 0.04,
+  "sigma_needed": [
+    {
+      "sigma": 0.1272250670517609,
+      "target": 0.7
+    },
+    {
+      "sigma": 0.09183463392384683,
+      "target": 0.75
+    },
+    {
+      "sigma": 0.0661954866433423,
+      "target": 0.8
+    },
+    {
+      "sigma": 0.0291482935852366,
+      "target": 0.9
+    },
+    {
+      "sigma": 0.014155778251069392,
+      "target": 0.95
+    }
+  ]
+}

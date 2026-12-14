@@ -1,0 +1,337 @@
+{
+ "loro_audit": {
+  "folds": 108,
+  "cells": [
+   {
+    "horizon": 25,
+    "metric": "yield",
+    "k": 12,
+    "pi": 11,
+    "ci": 7,
+    "df": 10,
+    "pi_width": 1.502628297021628,
+    "ci_width": 0.48302464196759803,
+    "df_width": 1.1222886893460273,
+    "df_level": 0.8333333333333334
+   },
+   {
+    "horizon": 25,
+    "metric": "best",
+    "k": 12,
+    "pi": 11,
+    "ci": 7,
+    "df": 10,
+    "pi_width": 1.001687660077147,
+    "ci_width": 0.2733688274653373,
+    "df_width": 0.836474358974359,
+    "df_level": 0.8333333333333334
+   },
+   {
+    "horizon": 25,
+    "metric": "mean",
+    "k": 12,
+    "pi": 11,
+    "ci": 4,
+    "df": 10,
+    "pi_width": 1.6474875971599114,
+    "ci_width": 0.5683729055830063,
+    "df_width": 1.4034615384615385,
+    "df_level": 0.8333333333333334
+   },
+   {
+    "horizon": 25,
+    "metric": "median",
+    "k": 12,
+    "pi": 11,
+    "ci": 4,
+    "df": 10,
+    "pi_width": 1.7193910840583682,
+    "ci_width": 0.6252053171828672,
+    "df_width": 1.37455680632732,
+    "df_level": 0.8333333333333334
+   },
+   {
+    "horizon": 25,
+    "metric": "duplicates",
+    "k": 12,
+    "pi": 11,
+    "ci": 6,
+    "df": 10,
+    "pi_width": 1.07359961470572,
+    "ci_width": 0.2965912918131108,
+    "df_width": 0.7512285867690776,
+    "df_level": 0.8333333333333334
+   },
+   {
+    "horizon": 25,
+    "metric": "selected",
+    "k": 12,
+    "pi": 12,
+    "ci": 5,
+    "df": 10,
+    "pi_width": 1.3133892807985765,
+    "ci_width": 0.3887063740492369,
+    "df_width": 0.9509037697043322,
+    "df_level": 0.8333333333333334
+   },
+   {
+    "horizon": 50,
+    "metric": "yield",
+    "k": 6,
+    "pi": 6,
+    "ci": 3,
+    "df": 4,
+    "pi_width": 1.729293498270783,
+    "ci_width": 0.6536685985948829,
+    "df_width": 0.8335904461804091,
+    "df_level": 0.6666666666666666
+   },
+   {
+    "horizon": 50,
+    "metric": "best",
+    "k": 6,
+    "pi": 6,
+    "ci": 3,
+    "df": 4,
+    "pi_width": 1.5298710853769222,
+    "ci_width": 0.5028244342021719,
+    "df_width": 0.7264514506722267,
+    "df_level": 0.6666666666666666
+   },
+   {
+    "horizon": 50,
+    "metric": "mean",
+    "k": 6,
+    "pi": 6,
+    "ci": 3,
+    "df": 4,
+    "pi_width": 1.879826214535715,
+    "ci_width": 0.8371072685242087,
+    "df_width": 1.0496518607442975,
+    "df_level": 0.6666666666666666
+   },
+   {
+    "horizon": 50,
+    "metric": "median",
+    "k": 6,
+    "pi": 6,
+    "ci": 3,
+    "df": 4,
+    "pi_width": 1.8562012843555655,
+    "ci_width": 0.8152370091314655,
+    "df_width": 1.0045693486826064,
+    "df_level": 0.6666666666666666
+   },
+   {
+    "horizon": 50,
+    "metric": "duplicates",
+    "k": 6,
+    "pi": 5,
+    "ci": 4,
+    "df": 4,
+    "pi_width": 1.6942872795036836,
+    "ci_width": 0.6740647924447432,
+    "df_width": 0.8788437110202442,
+    "df_level": 0.6666666666666666
+   },
+   {
+    "horizon": 50,
+    "metric": "selected",
+    "k": 6,
+    "pi": 6,
+    "ci": 4,
+    "df": 4,
+    "pi_width": 1.890087773386217,
+    "ci_width": 0.8644988109153472,
+    "df_width": 1.1866339874827967,
+    "df_level": 0.6666666666666666
+   }
+  ],
+  "prediction_interval": {
+   "interval": "95% prediction interval",
+   "nominal": 0.95,
+   "covered": 102,
+   "n": 108,
+   "empirical": 0.9444444444444444,
+   "ci": [
+    0.8840656320383764,
+    0.9742922703952911
+   ],
+   "p_vs_nominal": 0.6616580139229786,
+   "mean_width": 1.5053296779484215
+  },
+  "confidence_interval": {
+   "interval": "95% confidence interval for the mean",
+   "nominal": 0.95,
+   "covered": 53,
+   "n": 108,
+   "empirical": 0.49074074074074076,
+   "ci": [
+    0.3984089129623993,
+    0.5837086307368993
+   ],
+   "p_vs_nominal": 4.7026478934183425e-42,
+   "mean_width": 0.5343299794408407
+  },
+  "distribution_free": {
+   "interval": "range of the other runs",
+   "nominal": 0.7777777777777778,
+   "covered": 84,
+   "n": 108,
+   "empirical": 0.7777777777777778,
+   "ci": [
+    0.690599159671027,
+    0.8458745293500152
+   ],
+   "p_vs_nominal": 1.0,
+   "mean_width": 1.0309760168859938,
+   "expected_covered": 84.0,
+   "exact": "(k-2)/k per cell, exact under exchangeability",
+   "matches_exact": true
+  },
+  "per_metric": {
+   "yield": {
+    "n": 18,
+    "pi": 17,
+    "ci": 10,
+    "df": 14
+   },
+   "best": {
+    "n": 18,
+    "pi": 17,
+    "ci": 10,
+    "df": 14
+   },
+   "mean": {
+    "n": 18,
+    "pi": 17,
+    "ci": 7,
+    "df": 14
+   },
+   "median": {
+    "n": 18,
+    "pi": 17,
+    "ci": 7,
+    "df": 14
+   },
+   "duplicates": {
+    "n": 18,
+    "pi": 16,
+    "ci": 10,
+    "df": 14
+   },
+   "selected": {
+    "n": 18,
+    "pi": 18,
+    "ci": 9,
+    "df": 14
+   }
+  },
+  "per_horizon": {
+   "25": {
+    "n": 72,
+    "pi": 67,
+    "ci": 33,
+    "df": 60
+   },
+   "50": {
+    "n": 36,
+    "pi": 35,
+    "ci": 20,
+    "df": 24
+   }
+  },
+  "width_ratio_pi_over_ci": 2.817228558883597,
+  "reading": "the prediction interval is the object a single run should be compared against and it is calibrated here; the confidence interval for the mean, read as a statement about one run, covers far less than its nominal level, which is the quantitative form of the argument of Section 3.4"
+ },
+ "register": [
+  {
+   "what": "the cycle of the memorisation turn",
+   "predicted": "95% prediction interval [7.0, 47.6] from the first six runs",
+   "measured": "six held-out runs of the current pipeline at 26, 28, 34, 35, 39, 41",
+   "hit": 6,
+   "of": 6,
+   "landed": true,
+   "section": "sec:turnval",
+   "source": "s36, s45"
+  },
+  {
+   "what": "the same turn, distribution-free",
+   "predicted": "the range of the six, [18, 35], at level 0.857",
+   "measured": "four of the six held-out minima inside it, both misses later",
+   "hit": 4,
+   "of": 6,
+   "landed": true,
+   "section": "sec:conformal",
+   "source": "s45"
+  },
+  {
+   "what": "the stopping threshold, transferred run by run",
+   "predicted": "a threshold fitted on five runs locates the sixth run's minimum",
+   "measured": "6 of 6 leave-one-run-out splits return 2.00 and fire 0 to 2 cycles late",
+   "hit": 6,
+   "of": 6,
+   "landed": true,
+   "section": "sec:stoprule",
+   "source": "s40"
+  },
+  {
+   "what": "the proxy resolution curve",
+   "predicted": "five resolution bands predicted from replicate spread alone, with no full training",
+   "measured": "5 of 5 predictions inside the observed Wilson interval (mean absolute error 0.066)",
+   "hit": 5,
+   "of": 5,
+   "landed": true,
+   "section": "sec:proxypooled",
+   "source": "s23"
+  },
+  {
+   "what": "the slope of the budget curve",
+   "predicted": "0.0167 per e-fold from the pool's order statistics, nothing fitted to the curve",
+   "measured": "0.0187 measured",
+   "hit": 1,
+   "of": 1,
+   "landed": true,
+   "section": "sec:ceiling",
+   "source": "s39"
+  },
+  {
+   "what": "the throughput gain, by two routes",
+   "predicted": "0.0116 from the exact expected maximum of n draws",
+   "measured": "0.0116 from the independently fitted budget curve, agreeing to 0.0002 (3.0% of the effect)",
+   "hit": 1,
+   "of": 1,
+   "landed": true,
+   "section": "sec:throughput",
+   "source": "s42"
+  }
+ ],
+ "register_landed": 6,
+ "register_size": 6,
+ "headline": {
+  "folds": 108,
+  "pi_covered": 102,
+  "pi_empirical": 0.9444444444444444,
+  "pi_ci": [
+   0.8840656320383764,
+   0.9742922703952911
+  ],
+  "pi_width": 1.5053296779484215,
+  "ci_covered": 53,
+  "ci_empirical": 0.49074074074074076,
+  "ci_ci": [
+   0.3984089129623993,
+   0.5837086307368993
+  ],
+  "ci_width": 0.5343299794408407,
+  "ci_p": 4.7026478934183425e-42,
+  "df_covered": 84,
+  "df_empirical": 0.7777777777777778,
+  "df_width": 1.0309760168859938,
+  "df_expected": 84.0,
+  "df_matches_exact": true,
+  "width_ratio": 2.817228558883597,
+  "register_landed": 6,
+  "register_size": 6
+ }
+}

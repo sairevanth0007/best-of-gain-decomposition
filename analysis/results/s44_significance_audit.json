@@ -1,0 +1,696 @@
+{
+ "register": [
+  {
+   "family": "validity",
+   "claim": "valid share rises from block 1-5 to the maximum",
+   "registered": true,
+   "source": "s13_yield_hump",
+   "path": "cycle15_vs_first_cluster/p",
+   "unit": "run cluster",
+   "p": 0.006491857554657532,
+   "p_holm": 0.03245928777328766,
+   "p_holm_confirmatory": 0.07790229065589038
+  },
+  {
+   "family": "validity",
+   "claim": "valid share falls from the maximum to block 21-25",
+   "registered": true,
+   "source": "s13_yield_hump",
+   "path": "peak_vs_last_cluster/p",
+   "unit": "run cluster",
+   "p": 0.14698666260138404,
+   "p_holm": 0.15854185621431546,
+   "p_holm_confirmatory": 1.0
+  },
+  {
+   "family": "validity",
+   "claim": "fine-tuned beats the frozen generator on validity",
+   "registered": true,
+   "source": "s42_throughput_bestofn",
+   "path": "frozen_cluster/p",
+   "unit": "generator family",
+   "p": 0.07927092810715773,
+   "p_holm": 0.15854185621431546,
+   "p_holm_confirmatory": 0.6421059684246304
+  },
+  {
+   "family": "validity",
+   "claim": "shape errors fall over the cycles",
+   "registered": true,
+   "source": "s4_failure_modes",
+   "path": "trends/shape/sign_p",
+   "unit": "run",
+   "p": 0.03857421875,
+   "p_holm": 0.154296875,
+   "p_holm_confirmatory": 0.42431640625
+  },
+  {
+   "family": "validity",
+   "claim": "answers with no code rise over the cycles",
+   "registered": true,
+   "source": "s4_failure_modes",
+   "path": "trends/no code/sign_p",
+   "unit": "run",
+   "p": 0.03857421875,
+   "p_holm": 0.154296875,
+   "p_holm_confirmatory": 0.42431640625
+  },
+  {
+   "family": "no-trend",
+   "claim": "pooled best-accuracy trend over 25 cycles",
+   "registered": true,
+   "source": "s6_trend_meta",
+   "path": "25_best/meta/random/3",
+   "unit": "run",
+   "p": 0.07134510760273671,
+   "p_holm": 0.499415753219157,
+   "p_holm_confirmatory": 0.6421059684246304
+  },
+  {
+   "family": "no-trend",
+   "claim": "pooled mean-accuracy trend over 25 cycles",
+   "registered": true,
+   "source": "s6_trend_meta",
+   "path": "25_mean/meta/random/3",
+   "unit": "run",
+   "p": 0.3422048459170548,
+   "p_holm": 1.0,
+   "p_holm_confirmatory": 1.0
+  },
+  {
+   "family": "no-trend",
+   "claim": "pooled best-accuracy trend over 50 cycles",
+   "registered": true,
+   "source": "s6_trend_meta",
+   "path": "50_best/meta/random/3",
+   "unit": "run",
+   "p": 0.5934650817377389,
+   "p_holm": 1.0,
+   "p_holm_confirmatory": 1.0
+  },
+  {
+   "family": "no-trend",
+   "claim": "the cycle index reaches the per-cycle best accuracy",
+   "registered": true,
+   "source": "s35_cycle_synchrony",
+   "path": "headline/p_best_perm",
+   "unit": "run",
+   "p": 0.23094226443389151,
+   "p_holm": 1.0,
+   "p_holm_confirmatory": 1.0
+  },
+  {
+   "family": "no-trend",
+   "claim": "the cycle index reaches its five-cycle average",
+   "registered": true,
+   "source": "s35_cycle_synchrony",
+   "path": "headline/p_bestma_perm",
+   "unit": "run",
+   "p": 0.9597600599850038,
+   "p_holm": 1.0,
+   "p_holm_confirmatory": 1.0
+  },
+  {
+   "family": "no-trend",
+   "claim": "records arrive faster than a fixed sampler over 25 cycles",
+   "registered": true,
+   "source": "s5_record_test",
+   "path": "h25/p",
+   "unit": "run",
+   "p": 0.41382560420412684,
+   "p_holm": 1.0,
+   "p_holm_confirmatory": 1.0
+  },
+  {
+   "family": "no-trend",
+   "claim": "records arrive faster than a fixed sampler over 50 cycles",
+   "registered": true,
+   "source": "s5_record_test",
+   "path": "h50/p",
+   "unit": "run",
+   "p": 0.9990838871188739,
+   "p_holm": 1.0,
+   "p_holm_confirmatory": 1.0
+  },
+  {
+   "family": "losses",
+   "claim": "the cycle index reaches the held-out loss",
+   "registered": true,
+   "source": "s35_cycle_synchrony",
+   "path": "headline/p_H_perm",
+   "unit": "run",
+   "p": 0.00024993751562109475,
+   "p_holm": 0.0012496875781054738,
+   "p_holm_confirmatory": 0.0034991252186953262
+  },
+  {
+   "family": "losses",
+   "claim": "the cycle index reaches the training loss",
+   "registered": true,
+   "source": "s35_cycle_synchrony",
+   "path": "headline/p_P_perm",
+   "unit": "run",
+   "p": 0.00024993751562109475,
+   "p_holm": 0.0012496875781054738,
+   "p_holm_confirmatory": 0.0034991252186953262
+  },
+  {
+   "family": "losses",
+   "claim": "the held-out loss turns in every run of both pipelines",
+   "registered": false,
+   "source": "s36_turn_validation",
+   "path": "all_turn/sign_p",
+   "unit": "run",
+   "p": 0.00048828125,
+   "p_holm": 0.00146484375,
+   "p_bh": 0.0030924479166666665
+  },
+  {
+   "family": "losses",
+   "claim": "the turn location shifts between pipelines",
+   "registered": false,
+   "source": "s36_turn_validation",
+   "path": "shift_exact/p_perm",
+   "unit": "run",
+   "p": 0.1406926406926407,
+   "p_holm": 0.1406926406926407,
+   "p_bh": 0.16707251082251084
+  },
+  {
+   "family": "losses",
+   "claim": "the turn depth differs between pipelines",
+   "registered": false,
+   "source": "s36_turn_validation",
+   "path": "depth_exact/p_perm",
+   "unit": "run",
+   "p": 0.012987012987012988,
+   "p_holm": 0.025974025974025976,
+   "p_bh": 0.02741702741702742
+  },
+  {
+   "family": "score",
+   "claim": "the score agrees with full training over all pairs",
+   "registered": false,
+   "source": "s31_funnel_decomposition",
+   "path": "split/all/p_holm",
+   "unit": "ordered pair",
+   "p": 0.0014884047504736008,
+   "p_holm": 0.007442023752368004,
+   "p_bh": 0.005623502726319064
+  },
+  {
+   "family": "score",
+   "claim": "agreement inside one funnel differs from chance",
+   "registered": false,
+   "source": "s31_funnel_decomposition",
+   "path": "split/within/p_holm",
+   "unit": "ordered pair",
+   "p": 0.7634655895866753,
+   "p_holm": 0.7634655895866753,
+   "p_bh": 0.7652094207941007
+  },
+  {
+   "family": "score",
+   "claim": "agreement across two funnels differs from chance",
+   "registered": false,
+   "source": "s31_funnel_decomposition",
+   "path": "split/between/p_holm",
+   "unit": "ordered pair",
+   "p": 0.0008011767441177323,
+   "p_holm": 0.004807060464706393,
+   "p_bh": 0.0038055895345592283
+  },
+  {
+   "family": "score",
+   "claim": "the outcome differs between funnels",
+   "registered": false,
+   "source": "s31_funnel_decomposition",
+   "path": "kruskal/p",
+   "unit": "model",
+   "p": 0.1006298557698081,
+   "p_holm": 0.2012597115396162,
+   "p_bh": 0.12746448397509028
+  },
+  {
+   "family": "score",
+   "claim": "the frozen funnel ends lowest",
+   "registered": false,
+   "source": "s31_funnel_decomposition",
+   "path": "frozen_vs_rest/p_exact",
+   "unit": "model",
+   "p": 0.04196766425868593,
+   "p_holm": 0.1259029927760578,
+   "p_bh": 0.06133735545500251
+  },
+  {
+   "family": "score",
+   "claim": "agreement clears chance above a score gap of 0.01",
+   "registered": false,
+   "source": "s18_score_resolution",
+   "path": "cumulative/0/sign_p_holm",
+   "unit": "ordered pair",
+   "p": 0.00017640117821579598,
+   "p_holm": 0.001234808247510572,
+   "p_bh": 0.0016758111930500618
+  },
+  {
+   "family": "score",
+   "claim": "the score orders architecture size",
+   "registered": false,
+   "source": "s17_size_score",
+   "path": "generated_distinct/p",
+   "unit": "parameter count",
+   "p": 1.8802366101635752e-15,
+   "p_holm": 1.5041892881308602e-14,
+   "p_bh": 3.572449559310793e-14
+  },
+  {
+   "family": "score",
+   "claim": "the proxy orders the one-epoch score by size",
+   "registered": false,
+   "source": "s14_size_proxy",
+   "path": "size/p",
+   "unit": "model",
+   "p": 0.0017758429662060203,
+   "p_holm": 0.007442023752368004,
+   "p_bh": 0.005623502726319064
+  },
+  {
+   "family": "mechanism",
+   "claim": "the competence phase dates to the first six cycles",
+   "registered": false,
+   "source": "s42_throughput_bestofn",
+   "path": "competence_phase/sweep/p_sweepwide",
+   "unit": "run",
+   "p": 0.006899655017249137,
+   "p_holm": 0.034498275086245686,
+   "p_bh": 0.017881293431674036
+  },
+  {
+   "family": "mechanism",
+   "claim": "the strongest three-cycle window is stronger than chance",
+   "registered": false,
+   "source": "s42_throughput_bestofn",
+   "path": "competence_phase/perm_p",
+   "unit": "run",
+   "p": 0.05414729263536823,
+   "p_holm": 0.09375,
+   "p_bh": 0.07348561143371403
+  },
+  {
+   "family": "mechanism",
+   "claim": "the yield trend runs against the mean-accuracy trend",
+   "registered": false,
+   "source": "s13_yield_hump",
+   "path": "yield_vs/mean/p_perm",
+   "unit": "run",
+   "p": 0.017139914300428497,
+   "p_holm": 0.06855965720171399,
+   "p_bh": 0.03256583717081414
+  },
+  {
+   "family": "mechanism",
+   "claim": "the memorisation rise survives decontaminating the probe",
+   "registered": false,
+   "source": "s28_probe_contamination",
+   "path": "run_level/clean_probes/sign_p",
+   "unit": "run",
+   "p": 0.03125,
+   "p_holm": 0.09375,
+   "p_bh": 0.049479166666666664
+  },
+  {
+   "family": "mechanism",
+   "claim": "a contaminated probe understates the rise",
+   "registered": false,
+   "source": "s28_probe_contamination",
+   "path": "run_level/paired/sign_p",
+   "unit": "run",
+   "p": 0.03125,
+   "p_holm": 0.09375,
+   "p_bh": 0.049479166666666664
+  },
+  {
+   "family": "series",
+   "claim": "the per-cycle best accuracy is non-stationary in some run",
+   "registered": false,
+   "source": "s12_stationarity",
+   "path": "brown_best/p",
+   "unit": "run",
+   "p": 0.0075289656554416995,
+   "p_holm": 0.0225868969663251,
+   "p_bh": 0.017881293431674036
+  },
+  {
+   "family": "series",
+   "claim": "the parameter count drifts over the cycles",
+   "registered": false,
+   "source": "s10_param_drift",
+   "path": "sign_p",
+   "unit": "run",
+   "p": 0.5078125,
+   "p_holm": 1.0,
+   "p_bh": 0.5675551470588235
+  },
+  {
+   "family": "series",
+   "claim": "the per-cycle series is serially correlated",
+   "registered": false,
+   "source": "s12_stationarity",
+   "path": "holm_runs_test/p_holm/0",
+   "unit": "run",
+   "p": 0.7652094207941007,
+   "p_holm": 1.0,
+   "p_bh": 0.7652094207941007
+  }
+ ],
+ "families": {
+  "validity": {
+   "size": 5,
+   "registered": 5,
+   "n_reject_raw": 3,
+   "n_reject_holm": 1,
+   "members": [
+    "valid share rises from block 1-5 to the maximum",
+    "valid share falls from the maximum to block 21-25",
+    "fine-tuned beats the frozen generator on validity",
+    "shape errors fall over the cycles",
+    "answers with no code rise over the cycles"
+   ]
+  },
+  "no-trend": {
+   "size": 7,
+   "registered": 7,
+   "n_reject_raw": 0,
+   "n_reject_holm": 0,
+   "members": [
+    "pooled best-accuracy trend over 25 cycles",
+    "pooled mean-accuracy trend over 25 cycles",
+    "pooled best-accuracy trend over 50 cycles",
+    "the cycle index reaches the per-cycle best accuracy",
+    "the cycle index reaches its five-cycle average",
+    "records arrive faster than a fixed sampler over 25 cycles",
+    "records arrive faster than a fixed sampler over 50 cycles"
+   ]
+  },
+  "losses": {
+   "size": 5,
+   "registered": 2,
+   "n_reject_raw": 4,
+   "n_reject_holm": 4,
+   "members": [
+    "the cycle index reaches the held-out loss",
+    "the cycle index reaches the training loss",
+    "the held-out loss turns in every run of both pipelines",
+    "the turn location shifts between pipelines",
+    "the turn depth differs between pipelines"
+   ]
+  },
+  "score": {
+   "size": 8,
+   "registered": 0,
+   "n_reject_raw": 6,
+   "n_reject_holm": 5,
+   "members": [
+    "the score agrees with full training over all pairs",
+    "agreement inside one funnel differs from chance",
+    "agreement across two funnels differs from chance",
+    "the outcome differs between funnels",
+    "the frozen funnel ends lowest",
+    "agreement clears chance above a score gap of 0.01",
+    "the score orders architecture size",
+    "the proxy orders the one-epoch score by size"
+   ]
+  },
+  "mechanism": {
+   "size": 5,
+   "registered": 0,
+   "n_reject_raw": 4,
+   "n_reject_holm": 1,
+   "members": [
+    "the competence phase dates to the first six cycles",
+    "the strongest three-cycle window is stronger than chance",
+    "the yield trend runs against the mean-accuracy trend",
+    "the memorisation rise survives decontaminating the probe",
+    "a contaminated probe understates the rise"
+   ]
+  },
+  "series": {
+   "size": 3,
+   "registered": 0,
+   "n_reject_raw": 1,
+   "n_reject_holm": 1,
+   "members": [
+    "the per-cycle best accuracy is non-stationary in some run",
+    "the parameter count drifts over the cycles",
+    "the per-cycle series is serially correlated"
+   ]
+  }
+ },
+ "overall": {
+  "n_tests": 33,
+  "n_with_p": 33,
+  "n_confirmatory": 14,
+  "n_exploratory": 19,
+  "confirmatory_reject_raw": 5,
+  "confirmatory_reject_holm": 2,
+  "exploratory_reject_raw": 13,
+  "exploratory_reject_bh": 12,
+  "n_changed_by_adjustment": 4
+ },
+ "repaired": [
+  {
+   "claim": "the valid share rises to its maximum",
+   "source": "s13_yield_hump",
+   "old_method": "pooled binomial z over 1,500 candidates",
+   "p_old": 2.7661561929903655e-10,
+   "new_method": "two-proportion z at the run-cluster design effect",
+   "p_new": 0.006491857554657532,
+   "ratio": 23468875.586665552,
+   "crosses_005": false
+  },
+  {
+   "claim": "the valid share falls from its maximum",
+   "source": "s13_yield_hump",
+   "old_method": "pooled binomial z over 1,500 candidates",
+   "p_old": 0.0007715001307679881,
+   "new_method": "two-proportion z at the run-cluster design effect",
+   "p_new": 0.14698666260138404,
+   "ratio": 190.52059324353775,
+   "crosses_005": true
+  },
+  {
+   "claim": "block 16-20 against block 21-25",
+   "source": "s13_yield_hump",
+   "old_method": "pooled binomial z over 1,500 candidates",
+   "p_old": 0.023282490504568987,
+   "new_method": "two-proportion z at the run-cluster design effect",
+   "p_new": 0.3278600996868066,
+   "ratio": 14.081831134966722,
+   "crosses_005": true
+  },
+  {
+   "claim": "the competence phase dates to the first six cycles",
+   "source": "s42_throughput_bestofn",
+   "old_method": "t approximation on 6K pooled (run, cycle) pairs",
+   "p_old": 0.004571153877226406,
+   "new_method": "cycle-order permutation, corrected over the whole K sweep",
+   "p_new": 0.006899655017249137,
+   "ratio": 1.5093902333114135,
+   "crosses_005": false
+  },
+  {
+   "claim": "the cycle index reaches the held-out loss",
+   "source": "s35_cycle_synchrony",
+   "old_method": "F on 49 and 245 df, one observation per cell",
+   "p_old": 2.3823801318401654e-78,
+   "new_method": "cycle-order permutation within each run",
+   "p_new": 0.00024993751562109475,
+   "ratio": 1.0491084620825873e+74,
+   "crosses_005": false
+  },
+  {
+   "claim": "the cycle index reaches the per-cycle best accuracy",
+   "source": "s35_cycle_synchrony",
+   "old_method": "F on 49 and 245 df, one observation per cell",
+   "p_old": 0.2237870809538605,
+   "new_method": "cycle-order permutation within each run",
+   "p_new": 0.23094226443389151,
+   "ratio": 1.031973174901487,
+   "crosses_005": false
+  },
+  {
+   "claim": "the frozen funnel ends lowest",
+   "source": "s31_funnel_decomposition",
+   "old_method": "rank-sum normal approximation, 5 against 14",
+   "p_old": 0.04166966530697014,
+   "new_method": "exact rank-sum over all 11,628 assignments",
+   "p_new": 0.04196766425868593,
+   "ratio": 1.0071514601694183,
+   "crosses_005": false
+  },
+  {
+   "claim": "the turn location shifts between pipelines",
+   "source": "s36_turn_validation",
+   "old_method": "Welch t, 6 against 6",
+   "p_old": 0.12263902470157889,
+   "new_method": "exact permutation over all 924 assignments",
+   "p_new": 0.1406926406926407,
+   "ratio": 1.1472093897924596,
+   "crosses_005": false
+  },
+  {
+   "claim": "the per-cycle best accuracy is non-stationary somewhere",
+   "source": "s12_stationarity",
+   "old_method": "Fisher's combination, which assumes the six runs independent",
+   "p_old": 0.004876294822266258,
+   "new_method": "Brown's combination at the observed between-run correlation",
+   "p_new": 0.0075289656554416995,
+   "ratio": 1.543993119747959,
+   "crosses_005": false
+  },
+  {
+   "claim": "the memorisation rise survives decontamination",
+   "source": "s28_probe_contamination",
+   "old_method": "sign test over 12 probe-by-run values",
+   "p_old": 0.00048828125,
+   "new_method": "sign test over the 6 runs, probes averaged within run",
+   "p_new": 0.03125,
+   "ratio": 64.0,
+   "crosses_005": false
+  },
+  {
+   "claim": "a contaminated probe understates the rise",
+   "source": "s28_probe_contamination",
+   "old_method": "sign test over 12 pairs",
+   "p_old": 0.00634765625,
+   "new_method": "sign test over the 6 runs, splits averaged within run",
+   "p_new": 0.03125,
+   "ratio": 4.923076923076923,
+   "crosses_005": false
+  },
+  {
+   "claim": "the yield trend runs against the mean-accuracy trend",
+   "source": "s13_yield_hump",
+   "old_method": "t approximation to Spearman on 12 runs",
+   "p_old": 0.013905968814303827,
+   "new_method": "permutation distribution of Spearman",
+   "p_new": 0.017139914300428497,
+   "ratio": 1.232558085618472,
+   "crosses_005": false
+  }
+ ],
+ "n_repaired_crossing_005": 2,
+ "widened": [
+  {
+   "claim": "valid share of block 1-5",
+   "source": "s13_yield_hump",
+   "narrow_method": "binomial over 1,500 candidates",
+   "narrow": [
+    0.36891535887250687,
+    0.41829625301472034
+   ],
+   "wide_method": "effective sample size at the run-cluster design effect",
+   "wide": [
+    0.3378329508448283,
+    0.4517313384280495
+   ],
+   "width_narrow": 0.04938089414221347,
+   "width_wide": 0.11389838758322124,
+   "widening": 2.3065274447077035,
+   "contains_null_narrow": null,
+   "contains_null_wide": null
+  },
+  {
+   "claim": "valid share of the maximum block",
+   "source": "s13_yield_hump",
+   "narrow_method": "binomial over 1,500 candidates",
+   "narrow": [
+    0.48271210298038647,
+    0.5332470261280715
+   ],
+   "wide_method": "effective sample size at the run-cluster design effect",
+   "wide": [
+    0.44962647828354413,
+    0.5661562000209901
+   ],
+   "width_narrow": 0.05053492314768504,
+   "width_wide": 0.11652972173744597,
+   "widening": 2.3059245859916597,
+   "contains_null_narrow": null,
+   "contains_null_wide": null
+  },
+  {
+   "claim": "between-run agreement of the held-out loss profile",
+   "source": "s35_cycle_synchrony",
+   "narrow_method": "t interval over the 15 pairs",
+   "narrow": [
+    0.42893291626876107,
+    0.7721862668787663
+   ],
+   "wide_method": "delete-one-run jackknife",
+   "wide": [
+    0.2920386393640557,
+    0.9090805437834717
+   ],
+   "width_narrow": 0.3432533506100053,
+   "width_wide": 0.617041904419416,
+   "widening": 1.797628204714836,
+   "contains_null_narrow": null,
+   "contains_null_wide": null
+  },
+  {
+   "claim": "between-run agreement of the best-accuracy profile",
+   "source": "s35_cycle_synchrony",
+   "narrow_method": "t interval over the 15 pairs",
+   "narrow": [
+    -0.028176201413140423,
+    0.09451432978540264
+   ],
+   "wide_method": "delete-one-run jackknife",
+   "wide": [
+    -0.10113030250574984,
+    0.16746843087801205
+   ],
+   "width_narrow": 0.12269053119854306,
+   "width_wide": 0.2685987333837619,
+   "widening": 2.1892376759629797,
+   "contains_null_narrow": null,
+   "contains_null_wide": null
+  },
+  {
+   "claim": "what the validity gain is worth as best-of-n",
+   "source": "s42_throughput_bestofn",
+   "narrow_method": "one pooled factor over all candidates",
+   "narrow": null,
+   "wide_method": "pooled over the three generator families, 2 df",
+   "wide": [
+    -0.0032784250663505763,
+    0.025937034737005094
+   ]
+  }
+ ],
+ "throughput_yardstick": {
+  "point_pooled": 0.011569973110876442,
+  "point_cluster": 0.011329304835327257,
+  "ci_cluster": [
+   -0.0032784250663505763,
+   0.025937034737005094
+  ],
+  "contains_zero": true,
+  "n_clusters": 3,
+  "df": 2,
+  "all_same_sign": true
+ },
+ "clustering": {
+  "icc_finetuned": 0.0352961326608895,
+  "icc_frozen": 0.07404378815720775,
+  "n_clusters": 3,
+  "cluster_size": 125.0,
+  "deff": 5.376720449950297,
+  "sqrt_deff": 2.318775635966166,
+  "effective_n_per_block": 278.98047033742773,
+  "deff_frozen": 10.181429731493761,
+  "z_shrinkage": 2.318775635966166
+ }
+}

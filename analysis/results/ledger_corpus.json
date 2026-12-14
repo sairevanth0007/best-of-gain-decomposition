@@ -1,0 +1,104 @@
+{
+ "input": {
+  "path": "params_onepoch.dat",
+  "n": 3630,
+  "budget": 625,
+  "score_column": "accuracy",
+  "key_column": "params",
+  "where": "source=corpus"
+ },
+ "rows": {
+  "T4": {
+   "fitted_endpoint": 0.6930344834699469,
+   "headroom_fitted": 0.009639385294384795,
+   "distinct_keys": 2205,
+   "coverage": 0.5652892561983471,
+   "reachable": 5886.221893491124,
+   "reachable_lo": 5378.17917805589,
+   "reachable_hi": 6475.604926073196,
+   "counted_ceiling": 0.6901520750363881,
+   "headroom_counted": 0.006756976860825992,
+   "effective_budget": 537.8941225635872,
+   "effective_ratio": 0.8606305961017395,
+   "repeats_row": 0.000553193334382085
+  },
+  "T2": {
+   "scales": {
+    "within_key": {
+     "value": 0.04533874528417136,
+     "kind": "upper bound",
+     "note": "candidates of equal key are not replicates, so this carries the genuine spread within a key as if it were score error"
+    }
+   },
+   "shortfall": {
+    "within_key": 0.0130530145983897
+   },
+   "span": [
+    0.0130530145983897,
+    0.0130530145983897
+   ],
+   "note": "the shortfall is already an accuracy and needs no budget conversion; the integral is biased at the pool's own merit shape by an amount a parametric bootstrap measures, so the span is to be read as an order of magnitude and the ordering of the rows as the result"
+  }
+ },
+ "absent": {
+  "T1": "--valid-before and --valid-after not given: a yield gain cannot become an accuracy without them",
+  "T3": "no --lever given: this tool prices a measured multiplier and does not measure one, so the proposal row needs the user's own measurement"
+ },
+ "notes": [
+  "the repeat key fills I4, so the total is counted as well as fitted; the counted route needs no extrapolation about accuracy and is the one to lean on where the two disagree"
+ ],
+ "operating_point": {
+  "budget": 625,
+  "expected_best": 0.6833950981755621,
+  "pool_maximum": 0.6903,
+  "pool_sd": 0.08735063970400254
+ },
+ "conditions": [
+  {
+   "id": "I1",
+   "term": "T1",
+   "met": false,
+   "needs": "a per-cycle valid share and the score of every candidate",
+   "missing": "a valid share before and after the intervention being credited"
+  },
+  {
+   "id": "I2",
+   "term": "T2",
+   "met": true,
+   "needs": "the criterion the cheap score stands in for, on the same candidates, or a repeat key to read the score's spread off",
+   "missing": null
+  },
+  {
+   "id": "I3",
+   "term": "T3",
+   "met": false,
+   "needs": "the generator's own corpus and a disjoint screened held-out set",
+   "missing": "supplied by the user as a measured multiplier (--lever); this tool prices a multiplier and does not measure one"
+  },
+  {
+   "id": "I4",
+   "term": "T4",
+   "met": true,
+   "needs": "a candidate pool carrying a key that repeats",
+   "missing": null
+  },
+  {
+   "id": "I0",
+   "term": "T1/T3",
+   "met": false,
+   "needs": "a control with the learner frozen and the rest unchanged",
+   "missing": "the frozen control's valid share, as --valid-before"
+  }
+ ],
+ "rows_filled": [
+  "T2",
+  "T4"
+ ],
+ "rows_absent": [
+  "T1",
+  "T3"
+ ],
+ "ordering_smallest_first": [
+  "T2 resolution (low end)"
+ ]
+}

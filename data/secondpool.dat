@@ -1,0 +1,15 @@
+quantity generated corpus
+candidates 2418 3630
+distinct_keys 575 2205
+distinct_share 0.2378 0.6074
+coverage 0.8594 0.5653
+reachable 1313.8 5886.2
+observed_share 0.4376 0.3746
+pool_maximum 0.7110 0.6903
+counted_ceiling 0.7095 0.6902
+fitted_endpoint 0.7215 0.6930
+gap 0.0120 0.0029
+tail_distinct_share 0.3900 0.7500
+exceedance 0.4250 0.2675
+effective_625 251.2 537.9
+dedup_625 0.00930 0.00055

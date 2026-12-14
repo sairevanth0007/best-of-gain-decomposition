@@ -1,0 +1,251 @@
+{
+  "baseline": {
+    "columns": [
+      "accuracy",
+      "params"
+    ],
+    "conditions": {
+      "I0": true,
+      "I1": true,
+      "I2": true,
+      "I3": false,
+      "I4": true
+    },
+    "conditions_met": 4,
+    "conditions_total": 5,
+    "label": "the log the article ships",
+    "lever": true,
+    "n_absent": 0,
+    "n_filled": 4,
+    "name": "complete",
+    "reasons": {},
+    "rows_absent": [],
+    "rows_filled": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "valid_pair": true,
+    "values": {
+      "T1": 0.0032878311224259216,
+      "T2": 0.018381448170169734
+    }
+  },
+  "budget": 625,
+  "cases": [
+    {
+      "columns": [
+        "accuracy",
+        "params"
+      ],
+      "conditions": {
+        "I0": true,
+        "I1": true,
+        "I2": true,
+        "I3": false,
+        "I4": true
+      },
+      "conditions_met": 4,
+      "conditions_total": 5,
+      "label": "the log the article ships",
+      "lever": true,
+      "n_absent": 0,
+      "n_filled": 4,
+      "name": "complete",
+      "reasons": {},
+      "rows_absent": [],
+      "rows_filled": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "valid_pair": true,
+      "values": {
+        "T1": 0.0032878311224259216,
+        "T2": 0.018381448170169734
+      }
+    },
+    {
+      "columns": [
+        "accuracy"
+      ],
+      "conditions": {
+        "I0": true,
+        "I1": true,
+        "I2": false,
+        "I3": false,
+        "I4": false
+      },
+      "conditions_met": 2,
+      "conditions_total": 5,
+      "displacement": {
+        "T1": 0.0
+      },
+      "label": "the candidate log without the repeat key",
+      "lever": true,
+      "n_absent": 2,
+      "n_filled": 3,
+      "name": "no_repeat_key",
+      "reasons": {
+        "T2": "neither a repeat key nor a file of trusted scores: the largest row of most ledgers cannot be filled, and the loop is then credited with what its score could not see",
+        "T4_counted": "no repeat key column: add one of key, params, parameter_count, repeat_key, arch to get the counted ceiling, the effective budget and the worth of removing the repeats"
+      },
+      "rows_absent": [
+        "T2",
+        "T4_counted"
+      ],
+      "rows_filled": [
+        "T1",
+        "T3",
+        "T4"
+      ],
+      "rows_lost": [
+        "T2"
+      ],
+      "valid_pair": true,
+      "values": {
+        "T1": 0.0032878311224259216
+      }
+    },
+    {
+      "columns": [
+        "accuracy",
+        "params"
+      ],
+      "conditions": {
+        "I0": false,
+        "I1": false,
+        "I2": true,
+        "I3": false,
+        "I4": true
+      },
+      "conditions_met": 2,
+      "conditions_total": 5,
+      "displacement": {
+        "T2": 0.0
+      },
+      "label": "no frozen-generator control, so no valid share to contrast",
+      "lever": true,
+      "n_absent": 1,
+      "n_filled": 3,
+      "name": "no_frozen_control",
+      "reasons": {
+        "T1": "--valid-before and --valid-after not given: a yield gain cannot become an accuracy without them"
+      },
+      "rows_absent": [
+        "T1"
+      ],
+      "rows_filled": [
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "rows_lost": [
+        "T1"
+      ],
+      "valid_pair": false,
+      "values": {
+        "T2": 0.018381448170169734
+      }
+    },
+    {
+      "columns": [
+        "accuracy",
+        "params"
+      ],
+      "conditions": {
+        "I0": true,
+        "I1": true,
+        "I2": true,
+        "I3": false,
+        "I4": true
+      },
+      "conditions_met": 4,
+      "conditions_total": 5,
+      "displacement": {
+        "T1": 0.0,
+        "T2": 0.0
+      },
+      "label": "no measured restriction of the proposal",
+      "lever": false,
+      "n_absent": 1,
+      "n_filled": 3,
+      "name": "no_proposal_lever",
+      "reasons": {
+        "T3": "no --lever given: this tool prices a measured multiplier and does not measure one, so the proposal row needs the user's own measurement"
+      },
+      "rows_absent": [
+        "T3"
+      ],
+      "rows_filled": [
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "rows_lost": [
+        "T3"
+      ],
+      "valid_pair": true,
+      "values": {
+        "T1": 0.0032878311224259216,
+        "T2": 0.018381448170169734
+      }
+    },
+    {
+      "columns": [
+        "accuracy"
+      ],
+      "conditions": {
+        "I0": false,
+        "I1": false,
+        "I2": false,
+        "I3": false,
+        "I4": false
+      },
+      "conditions_met": 0,
+      "conditions_total": 5,
+      "displacement": {},
+      "label": "the score alone, which is what most logs hold",
+      "lever": false,
+      "n_absent": 4,
+      "n_filled": 1,
+      "name": "score_only",
+      "reasons": {
+        "T1": "--valid-before and --valid-after not given: a yield gain cannot become an accuracy without them",
+        "T2": "neither a repeat key nor a file of trusted scores: the largest row of most ledgers cannot be filled, and the loop is then credited with what its score could not see",
+        "T3": "no --lever given: this tool prices a measured multiplier and does not measure one, so the proposal row needs the user's own measurement",
+        "T4_counted": "no repeat key column: add one of key, params, parameter_count, repeat_key, arch to get the counted ceiling, the effective budget and the worth of removing the repeats"
+      },
+      "rows_absent": [
+        "T1",
+        "T2",
+        "T3",
+        "T4_counted"
+      ],
+      "rows_filled": [
+        "T4"
+      ],
+      "rows_lost": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "valid_pair": false,
+      "values": {}
+    }
+  ],
+  "headline": {
+    "conditions_met_with_the_score_alone": 0,
+    "conditions_met_with_the_whole_log": 4,
+    "rows_lost_without_the_control": [
+      "T1"
+    ],
+    "rows_lost_without_the_repeat_key": [
+      "T2"
+    ],
+    "rows_with_the_score_alone": 1,
+    "rows_with_the_whole_log": 4
+  }
+}

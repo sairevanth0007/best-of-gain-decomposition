@@ -1,0 +1,16 @@
+{
+ "summary": {
+  "counts": {
+   "train": 444,
+   "dev": 56,
+   "test": 54
+  },
+  "total_examples": 554,
+  "unique_sources": 277,
+  "overlap": {
+   "train_dev": 0,
+   "train_test": 0,
+   "dev_test": 0
+  }
+ }
+}

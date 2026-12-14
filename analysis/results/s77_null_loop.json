@@ -1,0 +1,246 @@
+{
+  "cycles": 50,
+  "envelope": [
+    {
+      "inside": 28,
+      "of": 50,
+      "run": "deepseekllmaticbest"
+    },
+    {
+      "inside": 15,
+      "of": 50,
+      "run": "deepseekvanillabest"
+    },
+    {
+      "inside": 50,
+      "of": 50,
+      "run": "mistralllmaticbest"
+    },
+    {
+      "inside": 50,
+      "of": 50,
+      "run": "mistralvanillabest"
+    },
+    {
+      "inside": 28,
+      "of": 50,
+      "run": "qwenllmaticbest"
+    },
+    {
+      "inside": 50,
+      "of": 50,
+      "run": "qwenvanillabest"
+    }
+  ],
+  "envelope_inside": 221,
+  "envelope_of": 300,
+  "headline": {
+    "best_run_percentile": 0.764775,
+    "envelope_share": 0.7366666666666667,
+    "median_run_percentile": 0.445325,
+    "null_median_final": 0.6977,
+    "runs": 6,
+    "runs_above_the_null_median": 1,
+    "schedule_all_inside": true,
+    "schedule_inside": 12,
+    "schedule_of": 12,
+    "sign_p": 0.21875
+  },
+  "level": [
+    {
+      "above_median": false,
+      "final": 0.6968,
+      "inside": true,
+      "percentile": 0.445325,
+      "run": "deepseekllmaticbest"
+    },
+    {
+      "above_median": false,
+      "final": 0.6636,
+      "inside": false,
+      "percentile": 0.0,
+      "run": "deepseekvanillabest"
+    },
+    {
+      "above_median": true,
+      "final": 0.7084,
+      "inside": true,
+      "percentile": 0.764775,
+      "run": "mistralllmaticbest"
+    },
+    {
+      "above_median": false,
+      "final": 0.6963,
+      "inside": true,
+      "percentile": 0.445325,
+      "run": "mistralvanillabest"
+    },
+    {
+      "above_median": false,
+      "final": 0.6694,
+      "inside": false,
+      "percentile": 0.001375,
+      "run": "qwenllmaticbest"
+    },
+    {
+      "above_median": false,
+      "final": 0.6846,
+      "inside": true,
+      "percentile": 0.114975,
+      "run": "qwenvanillabest"
+    }
+  ],
+  "match_window": 0.004,
+  "null_final": {
+    "budget": 650,
+    "hi": 0.711,
+    "lo": 0.6785,
+    "median": 0.6977
+  },
+  "pool": 2418,
+  "reps": 40000,
+  "schedule": [
+    {
+      "final": 0.6968,
+      "matched": 22632,
+      "run": "deepseekllmaticbest",
+      "statistics": [
+        {
+          "fraction": 0.5,
+          "hi": 38,
+          "inside": true,
+          "lo": 2,
+          "null_median": 6,
+          "observed": 5
+        },
+        {
+          "fraction": 0.9,
+          "hi": 48,
+          "inside": true,
+          "lo": 2,
+          "null_median": 19,
+          "observed": 40
+        }
+      ]
+    },
+    {
+      "final": 0.6636,
+      "matched": 400,
+      "run": "deepseekvanillabest",
+      "statistics": [
+        {
+          "fraction": 0.5,
+          "hi": 30,
+          "inside": true,
+          "lo": 2,
+          "null_median": 4,
+          "observed": 6
+        },
+        {
+          "fraction": 0.9,
+          "hi": 47,
+          "inside": true,
+          "lo": 2,
+          "null_median": 13,
+          "observed": 6
+        }
+      ]
+    },
+    {
+      "final": 0.7084,
+      "matched": 9409,
+      "run": "mistralllmaticbest",
+      "statistics": [
+        {
+          "fraction": 0.5,
+          "hi": 40,
+          "inside": true,
+          "lo": 2,
+          "null_median": 7,
+          "observed": 2
+        },
+        {
+          "fraction": 0.9,
+          "hi": 49,
+          "inside": true,
+          "lo": 3,
+          "null_median": 24,
+          "observed": 31
+        }
+      ]
+    },
+    {
+      "final": 0.6963,
+      "matched": 22632,
+      "run": "mistralvanillabest",
+      "statistics": [
+        {
+          "fraction": 0.5,
+          "hi": 38,
+          "inside": true,
+          "lo": 2,
+          "null_median": 6,
+          "observed": 4
+        },
+        {
+          "fraction": 0.9,
+          "hi": 48,
+          "inside": true,
+          "lo": 2,
+          "null_median": 19,
+          "observed": 4
+        }
+      ]
+    },
+    {
+      "final": 0.6694,
+      "matched": 296,
+      "run": "qwenllmaticbest",
+      "statistics": [
+        {
+          "fraction": 0.5,
+          "hi": 32,
+          "inside": true,
+          "lo": 2,
+          "null_median": 4,
+          "observed": 2
+        },
+        {
+          "fraction": 0.9,
+          "hi": 47,
+          "inside": true,
+          "lo": 2,
+          "null_median": 12,
+          "observed": 5
+        }
+      ]
+    },
+    {
+      "final": 0.6846,
+      "matched": 5922,
+      "run": "qwenvanillabest",
+      "statistics": [
+        {
+          "fraction": 0.5,
+          "hi": 34,
+          "inside": true,
+          "lo": 2,
+          "null_median": 5,
+          "observed": 4
+        },
+        {
+          "fraction": 0.9,
+          "hi": 48,
+          "inside": true,
+          "lo": 2,
+          "null_median": 18,
+          "observed": 8
+        }
+      ]
+    }
+  ],
+  "schedule_inside": 12,
+  "schedule_of": 12,
+  "seed": 20261207,
+  "valid_per_cycle": 13
+}

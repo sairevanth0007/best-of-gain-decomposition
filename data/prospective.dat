@@ -1,0 +1,18 @@
+question kind size candidates
+the_throughput_yardstick,_measured_directly runs 37 23125
+the_throughput_yardstick,_measured_directly runs 36 45000
+the_throughput_prediction_for_the_competence runs 100 62500
+the_throughput_prediction_for_the_competence runs 95 118750
+the_step_between_cycle_blocks_1-3_and_4-6 runs 4 2500
+the_step_between_cycle_blocks_1-3_and_4-6 runs 4 5000
+the_size_prior,_tested_prospectively candidates 2 688
+a_raised_ceiling_against_a_raised_rate architectures 4690 19720
+a_proxy_validated_within_a_batch,_on_enough_ models 189 nan
+a_prediction_interval_for_the_turn_narrow_en floor 0 nan
+# runs width_of_turn_pi
+# 6 40.61
+# 12 33.50
+# 25 30.85
+# 50 29.71
+# 100 29.20
+# 1000 28.68

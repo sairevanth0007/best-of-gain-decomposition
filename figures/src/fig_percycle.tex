@@ -1,0 +1,31 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\newcommand{\nn}[1]{\texttt{#1}}
+\setlength{\columnwidth}{252pt}
+\begin{document}
+\begin{tabular}{@{}c@{}}
+\begin{tikzpicture}
+\pgfplotsset{every axis/.style={scale only axis, width=0.8\columnwidth, height=27mm, xmin=1, xmax=50,
+  ylabel style={font=\footnotesize, align=center}, yticklabel style={/pgf/number format/fixed},
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  legend style={font=\tiny, draw=none, fill=none}}}
+\begin{axis}[name=top, ylabel={Best acc.\\(5-cycle avg.)}, xlabel={Cycle},
+  legend columns=3, legend to name=pcleg, legend style={/tikz/every even column/.append style={column sep=2mm}}]
+\addplot[black, thick, mark=*, mark repeat=7, mark phase=1, mark size=1.3pt] table[x=cycle, y=qwenvanillabestma] {../data/percycle50.dat};
+\addplot[black!50, thick, densely dashed, mark=o, mark options={solid}, mark repeat=7, mark phase=2, mark size=1.3pt] table[x=cycle, y=qwenllmaticbestma] {../data/percycle50.dat};
+\addplot[black, thick, mark=square*, mark repeat=7, mark phase=3, mark size=1.3pt] table[x=cycle, y=deepseekvanillabestma] {../data/percycle50.dat};
+\addplot[black!50, thick, densely dashed, mark=square, mark options={solid}, mark repeat=7, mark phase=4, mark size=1.3pt] table[x=cycle, y=deepseekllmaticbestma] {../data/percycle50.dat};
+\addplot[black, thick, mark=triangle*, mark repeat=7, mark phase=5, mark size=1.3pt] table[x=cycle, y=mistralvanillabestma] {../data/percycle50.dat};
+\addplot[black!50, thick, densely dashed, mark=triangle, mark options={solid}, mark repeat=7, mark phase=6, mark size=1.3pt] table[x=cycle, y=mistralllmaticbestma] {../data/percycle50.dat};
+\legend{Qwen V, Qwen L, DeepSeek V, DeepSeek L, Mistral V, Mistral L}
+\end{axis}
+\end{tikzpicture}\\
+\pgfplotslegendfromname{pcleg}
+\end{tabular}
+\end{document}

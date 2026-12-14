@@ -1,0 +1,433 @@
+{
+ "predictions": [
+  {
+   "id": "P1",
+   "claim": "a pure throughput gain leaves the per-candidate mean where it was",
+   "predicted": 0.0,
+   "measured": -0.137998161745238,
+   "ci": [
+    -0.4015321377911313,
+    0.14664077077827484
+   ],
+   "scale": "half-width of the measured interval",
+   "scale_value": 0.2740864542847031,
+   "discrepancy": 0.5034840634696034,
+   "alternative": null,
+   "holds": true
+  },
+  {
+   "id": "P2",
+   "claim": "two routes with no fitted quantity in common price the same gain alike",
+   "predicted": 0.007035659130854577,
+   "measured": 0.007255820230801178,
+   "ci": null,
+   "scale": "the effect being priced",
+   "scale_value": 0.007255820230801178,
+   "discrepancy": 0.030342689447019473,
+   "alternative": null,
+   "holds": true
+  },
+  {
+   "id": "P3",
+   "claim": "the exchange rate follows from the loop's own logged scores",
+   "predicted": 0.01669941503101834,
+   "measured": 0.018745792086322464,
+   "ci": null,
+   "scale": "the measured exchange rate",
+   "scale_value": 0.018745792086322464,
+   "discrepancy": 0.10916460856285859,
+   "alternative": 0.5130100168169824,
+   "alternative_label": "the logarithmic fit an observed sweep invites",
+   "holds": true
+  },
+  {
+   "id": "P4",
+   "claim": "each lever keeps a constant share of a shrinking headroom",
+   "predicted": 0.0,
+   "measured": 0.0045753233745757585,
+   "ci": null,
+   "scale": "the smallest lever's own share",
+   "scale_value": 0.041383943748246055,
+   "discrepancy": 0.11055793528062852,
+   "alternative": null,
+   "holds": true
+  },
+  {
+   "id": "P5",
+   "claim": "the candidate pool has a finite upper endpoint",
+   "predicted": 1.0,
+   "measured": 0.999,
+   "ci": null,
+   "scale": "the share of resampled fits required to be bounded",
+   "scale_value": 1.0,
+   "discrepancy": 0.0010000000000000009,
+   "alternative": null,
+   "holds": true
+  }
+ ],
+ "predictions_summary": {
+  "n": 5,
+  "n_hold": 5,
+  "worst_discrepancy": 0.5034840634696034,
+  "worst_id": "P1",
+  "all_below_one_scale": true
+ },
+ "price_deflation": {
+  "per_lever": {
+   "yield": 3.6737856394001724,
+   "corpus": 3.538892342195144,
+   "band67": 3.8999385154384645,
+   "band657": 4.096246746176853
+  },
+  "min": 3.538892342195144,
+  "max": 4.096246746176853,
+  "mean": 3.8022158108026582,
+  "reading": "quoting on the bounded curve instead of the logarithmic fit divides every price in the ledger by this factor at a 25-cycle run"
+ },
+ "novelties": [
+  {
+   "id": "N1",
+   "headline": "the reported outcome is an order statistic, so the accounting is exhaustive and testable before it is used",
+   "what_was_available": "a verdict on one pipeline, with the gain attributed to the fine-tuning in the aggregate",
+   "what_is_added": "four terms that exhaust the ways a best-of can move, and five predictions that can fail before any price is believed",
+   "factor": 16.492758172130912,
+   "factor_label": "times closer to the measured budget curve than the logarithmic fit, beyond 150 candidates",
+   "carries": [
+    "s42",
+    "s39",
+    "s51"
+   ],
+   "numbers": {
+    "terms": 4,
+    "predictions": 5,
+    "predictions_hold": 5,
+    "two_route_abs": 0.0002201610999466013,
+    "two_route_rel": 0.030342689447019473,
+    "exchange_rate_ratio": 0.8908353914371414,
+    "tail_improvement": 16.492758172130912
+   }
+  },
+  {
+   "id": "N2",
+   "headline": "one currency with a ceiling, both read off the scores the loop already logs",
+   "what_was_available": "gains reported in their own units, and budget curves fitted to an observed sweep, which no finite budget ever reaches the end of",
+   "what_is_added": "every effect quoted as the sampling multiplier that would buy it and converted on the expected maximum of n draws from the loop's own pool, whose fitted upper endpoint supplies the total the other terms are shares of",
+   "factor": 3.8022158108026582,
+   "factor_label": "the factor by which the bounded curve deflates every price the logarithmic fit would report at a 25-cycle run",
+   "carries": [
+    "s26",
+    "s39",
+    "s47"
+   ],
+   "numbers": {
+    "endpoint": 0.7233319376304602,
+    "headroom_run25": 0.028066286878505764,
+    "spent_share_run50": 0.6782965888842369,
+    "gamma": -0.29193025062327616,
+    "bounded_share": 0.999,
+    "deflation_mean": 3.8022158108026582
+   }
+  },
+  {
+   "id": "N3",
+   "headline": "five conditions decide whether a ledger has four rows, so the testbed is a requirement and not a sample",
+   "what_was_available": "a setting chosen for convenience, and no statement of what it has to admit before an attribution is identified",
+   "what_is_added": "the observability condition of every row, the one most settings fail, and the price of failing it",
+   "factor": 0.5948446800554653,
+   "factor_label": "times the whole headroom, the worth of the row a testbed that cannot measure its own criterion loses",
+   "carries": [
+    "s52",
+    "s53"
+   ],
+   "numbers": {
+    "conditions": 5,
+    "met": 5,
+    "rows_covered": 4,
+    "rows_without_i2": 3,
+    "at_risk_share_lo": 0.5948446800554653,
+    "at_risk_share_hi": 1.1413301183706848,
+    "stated_tests": 33,
+    "tests_with_task_unit": 0
+   }
+  },
+  {
+   "id": "N4",
+   "headline": "one ledger filled in completely, with the learner smallest and the measuring instrument largest",
+   "what_was_available": "the fine-tuning credited with the result, and the selection score treated as a fixed part of the apparatus",
+   "what_is_added": "all four terms priced at one operating point, the learner at 11% of the headroom and the resolution of the one-epoch score above the whole of it",
+   "factor": 5.301148917973667,
+   "factor_label": "times the fine-tuning, the worth of the selection score's own resolution",
+   "carries": [
+    "s51",
+    "s30",
+    "s33",
+    "s34"
+   ],
+   "numbers": {
+    "budget": 625,
+    "headroom": 0.028066286878505764,
+    "T1": 0.003149332662960025,
+    "T3_free": 0.001285284528242503,
+    "T3_best": 0.008187412890015566,
+    "T2_lo": 0.016695081438589665,
+    "T2_hi": 0.03203289852527058,
+    "T2_over_T1_lo": 5.301148917973667,
+    "T2_over_T1_hi": 10.171328961851618,
+    "T2_over_headroom_lo": 0.5948446800554653,
+    "T2_over_headroom_hi": 1.1413301183706848,
+    "learner_share_of_headroom": 0.11203109720212533,
+    "learner_share_of_purchasable": 0.27779865467064396,
+    "share_spread": 0.0045753233745757585
+   }
+  },
+  {
+   "id": "N5",
+   "headline": "the instruments turned on the measurement itself, at no cost in runs",
+   "what_was_available": "a threshold the reporting runs happen to maximise, intervals offered without coverage, two estimates of one quantity both reported, and open questions left unpriced",
+   "what_is_added": "a stopping rule with the distribution-free risk its runs support, every interval scored by leaving one run out, the article's two estimates of the learner reconciled, and every remaining question priced in runs, candidates, architectures or models",
+   "factor": 1.9245283018867925,
+   "factor_label": "times the coverage of the confidence interval for the mean, over the same 108 leave-one-run-out folds",
+   "carries": [
+    "s45",
+    "s49",
+    "s48",
+    "s50",
+    "s22"
+   ],
+   "numbers": {
+    "folds": 108,
+    "pi_covered": 102,
+    "ci_covered": 53,
+    "df_covered": 84,
+    "conformal_threshold": 1.9863488396513702,
+    "risk_bound": 0.14285714285714285,
+    "article_threshold": 2.0,
+    "single_run_rate": 0.3888888888888889,
+    "single_run_nominal": 0.05,
+    "runs_for_yardstick": 37,
+    "candidates_for_ceiling": 19720,
+    "unpowered": 3
+   }
+  }
+ ],
+ "bright_results": [
+  {
+   "id": "R1",
+   "what": "the learner is the smallest purchasable term",
+   "value": 0.003149332662960025,
+   "unit": "best one-epoch accuracy at 625 candidates",
+   "context": 0.11203109720212533,
+   "context_label": "share of the headroom",
+   "section": "ledger"
+  },
+  {
+   "id": "R2",
+   "what": "the selection score's own resolution is the largest term",
+   "value": 0.016695081438589665,
+   "value_hi": 0.03203289852527058,
+   "unit": "best one-epoch accuracy over a 50-cycle run",
+   "context": 0.5948446800554653,
+   "context_hi": 1.1413301183706848,
+   "context_label": "multiples of the whole headroom",
+   "section": "ledger"
+  },
+  {
+   "id": "R3",
+   "what": "what the fine-tuning buys is validity, not quality",
+   "value": 0.5222150676110754,
+   "value_from": 0.34728580771746237,
+   "unit": "share of generated answers that are trainable architectures",
+   "context": -0.137998161745238,
+   "context_label": "pooled per-candidate accuracy trend",
+   "section": "T1"
+  },
+  {
+   "id": "R4",
+   "what": "the term the loop does move expires, and the loop can see it coming",
+   "value": 18,
+   "value_hi": 35,
+   "unit": "cycle of the held-out minimum",
+   "context": 0.00048828125,
+   "context_label": "sign test over 12 of 12 runs",
+   "section": "clock"
+  },
+  {
+   "id": "R5",
+   "what": "one run of this loop with a free choice of metric reports an improvement",
+   "value": 0.3888888888888889,
+   "unit": "share of single-run horizons",
+   "context": 0.05,
+   "context_label": "nominal rate",
+   "section": "design"
+  }
+ ],
+ "takeaways": {
+  "theory": [
+   {
+    "id": "TH1",
+    "claim": "a reported self-improvement is an order statistic, so four terms exhaust it and a loop that does not separate them has not located its own result",
+    "numbers": {
+     "terms": 4,
+     "predictions_hold": 5
+    }
+   },
+   {
+    "id": "TH2",
+    "claim": "the total is finite and mostly spent, so the levers compete for a known quantity rather than accumulating",
+    "numbers": {
+     "endpoint": 0.7233319376304602,
+     "headroom_run25": 0.028066286878505764,
+     "spent_share_run50": 0.6782965888842369
+    }
+   },
+   {
+    "id": "TH3",
+    "claim": "a term that is partly a displacement of the score rather than a spread cannot be bought off by sampling at any budget",
+    "numbers": {
+     "T2_over_headroom_lo": 0.5948446800554653,
+     "T2_over_headroom_hi": 1.1413301183706848,
+     "oracle_agreement": 0.9743350684449776
+    }
+   },
+   {
+    "id": "TH4",
+    "claim": "each lever keeps a near-constant share of a shrinking headroom, so the amounts depend on the budget and the ordering does not",
+    "numbers": {
+     "share_spread": 0.0045753233745757585,
+     "budget_lo": 25,
+     "budget_hi": 5000
+    }
+   },
+   {
+    "id": "TH5",
+    "claim": "identifiability, not sample size, decides where a second ledger is worth filling in",
+    "numbers": {
+     "conditions": 5,
+     "rows_without_i2": 3,
+     "tests_with_task_unit": 0
+    }
+   }
+  ],
+  "practice": [
+   {
+    "id": "PR1",
+    "claim": "measure the resolution of the score before buying anything; it needs no full training",
+    "numbers": {
+     "T2_lo": 0.016695081438589665,
+     "T2_hi": 0.03203289852527058,
+     "observed_agreement": 0.6390532544378699
+    }
+   },
+   {
+    "id": "PR2",
+    "claim": "spend on the distribution the generator writes, because the ceiling is a property of it",
+    "numbers": {
+     "T3_best": 0.008187412890015566,
+     "T1": 0.003149332662960025,
+     "T3_over_T1": 2.599729455801694
+    }
+   },
+   {
+    "id": "PR3",
+    "claim": "curate the corpus by the covariate the generator inherits: the one entry in the ledger that costs no GPU",
+    "numbers": {
+     "factor": 1.1739444153245964,
+     "worth": 0.001285284528242503,
+     "unknown_size_share": 0.4009009009009009
+    }
+   },
+   {
+    "id": "PR4",
+    "claim": "cap the fine-tuning at the turn, which the loop can detect from what it already logs",
+    "numbers": {
+     "threshold": 2.0,
+     "conformal_threshold": 1.9863488396513702,
+     "risk_bound": 0.14285714285714285,
+     "forgone": 0.005466666666666675,
+     "saved_lo": 375,
+     "saved_hi": 800
+    }
+   },
+   {
+    "id": "PR5",
+    "claim": "do not add the rows, and decide depth against breadth on the breakeven rather than on a preference",
+    "numbers": {
+     "pair_loss": 0.08395429098204266,
+     "lam_star_run": 0.4607903063297272,
+     "per_cycle_never_pays": true
+    }
+   },
+   {
+    "id": "PR6",
+    "claim": "report a ledger and replicate runs, because one run of such a loop can be made to report an improvement",
+    "numbers": {
+     "single_run_rate": 0.3888888888888889,
+     "cells_significant": 12,
+     "cells": 42,
+     "pi_covered": 102,
+     "ci_covered": 53,
+     "folds": 108
+    }
+   }
+  ]
+ },
+ "headline": {
+  "novelties": 5,
+  "predictions": 5,
+  "predictions_hold": 5,
+  "worst_prediction_discrepancy": 0.5034840634696034,
+  "deflation_mean": 3.8022158108026582,
+  "deflation_min": 3.538892342195144,
+  "deflation_max": 4.096246746176853,
+  "budget": 625,
+  "headroom": 0.028066286878505764,
+  "endpoint": 0.7233319376304602,
+  "spent_share_run50": 0.6782965888842369,
+  "T1": 0.003149332662960025,
+  "T3_free": 0.001285284528242503,
+  "T3_best": 0.008187412890015566,
+  "T2_lo": 0.016695081438589665,
+  "T2_hi": 0.03203289852527058,
+  "T2_over_T1_lo": 5.301148917973667,
+  "T2_over_T1_hi": 10.171328961851618,
+  "T2_over_headroom_lo": 0.5948446800554653,
+  "T2_over_headroom_hi": 1.1413301183706848,
+  "learner_share_of_headroom": 0.11203109720212533,
+  "learner_share_of_purchasable": 0.27779865467064396,
+  "T3_over_T1": 2.599729455801694,
+  "share_spread": 0.0045753233745757585,
+  "two_route_abs": 0.0002201610999466013,
+  "two_route_rel": 0.030342689447019473,
+  "exchange_rate_ratio": 0.8908353914371414,
+  "tail_improvement": 16.492758172130912,
+  "bounded_share": 0.999,
+  "valid_ft": 0.5222150676110754,
+  "valid_fz": 0.34728580771746237,
+  "mean_trend": -0.137998161745238,
+  "turn_lo": 18,
+  "turn_hi": 35,
+  "turn_sign_p": 0.00048828125,
+  "turn_runs": 12,
+  "hp_lo": 1.817115982938912,
+  "hp_hi": 2.0572425049477805,
+  "conformal_threshold": 1.9863488396513702,
+  "risk_bound": 0.14285714285714285,
+  "forgone": 0.005466666666666675,
+  "pi_covered": 102,
+  "ci_covered": 53,
+  "folds": 108,
+  "single_run_rate": 0.3888888888888889,
+  "pair_loss": 0.08395429098204266,
+  "lam_star_run": 0.4607903063297272,
+  "corpus_factor": 1.1739444153245964,
+  "conditions": 5,
+  "conditions_met": 5,
+  "rows_without_i2": 3,
+  "stated_tests": 33,
+  "tests_with_task_unit": 0,
+  "confirmatory": 14,
+  "exploratory": 19,
+  "runs_for_yardstick": 37,
+  "candidates_for_ceiling": 19720
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "resolving_threshold": 0.01,
+ "selected_span": 0.06059999999999999,
+ "pools": {
+  "generated": {
+   "n": 2418,
+   "maximum": 0.711,
+   "median": 0.5124,
+   "depths": [
+    {
+     "depth": "whole pool",
+     "fraction": 1.0,
+     "n": 2418,
+     "pairs": 2922153,
+     "close": 170775,
+     "share": 0.0584414984431
+    },
+    {
+     "depth": "top 25%",
+     "fraction": 0.25,
+     "n": 604,
+     "pairs": 182106,
+     "close": 41578,
+     "share": 0.2283175732814954
+    },
+    {
+     "depth": "top decile",
+     "fraction": 0.1,
+     "n": 241,
+     "pairs": 28920,
+     "close": 9633,
+     "share": 0.3330912863070539
+    },
+    {
+     "depth": "top 5%",
+     "fraction": 0.05,
+     "n": 120,
+     "pairs": 7140,
+     "close": 2931,
+     "share": 0.41050420168067225
+    },
+    {
+     "depth": "top 2%",
+     "fraction": 0.02,
+     "n": 48,
+     "pairs": 1128,
+     "close": 529,
+     "share": 0.46897163120567376
+    }
+   ],
+   "within_thr_of_max": 1,
+   "within_thr_of_max_share": 0.00041356492969396195,
+   "ratio_top_decile_to_pool": 5.6995678615489185
+  },
+  "corpus": {
+   "n": 3630,
+   "maximum": 0.6903,
+   "median": 0.5636,
+   "depths": [
+    {
+     "depth": "whole pool",
+     "fraction": 1.0,
+     "n": 3630,
+     "pairs": 6586635,
+     "close": 499102,
+     "share": 0.07577495944439004
+    },
+    {
+     "depth": "top 25%",
+     "fraction": 0.25,
+     "n": 907,
+     "pairs": 410871,
+     "close": 150725,
+     "share": 0.3668426343061448
+    },
+    {
+     "depth": "top decile",
+     "fraction": 0.1,
+     "n": 363,
+     "pairs": 65703,
+     "close": 34045,
+     "share": 0.518165076176126
+    },
+    {
+     "depth": "top 5%",
+     "fraction": 0.05,
+     "n": 181,
+     "pairs": 16290,
+     "close": 10273,
+     "share": 0.6306322897483119
+    },
+    {
+     "depth": "top 2%",
+     "fraction": 0.02,
+     "n": 72,
+     "pairs": 2556,
+     "close": 2131,
+     "share": 0.8337245696400626
+    }
+   ],
+   "within_thr_of_max": 8,
+   "within_thr_of_max_share": 0.0022038567493112946,
+   "ratio_top_decile_to_pool": 6.8382098779795255
+  }
+ },
+ "headline": {
+  "pool_share": 0.0584414984431,
+  "top_decile_share": 0.3330912863070539,
+  "top5_share": 0.41050420168067225,
+  "top2_share": 0.46897163120567376,
+  "ratio": 5.6995678615489185,
+  "tied_with_the_best": 1
+ }
+}

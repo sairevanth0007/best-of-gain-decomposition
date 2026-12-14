@@ -1,0 +1,78 @@
+{
+  "headline": {
+    "ids": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "largest_factor": 244.8,
+    "practices": 6
+  },
+  "n": 6,
+  "rows": [
+    {
+      "factor": 1.9245283018867922,
+      "id": "P1",
+      "instead": "a prediction interval for one further run",
+      "nominal": 0.95,
+      "note": "108 leave-one-run-out folds; the nominal level of both is 0.95",
+      "practice": "comparing one further run against a confidence interval for the mean",
+      "practice_value": 0.49074074074074076,
+      "supported_value": 0.9444444444444444,
+      "unit": "out-of-sample coverage"
+    },
+    {
+      "factor": 4.302634789459061,
+      "id": "P2",
+      "instead": "pricing it on the order statistic of the pool",
+      "note": "the same fit over-predicts the pool's own expected best by +0.0182 at 625 candidates on the generated pool and +0.0136 on the corpus pool",
+      "practice": "pricing a sampling budget on a two-parameter logarithmic fit",
+      "practice_value": 0.07183283821052812,
+      "supported_value": 0.016695081438589665,
+      "unit": "accuracy, the resolution row at a 25-cycle run"
+    },
+    {
+      "factor": Infinity,
+      "id": "P3",
+      "instead": "validating it on a sample spanning more than its own error scale",
+      "note": "the set used spans 0.43 of the score's own error scale, and the measured within-funnel agreement of 0.5405 is 92.0% of the 0.5875 any score of that error scale could reach in that band",
+      "practice": "validating a cheap score on the candidates it shortlisted",
+      "practice_value": -4.35342904153075,
+      "supported_value": 0.8296060113349121,
+      "unit": "reliability of the score over the validation set"
+    },
+    {
+      "factor": 120.48375060058298,
+      "id": "P4",
+      "instead": "counting the replicates the log can be shown to hold",
+      "note": "of the key's repeats 1.2% are literal replicates, and in the one pool whose architectures are observable no pair sharing a parameter count is the same architecture",
+      "practice": "counting a repeat key as a replicate key",
+      "practice_value": 0.009303221650818205,
+      "supported_value": 7.721557143136604e-05,
+      "unit": "accuracy, the de-duplication row at a 25-cycle run"
+    },
+    {
+      "factor": 1.2245914848357935,
+      "id": "P5",
+      "instead": "reading it against the criterion the score stands in for",
+      "note": "the two pools agree on the within-key scale to a factor of 1.08, so the free reading transfers; what it contains besides the score's error is a within-key merit spread of 0.0283",
+      "practice": "reading a score's error scale off the spread within a repeat key",
+      "practice_value": 0.048983659393431744,
+      "supported_value": 0.04,
+      "unit": "error scale of the one-epoch score"
+    },
+    {
+      "factor": 244.8,
+      "id": "P6",
+      "instead": "the distribution-free bound the pool's own architectures supply",
+      "note": "the fitted endpoint is passed by a held-out half's best candidate in 42.5% of splits, where the distribution-free bound is the out-of-sample statement itself",
+      "practice": "fitting a tail to obtain the pool's ceiling",
+      "practice_value": 0.425,
+      "supported_value": 0.001736111111111111,
+      "unit": "probability that a further architecture passes the stated ceiling"
+    }
+  ]
+}

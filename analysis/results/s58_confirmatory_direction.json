@@ -1,0 +1,171 @@
+{
+ "alpha": 0.05,
+ "as_s44_reports_it": {
+  "n_confirmatory": 14,
+  "reject_holm": 2,
+  "reject_raw": 5
+ },
+ "equivalence_family": {
+  "held": 7,
+  "n": 7,
+  "n_with_equivalence_bound": 3,
+  "tests": [
+   {
+    "claim": "records arrive faster than a fixed sampler over 50 cycles",
+    "equivalence": null,
+    "family": "no-trend",
+    "held": true,
+    "p": 0.9990838871188739,
+    "unit": "run"
+   },
+   {
+    "claim": "the cycle index reaches its five-cycle average",
+    "equivalence": null,
+    "family": "no-trend",
+    "held": true,
+    "p": 0.9597600599850038,
+    "unit": "run"
+   },
+   {
+    "claim": "pooled best-accuracy trend over 50 cycles",
+    "equivalence": {
+     "bound": 0.259189470089838,
+     "label": "best accuracy, 50 cycles",
+     "p_at_02": 0.1289384869257878,
+     "p_at_03": 0.022291278564490202,
+     "rho": -0.06489789451072832
+    },
+    "family": "no-trend",
+    "held": true,
+    "p": 0.5934650817377389,
+    "unit": "run"
+   },
+   {
+    "claim": "records arrive faster than a fixed sampler over 25 cycles",
+    "equivalence": null,
+    "family": "no-trend",
+    "held": true,
+    "p": 0.41382560420412684,
+    "unit": "run"
+   },
+   {
+    "claim": "pooled mean-accuracy trend over 25 cycles",
+    "equivalence": {
+     "bound": 0.362184686974626,
+     "label": "mean accuracy, 25 cycles",
+     "p_at_02": 0.33118160416703313,
+     "p_at_03": 0.12161322028747534,
+     "rho": -0.137998161745238
+    },
+    "family": "no-trend",
+    "held": true,
+    "p": 0.3422048459170548,
+    "unit": "run"
+   },
+   {
+    "claim": "the cycle index reaches the per-cycle best accuracy",
+    "equivalence": null,
+    "family": "no-trend",
+    "held": true,
+    "p": 0.23094226443389151,
+    "unit": "run"
+   },
+   {
+    "claim": "pooled best-accuracy trend over 25 cycles",
+    "equivalence": {
+     "bound": 0.225984670182766,
+     "label": "best accuracy, 25 cycles",
+     "p_at_02": 0.1081043866257636,
+     "p_at_03": 0.0022703609178974515,
+     "rho": -0.1196830793773991
+    },
+    "family": "no-trend",
+    "held": true,
+    "p": 0.07134510760273671,
+    "unit": "run"
+   }
+  ]
+ },
+ "gain_from_the_correct_family": 1,
+ "limit": "the partition is by the direction each hypothesis was registered in, which is fixed before any p value is seen, but it is still a choice this article makes about its own tests: DIRECTION in the script states all 14 so a reader can reclassify any of them and recompute. Holm over all 14 remains the more conservative figure and is reported beside it; the equivalence family carries no multiplicity adjustment of its own, so its 7 bounds are individually and not simultaneously valid.",
+ "n_confirmatory": 14,
+ "reading": "the confirmatory set is 14 tests, of which 7 predicted an effect and 7 predicted none. All 7 of the null predictions held, 3 of them with an equivalence bound behind them, so they are results and not failures to find one. Holm inside the superiority family leaves 3 of 7 standing, against 2 when the 7 registered nulls are put in the same family: registering a null should not cost a correction to the claims that do predict an effect. Both numbers are reported.",
+ "superiority": {
+  "n": 7,
+  "reject_holm_over_all_14": 2,
+  "reject_holm_within_family": 3,
+  "reject_raw": 5,
+  "tests": [
+   {
+    "claim": "the cycle index reaches the held-out loss",
+    "family": "losses",
+    "p": 0.00024993751562109475,
+    "p_holm_all14": 0.0034991252186953262,
+    "p_holm_superiority": 0.0017495626093476631,
+    "rejects_holm_within_family": true,
+    "rejects_raw": true,
+    "unit": "run"
+   },
+   {
+    "claim": "the cycle index reaches the training loss",
+    "family": "losses",
+    "p": 0.00024993751562109475,
+    "p_holm_all14": 0.0034991252186953262,
+    "p_holm_superiority": 0.0017495626093476631,
+    "rejects_holm_within_family": true,
+    "rejects_raw": true,
+    "unit": "run"
+   },
+   {
+    "claim": "valid share rises from block 1-5 to the maximum",
+    "family": "validity",
+    "p": 0.006491857554657532,
+    "p_holm_all14": 0.07790229065589038,
+    "p_holm_superiority": 0.03245928777328766,
+    "rejects_holm_within_family": true,
+    "rejects_raw": true,
+    "unit": "run cluster"
+   },
+   {
+    "claim": "shape errors fall over the cycles",
+    "family": "validity",
+    "p": 0.03857421875,
+    "p_holm_all14": 0.42431640625,
+    "p_holm_superiority": 0.154296875,
+    "rejects_holm_within_family": false,
+    "rejects_raw": true,
+    "unit": "run"
+   },
+   {
+    "claim": "answers with no code rise over the cycles",
+    "family": "validity",
+    "p": 0.03857421875,
+    "p_holm_all14": 0.42431640625,
+    "p_holm_superiority": 0.154296875,
+    "rejects_holm_within_family": false,
+    "rejects_raw": true,
+    "unit": "run"
+   },
+   {
+    "claim": "fine-tuned beats the frozen generator on validity",
+    "family": "validity",
+    "p": 0.07927092810715773,
+    "p_holm_all14": 0.6421059684246304,
+    "p_holm_superiority": 0.15854185621431546,
+    "rejects_holm_within_family": false,
+    "rejects_raw": false,
+    "unit": "generator family"
+   },
+   {
+    "claim": "valid share falls from the maximum to block 21-25",
+    "family": "validity",
+    "p": 0.14698666260138404,
+    "p_holm_all14": 1.0,
+    "p_holm_superiority": 0.15854185621431546,
+    "rejects_holm_within_family": false,
+    "rejects_raw": false,
+    "unit": "run cluster"
+   }
+  ]
+ }
+}

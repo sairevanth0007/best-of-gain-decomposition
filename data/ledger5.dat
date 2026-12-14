@@ -1,0 +1,6 @@
+row nominal effective retained label
+T0_dedup 0.009303 0.009303 1.000000 removing_the_repeats
+T1_throughput 0.003285 0.002894 0.881166 fine-tuning_against_the_frozen_generator
+T3_corpus 0.001355 0.001174 0.866434 matching_the_corpus's_own_size_distribution
+T3_band67 0.006134 0.005556 0.905733 restricting_generation_to_1e6-1e7
+T3_band657 0.008267 0.007634 0.923430 restricting_generation_to_1e6.5-1e7

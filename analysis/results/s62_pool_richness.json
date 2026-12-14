@@ -1,0 +1,243 @@
+{
+ "seed": 20261205,
+ "boot": 1500,
+ "splits": 2000,
+ "pool": {
+  "n": 2418,
+  "distinct": 575,
+  "f1": 340,
+  "f2": 77,
+  "spectrum": {
+   "1": 340,
+   "2": 77,
+   "3": 32,
+   "4": 22,
+   "5": 25,
+   "6": 9,
+   "7": 6,
+   "8": 8,
+   "9": 6,
+   "10": 7,
+   "11": 2,
+   "12": 3,
+   "13": 1,
+   "14": 4,
+   "15": 6,
+   "16": 3,
+   "17": 2,
+   "18": 3,
+   "19": 2,
+   "20": 1,
+   "21": 1,
+   "22": 1,
+   "24": 1,
+   "27": 1,
+   "28": 2,
+   "29": 1,
+   "31": 1,
+   "39": 1,
+   "48": 1,
+   "68": 1,
+   "73": 1,
+   "74": 1,
+   "94": 1,
+   "129": 1,
+   "185": 1
+  },
+  "mean_candidates_per_key": 4.205217391304348
+ },
+ "coverage": {
+  "good_turing": 0.8593879239040529,
+  "se": 0.00706932235138777,
+  "unseen_mass": 0.14061207609594706
+ },
+ "richness": {
+  "chao1": 1313.8461538461538,
+  "chao1_se": 118.69706523352923,
+  "chao1_lo": 1115.352350085373,
+  "chao1_hi": 1585.2549548771385,
+  "ace": 1341.8144769785904,
+  "observed_share": 0.4376463700234192
+ },
+ "reachable_ceiling": {
+  "best": {
+   "at_observed": 0.7041109032967654,
+   "at_chao1": 0.7095174766260004,
+   "at_chao1_lo": 0.7088226892918837,
+   "at_chao1_hi": 0.7101076516840779,
+   "at_ace": 0.7095942006645162
+  },
+  "random": {
+   "at_observed": 0.676711223078883,
+   "at_chao1": 0.6781274079214769,
+   "at_chao1_lo": 0.677950386237484,
+   "at_chao1_hi": 0.6782767073157128,
+   "at_ace": 0.6781468765833296
+  },
+  "mean": {
+   "at_observed": 0.6735659584557785,
+   "at_chao1": 0.6748301615332097,
+   "at_chao1_lo": 0.6746669582371653,
+   "at_chao1_hi": 0.6749731036979649,
+   "at_ace": 0.674848487886387
+  }
+ },
+ "nominal_curve": {
+  "25": 0.6520021513916562,
+  "625": 0.6970886294173174,
+  "1250": 0.7023737393021647,
+  "2418": 0.7062893961228749
+ },
+ "accumulation": [
+  {
+   "candidates": 625,
+   "distinct": 251.18572609175163,
+   "e_max_generous": 0.6949352767899769,
+   "e_max_strict": 0.6736593182420343,
+   "e_max_nominal": 0.6970886294173174,
+   "share_of_reachable": 0.1911835151752208
+  },
+  {
+   "candidates": 1250,
+   "distinct": 387.1673428305237,
+   "e_max_generous": 0.700017829352104,
+   "e_max_strict": 0.6755156607191519,
+   "e_max_nominal": 0.7023737393021647,
+   "share_of_reachable": 0.2946824037937241
+  },
+  {
+   "candidates": 2418,
+   "distinct": 575.0,
+   "e_max_generous": 0.7041109032967654,
+   "e_max_strict": 0.676711223078883,
+   "e_max_nominal": 0.7062893961228749,
+   "share_of_reachable": 0.4376463700234192
+  },
+  {
+   "candidates": 4836,
+   "distinct": 847.4867872476725,
+   "e_max_generous": 0.7072417095595277,
+   "e_max_strict": 0.67754303178972,
+   "e_max_nominal": 0.7093596019573256,
+   "share_of_reachable": 0.6450426366639194
+  },
+  {
+   "candidates": 12090,
+   "distinct": 1196.5670160657219,
+   "e_max_generous": 0.7091426120048318,
+   "e_max_strict": 0.6780320540951672,
+   "e_max_nominal": 0.710919837494499,
+   "share_of_reachable": 0.9107360192537696
+  },
+  {
+   "candidates": 24180,
+   "distinct": 1302.0957119623513,
+   "e_max_generous": 0.7094839048308509,
+   "e_max_strict": 0.6781188838819325,
+   "e_max_nominal": 0.7109994608542882,
+   "share_of_reachable": 0.9910564552406655
+  },
+  {
+   "candidates": 120900,
+   "distinct": 1313.8461537268315,
+   "e_max_generous": 0.7095174766256636,
+   "e_max_strict": 0.6781274079213914,
+   "e_max_nominal": 0.711,
+   "share_of_reachable": 0.9999999999091809
+  }
+ ],
+ "endpoint_out_of_sample": {
+  "splits_usable": 2000,
+  "exceeded": 850,
+  "rate": 0.425,
+  "rate_lo": 0.40349893847177,
+  "rate_hi": 0.4467886186205527,
+  "margin_median": 0.01074683286203093,
+  "margin_p05": -0.0339017481544539,
+  "without_best_architecture": 0.6909755707225096,
+  "pool_maximum": 0.711,
+  "bounds_pool_maximum": false,
+  "counted_without_best_architecture": 0.6964025313833633,
+  "counted_richness_without_best": 1312.8461538461538
+ },
+ "band_ladder": {
+  "rows": [
+   {
+    "lo": 5.0,
+    "hi": 5.5,
+    "n": 166,
+    "keys": 43,
+    "endpoint": 0.6230488418839092,
+    "maximum": 0.6386,
+    "p_next_above": 0.8219278881530537,
+    "resamples": 1359
+   },
+   {
+    "lo": 5.5,
+    "hi": 6.0,
+    "n": 766,
+    "keys": 144,
+    "endpoint": 0.6650699902846817,
+    "maximum": 0.6701,
+    "p_next_above": 0.8194726166328601,
+    "resamples": 1479
+   },
+   {
+    "lo": 6.0,
+    "hi": 6.5,
+    "n": 612,
+    "keys": 185,
+    "endpoint": 0.6955743219311915,
+    "maximum": 0.6977,
+    "p_next_above": 0.6790378006872853,
+    "resamples": 1455
+   },
+   {
+    "lo": 6.5,
+    "hi": 7.0,
+    "n": 315,
+    "keys": 109,
+    "endpoint": 0.7363758440909403,
+    "maximum": 0.711
+   }
+  ],
+  "resamples_finite": 1319,
+  "monotone": 578,
+  "monotone_share": 0.4382107657316149
+ },
+ "s39_comparison": {
+  "endpoint": 0.7233319376304602,
+  "endpoint_mle": 0.7279624026885535,
+  "gamma": -0.29193025062327616,
+  "endpoint_lo": 0.6846437396913677,
+  "endpoint_hi": 0.8274293338091843,
+  "e_at_625": 0.6952656507519545
+ },
+ "corpus": {
+  "n": 3630,
+  "distinct": 2205
+ },
+ "headline": {
+  "reachable_ceiling_generous": 0.7095174766260004,
+  "reachable_ceiling_strict": 0.6781274079214769,
+  "reachable_ceiling_generous_lo": 0.7088226892918837,
+  "reachable_ceiling_generous_hi": 0.7101076516840779,
+  "headroom_to_reachable_at_run25": 0.014251825874045942,
+  "gpd_endpoint": 0.7233319376304602,
+  "operating_point_at_run25": 0.6952656507519545,
+  "operating_point_source": "s39 tail-extended curve",
+  "pool_order_statistic_at_run25": 0.6970886294173174,
+  "gpd_headroom_at_run25": 0.028066286878505764,
+  "gpd_above_whole_span": true,
+  "tighter_by": 1.9693116605934256,
+  "saturation_candidates": 24180,
+  "saturation_share": 0.9910564552406655,
+  "saturation_multiple_of_run50": 19.344,
+  "T2_resolution_lo": 0.016695081438589665,
+  "T2_resolution_hi": 0.03203289852527058,
+  "resolution_over_counted_headroom_lo": 1.1714345646751934,
+  "resolution_over_counted_headroom_hi": 2.2476347106938643,
+  "resolution_over_fitted_headroom_lo": 0.5948446800554653,
+  "resolution_over_fitted_headroom_hi": 1.1413301183706848
+ }
+}

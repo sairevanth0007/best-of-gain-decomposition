@@ -1,0 +1,128 @@
+{
+ "p4-deepseek-llmatic-r1": {
+  "tau": 5.0,
+  "Cmax": 29.25,
+  "sse": 92.80112971442942,
+  "cycle95": 14.978661367769954,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 32.0
+ },
+ "p4-deepseek-llmatic-r2": {
+  "tau": 3.25,
+  "Cmax": 29.25,
+  "sse": 41.19684846697056,
+  "cycle95": 9.73612988905047,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 31.0
+ },
+ "p4-deepseek-llmatic-r3": {
+  "tau": 4.5,
+  "Cmax": 30.25,
+  "sse": 66.33099138334188,
+  "cycle95": 13.480795230992959,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 33.0
+ },
+ "p4-mistral-llmatic-r1": {
+  "tau": 5.0,
+  "Cmax": 30.25,
+  "sse": 50.34840917404329,
+  "cycle95": 14.978661367769954,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 30.0
+ },
+ "p4-mistral-llmatic-r2": {
+  "tau": 4.75,
+  "Cmax": 33.0,
+  "sse": 29.212837871293388,
+  "cycle95": 14.229728299381456,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 33.0
+ },
+ "p4-mistral-llmatic-r3": {
+  "tau": 3.75,
+  "Cmax": 25.5,
+  "sse": 55.3661949535542,
+  "cycle95": 11.233996025827466,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 28.0
+ },
+ "p4-qwen-llmatic-r1": {
+  "tau": 5.0,
+  "Cmax": 34.25,
+  "sse": 61.125790617596515,
+  "cycle95": 14.978661367769954,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 36.0
+ },
+ "p4-qwen-llmatic-r2": {
+  "tau": 6.0,
+  "Cmax": 34.75,
+  "sse": 116.94940850072747,
+  "cycle95": 17.974393641323946,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 35.0
+ },
+ "p4-qwen-llmatic-r3": {
+  "tau": 6.0,
+  "Cmax": 35.0,
+  "sse": 79.542487992759,
+  "cycle95": 17.974393641323946,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 34.0
+ },
+ "p5-deepseek-llmatic-r1": {
+  "tau": 9.0,
+  "Cmax": 34.0,
+  "sse": 2.336980147419069,
+  "cycle95": 26.961590461985917,
+  "n": 25,
+  "last_cycle": 50,
+  "last_cells": 34.0
+ },
+ "p5-mistral-llmatic-r1": {
+  "tau": 10.75,
+  "Cmax": 32.0,
+  "sse": 6.0918962804247005,
+  "cycle95": 32.2041219407054,
+  "n": 25,
+  "last_cycle": 50,
+  "last_cells": 32.0
+ },
+ "p5-qwen-llmatic-r1": {
+  "tau": 7.5,
+  "Cmax": 37.75,
+  "sse": 3.2138352055867117,
+  "cycle95": 22.46799205165493,
+  "n": 25,
+  "last_cycle": 50,
+  "last_cells": 38.0
+ },
+ "p6-qwen14b-llmatic-r1": {
+  "tau": 4.0,
+  "Cmax": 35.75,
+  "sse": 41.73379095219496,
+  "cycle95": 11.982929094215963,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 38.0
+ },
+ "p6-qwen7b-llmatic-r1": {
+  "tau": 4.5,
+  "Cmax": 32.5,
+  "sse": 33.33568830733597,
+  "cycle95": 13.480795230992959,
+  "n": 25,
+  "last_cycle": 25,
+  "last_cells": 34.0
+ }
+}

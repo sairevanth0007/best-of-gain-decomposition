@@ -1,0 +1,168 @@
+{
+ "seed": 20261208,
+ "boot": 1500,
+ "overlap": [
+  7.0,
+  8.0
+ ],
+ "stratum_dex": 0.1,
+ "overlap_counts": {
+  "generated": 80,
+  "corpus": 3630,
+  "generated_keys": 48
+ },
+ "common_slope": {
+  "slope_per_dex": 0.08114576826025113,
+  "offset_generated_minus_corpus": -0.005839299586002227,
+  "offset_se": 0.009922623852710208,
+  "offset_lo": -0.02528728497401618,
+  "offset_hi": 0.013608685802011725,
+  "offset_contains_zero": true,
+  "slope_difference_F": 14.674626423464776,
+  "slope_difference_p": 0.0001298697870801329
+ },
+ "stratified": {
+  "cells": [
+   {
+    "lo": 7.1,
+    "hi": 7.2,
+    "n_gen": 9,
+    "n_cor": 5,
+    "median_gen": 0.5189,
+    "median_cor": 0.5303,
+    "diff": -0.011399999999999966,
+    "ranksum_z": 0.2,
+    "ranksum_p": 0.841480581121794
+   },
+   {
+    "lo": 7.3,
+    "hi": 7.4,
+    "n_gen": 22,
+    "n_cor": 329,
+    "median_gen": 0.5498000000000001,
+    "median_cor": 0.5282,
+    "diff": 0.021600000000000064,
+    "ranksum_z": 1.0992322248788529,
+    "ranksum_p": 0.2716667861240061
+   },
+   {
+    "lo": 7.4,
+    "hi": 7.5,
+    "n_gen": 7,
+    "n_cor": 561,
+    "median_gen": 0.5641,
+    "median_cor": 0.5437,
+    "diff": 0.020400000000000085,
+    "ranksum_z": 0.0753160266035347,
+    "ranksum_p": 0.9399632703137315
+   },
+   {
+    "lo": 7.6,
+    "hi": 7.7,
+    "n_gen": 4,
+    "n_cor": 1073,
+    "median_gen": 0.52445,
+    "median_cor": 0.5696,
+    "diff": -0.04515000000000002,
+    "ranksum_z": -1.1047792320511978,
+    "ranksum_p": 0.2692552615675252
+   },
+   {
+    "lo": 7.7,
+    "hi": 7.8,
+    "n_gen": 7,
+    "n_cor": 549,
+    "median_gen": 0.4857,
+    "median_cor": 0.5826,
+    "diff": -0.09689999999999999,
+    "ranksum_z": -3.1999550901031677,
+    "ranksum_p": 0.001374490029529829
+   },
+   {
+    "lo": 7.8,
+    "hi": 7.9,
+    "n_gen": 8,
+    "n_cor": 180,
+    "median_gen": 0.50125,
+    "median_cor": 0.59275,
+    "diff": -0.09150000000000003,
+    "ranksum_z": -2.974791205454491,
+    "ranksum_p": 0.0029318803057400977
+   }
+  ],
+  "n_cells": 6,
+  "pooled_difference": -0.03656345315904137,
+  "pooled_lo": -0.0706445133065986,
+  "pooled_hi": -0.005296879271070601,
+  "cells_generated_higher": 2,
+  "halves": {
+   "split_at": 7.5,
+   "lower": {
+    "cells": 3,
+    "pooled": 0.020374276527331266,
+    "n_gen": 38,
+    "generated_higher": 2,
+    "lo": -0.06629098712446348,
+    "hi": 0.056526935312831414,
+    "contains_zero": true
+   },
+   "upper": {
+    "cells": 3,
+    "pooled": -0.0657358319604613,
+    "n_gen": 19,
+    "generated_higher": 0,
+    "lo": -0.10624973368841543,
+    "hi": -0.032051348136399704,
+    "contains_zero": false
+   }
+  },
+  "contains_zero": false
+ },
+ "size_merit_curve": {
+  "quadratic": {
+   "b0": -0.5676907427826011,
+   "b1": 0.31675464445041607,
+   "b2": -0.022431423687410034,
+   "r2": 0.2799961616867299,
+   "peak_log10": 7.060511380474688,
+   "peak_lo": 6.66227145597061,
+   "peak_hi": 7.750698275758224,
+   "bounded_share": 1.0
+  },
+  "linear": {
+   "slope_per_dex": 0.060156877403292196,
+   "r2": 0.22770116316213274
+  },
+  "spearman_generated": {
+   "rho": 0.4839964676691899,
+   "p": 3.164126484374022e-142,
+   "n": 2418
+  },
+  "spearman_corpus": {
+   "rho": 0.15339697969185587,
+   "p": 1.4865243002275656e-20,
+   "n": 3630
+  }
+ },
+ "headline": {
+  "offset": -0.005839299586002227,
+  "offset_se": 0.009922623852710208,
+  "offset_contains_zero": true,
+  "stratified_pooled": -0.03656345315904137,
+  "stratified_lo": -0.0706445133065986,
+  "stratified_hi": -0.005296879271070601,
+  "stratified_contains_zero": false,
+  "lower_half_pooled": 0.020374276527331266,
+  "lower_half_lo": -0.06629098712446348,
+  "lower_half_hi": 0.056526935312831414,
+  "lower_half_contains_zero": true,
+  "upper_half_pooled": -0.0657358319604613,
+  "upper_half_lo": -0.10624973368841543,
+  "upper_half_hi": -0.032051348136399704,
+  "peak_log10": 7.060511380474688,
+  "peak_lo": 6.66227145597061,
+  "peak_hi": 7.750698275758224,
+  "rho_generated": 0.4839964676691899,
+  "rho_corpus": 0.15339697969185587
+ }
+}

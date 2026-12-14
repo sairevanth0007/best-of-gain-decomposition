@@ -1,0 +1,166 @@
+{
+ "early_cycles": 5,
+ "original": {
+  "runs": {
+   "Qwen_V": {
+    "generator": "Qwen",
+    "arm": "vanilla",
+    "turn": 28.0,
+    "early_log_slope": -0.27304438106466167
+   },
+   "Qwen_L": {
+    "generator": "Qwen",
+    "arm": "llmatic",
+    "turn": 30.0,
+    "early_log_slope": -0.27843648595837556
+   },
+   "DeepSeek_V": {
+    "generator": "DeepSeek",
+    "arm": "vanilla",
+    "turn": 34.0,
+    "early_log_slope": -0.16710248812744127
+   },
+   "DeepSeek_L": {
+    "generator": "DeepSeek",
+    "arm": "llmatic",
+    "turn": 35.0,
+    "early_log_slope": -0.1673319920413499
+   },
+   "Mistral_V": {
+    "generator": "Mistral",
+    "arm": "vanilla",
+    "turn": 19.0,
+    "early_log_slope": -0.5198775171918727
+   },
+   "Mistral_L": {
+    "generator": "Mistral",
+    "arm": "llmatic",
+    "turn": 18.0,
+    "early_log_slope": -0.517126516079722
+   }
+  },
+  "generators": [
+   "Mistral",
+   "Qwen",
+   "DeepSeek"
+  ],
+  "turns_by_generator": {
+   "Mistral": [
+    19.0,
+    18.0
+   ],
+   "Qwen": [
+    28.0,
+    30.0
+   ],
+   "DeepSeek": [
+    34.0,
+    35.0
+   ]
+  },
+  "variance_components": {
+   "n": 6,
+   "k": 3,
+   "ss_between": 264.3333333333333,
+   "ss_within": 3.0,
+   "eta2": 0.9887780548628429,
+   "F": 132.16666666666666,
+   "p": 0.0011887819757951468,
+   "sd_within": 1.0,
+   "sd_between": 8.098353742170895,
+   "sd_marginal": 7.31209044437134,
+   "reduction": 7.31209044437134
+  },
+  "permutation": {
+   "assignments": 720,
+   "at_least_observed": 48,
+   "p": 0.06666666666666667,
+   "maximal_ss": 264.3333333333333,
+   "observed_ss": 264.3333333333333,
+   "at_maximum": true,
+   "floor_p": 0.06666666666666667
+  },
+  "prediction_interval": {
+   "marginal_width": 40.604706856823654,
+   "within_width": 7.7953695817477735,
+   "narrowing": 5.208823832021548,
+   "target_width": 10.0,
+   "meets_target": true
+  }
+ },
+ "monitored": {
+  "arms": [
+   "plain",
+   "monitored"
+  ],
+  "turns_by_arm": {
+   "plain": [
+    35.0,
+    26.0,
+    28.0
+   ],
+   "monitored": [
+    39.0,
+    34.0,
+    41.0
+   ]
+  },
+  "variance_components": {
+   "n": 6,
+   "k": 2,
+   "ss_between": 104.16666666666664,
+   "ss_within": 70.66666666666666,
+   "eta2": 0.5958055290753097,
+   "F": 5.896226415094339,
+   "p": 0.07211989501819488,
+   "sd_within": 4.203173404306163,
+   "sd_between": 5.369667897862336,
+   "sd_marginal": 5.913261931173578,
+   "reduction": 1.4068565253851826
+  },
+  "permutation": {
+   "assignments": 720,
+   "at_least_observed": 144,
+   "p": 0.2,
+   "maximal_ss": 121.5000000000001,
+   "observed_ss": 104.16666666666664,
+   "at_maximum": false,
+   "floor_p": 0.1
+  }
+ },
+ "prospective": {
+  "generator_level": {
+   "n": 3,
+   "rho": 1.0,
+   "orderings": 6,
+   "as_extreme": 1,
+   "p": 0.16666666666666666,
+   "floor_p": 0.16666666666666666
+  },
+  "run_level_rho": 0.8285714285714286,
+  "slopes": {
+   "Mistral": -0.5185020166357974,
+   "Qwen": -0.2757404335115186,
+   "DeepSeek": -0.1672172400843956
+  },
+  "turns": {
+   "Mistral": 18.5,
+   "Qwen": 29.0,
+   "DeepSeek": 34.5
+  }
+ },
+ "s45_turn_prediction": null,
+ "headline": {
+  "eta2_generator": 0.9887780548628429,
+  "sd_within": 1.0,
+  "sd_marginal": 7.31209044437134,
+  "reduction": 7.31209044437134,
+  "required_reduction": 2.9,
+  "pi_marginal": 40.604706856823654,
+  "pi_within": 7.7953695817477735,
+  "permutation_p": 0.06666666666666667,
+  "permutation_floor": 0.06666666666666667,
+  "at_permutation_floor": true,
+  "eta2_arm_monitored": 0.5958055290753097
+ }
+}

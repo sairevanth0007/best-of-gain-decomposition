@@ -1,0 +1,420 @@
+{
+ "pool": {
+  "n": 2418,
+  "mean": 0.501631224152192,
+  "sd": 0.09690202588189323,
+  "min": 0.1215,
+  "max": 0.711
+ },
+ "mixture": {
+  "k": 3,
+  "at_sigma_zero": {
+   "weights": [
+    0.49116192410156223,
+    0.3223742754463321,
+    0.18646380045210567
+   ],
+   "means": [
+    0.4365945132278571,
+    0.5358614644644676,
+    0.6137588296932187
+   ],
+   "variances": [
+    0.007295837367172774,
+    0.002576953748766121,
+    0.0009241276270521555
+   ],
+   "loglik": 2327.1002007978036,
+   "ks_against_pool": 0.011524976645446314
+  },
+  "sigma_max_supported": 0.09690202588189323,
+  "bound": "var(S) = var(M) + sigma^2, so sigma <= sd(pool)"
+ },
+ "sigma": {
+  "sigma_e": 0.04000000000000003,
+  "sigma_w": 0.04898365939343176,
+  "sigma_e_identified_on": "169 pairs trained in full (s30)",
+  "sigma_w_is": "within-parameter-count spread, an upper bound",
+  "sigma_w_over_sigma_max": 0.5054967524944664
+ },
+ "shortfall": [
+  {
+   "sigma_name": "sigma_e",
+   "sigma": 0.04000000000000003,
+   "m": 13,
+   "feasible": true,
+   "merit_sd": 0.08826099149689574,
+   "fit_ks": 0.011203364588869613,
+   "oracle_merit": 0.598655282919271,
+   "delivered_merit": 0.5949905452295572,
+   "lambda": 0.0036647376897137596,
+   "lambda_nonparametric": 0.01029876119745654,
+   "oracle_nonparametric": 0.6060893352108299,
+   "delivered_nonparametric": 0.5957905740133733,
+   "winners_curse": 0.04219641684398745,
+   "dispersion_term": 0.03853167915427369,
+   "lambda_convolution_orientation": 0.019707106388197726,
+   "priced_on_log_fit": 0.014562767707975837,
+   "forgone_s33": 0.01970710638000861
+  },
+  {
+   "sigma_name": "sigma_e",
+   "sigma": 0.04000000000000003,
+   "m": 25,
+   "feasible": true,
+   "merit_sd": 0.08826099149689574,
+   "fit_ks": 0.011203364588869613,
+   "oracle_merit": 0.6002251425985172,
+   "delivered_merit": 0.5972233797242126,
+   "lambda": 0.0030017628743046476,
+   "lambda_nonparametric": 0.011159839891671575,
+   "oracle_nonparametric": 0.6097763580818479,
+   "delivered_nonparametric": 0.5986165181901764,
+   "winners_curse": 0.054778771667443604,
+   "dispersion_term": 0.05177700879313896,
+   "lambda_convolution_orientation": 0.025836049595586275,
+   "priced_on_log_fit": 0.02240592760873799,
+   "forgone_s33": 0.02583604957984087
+  },
+  {
+   "sigma_name": "sigma_e",
+   "sigma": 0.04000000000000003,
+   "m": 625,
+   "feasible": true,
+   "merit_sd": 0.08826099149689574,
+   "fit_ks": 0.011203364588869613,
+   "oracle_merit": 0.6360458488429069,
+   "delivered_merit": 0.6040129503176364,
+   "lambda": 0.03203289852527058,
+   "lambda_nonparametric": 0.016695081438589665,
+   "oracle_nonparametric": 0.6192673980125345,
+   "delivered_nonparametric": 0.6025723165739448,
+   "winners_curse": 0.09307567909968106,
+   "dispersion_term": 0.06104278057441048,
+   "lambda_convolution_orientation": 0.05178994750842514,
+   "priced_on_log_fit": null
+  },
+  {
+   "sigma_name": "sigma_e",
+   "sigma": 0.04000000000000003,
+   "m": 650,
+   "feasible": true,
+   "merit_sd": 0.08826099149689574,
+   "fit_ks": 0.011203364588869613,
+   "oracle_merit": 0.6368893325189176,
+   "delivered_merit": 0.6041602829806572,
+   "lambda": 0.03272904953826039,
+   "lambda_nonparametric": 0.016753632070193314,
+   "oracle_nonparametric": 0.6193515797120599,
+   "delivered_nonparametric": 0.6025979476418666,
+   "winners_curse": 0.0932676583831401,
+   "dispersion_term": 0.060538608844879715,
+   "lambda_convolution_orientation": 0.05213181765366415,
+   "priced_on_log_fit": 0.07183283821052812,
+   "forgone_s33": 0.05213181724446969
+  },
+  {
+   "sigma_name": "sigma_e",
+   "sigma": 0.04000000000000003,
+   "m": 1250,
+   "feasible": true,
+   "merit_sd": 0.08826099149689574,
+   "fit_ks": 0.011203364588869613,
+   "oracle_merit": 0.6511516252475661,
+   "delivered_merit": 0.6070928525432691,
+   "lambda": 0.04405877270429703,
+   "lambda_nonparametric": 0.01769681551008273,
+   "oracle_nonparametric": 0.6206940819060376,
+   "delivered_nonparametric": 0.6029972663959549,
+   "winners_curse": 0.09528088675889557,
+   "dispersion_term": 0.05122211405459853,
+   "lambda_convolution_orientation": 0.05812656939575633,
+   "priced_on_log_fit": null
+  },
+  {
+   "sigma_name": "sigma_w",
+   "sigma": 0.04898365939343176,
+   "m": 13,
+   "feasible": true,
+   "merit_sd": 0.08360983035769998,
+   "fit_ks": 0.01816671827514449,
+   "oracle_merit": 0.5825156796508213,
+   "delivered_merit": 0.5798220817000228,
+   "lambda": 0.0026935979507984875,
+   "lambda_nonparametric": 0.011657273682593061,
+   "oracle_nonparametric": 0.5930865669015144,
+   "delivered_nonparametric": 0.5814292932189213,
+   "winners_curse": 0.05736488037352183,
+   "dispersion_term": 0.054671282422723344,
+   "lambda_convolution_orientation": 0.027955330951972668,
+   "priced_on_log_fit": 0.018505343004656137,
+   "forgone_s33": 0.02795533094078928
+  },
+  {
+   "sigma_name": "sigma_w",
+   "sigma": 0.04898365939343176,
+   "m": 25,
+   "feasible": true,
+   "merit_sd": 0.08360983035769998,
+   "fit_ks": 0.01816671827514449,
+   "oracle_merit": 0.583102937312798,
+   "delivered_merit": 0.5811313346933935,
+   "lambda": 0.0019716026194045444,
+   "lambda_nonparametric": 0.012953532168260451,
+   "oracle_nonparametric": 0.5963351126278386,
+   "delivered_nonparametric": 0.5833815804595781,
+   "winners_curse": 0.07087081669826267,
+   "dispersion_term": 0.06889921407885813,
+   "lambda_convolution_orientation": 0.036309073872954456,
+   "priced_on_log_fit": 0.027730277296623786,
+   "forgone_s33": 0.03630907385144977
+  },
+  {
+   "sigma_name": "sigma_w",
+   "sigma": 0.04898365939343176,
+   "m": 625,
+   "feasible": true,
+   "merit_sd": 0.08360983035769998,
+   "fit_ks": 0.01816671827514449,
+   "oracle_merit": 0.6012199894287855,
+   "delivered_merit": 0.5828385412586158,
+   "lambda": 0.018381448170169734,
+   "lambda_nonparametric": 0.01934428484404105,
+   "oracle_nonparametric": 0.6060764191774374,
+   "delivered_nonparametric": 0.5867321343333963,
+   "winners_curse": 0.11425008815870163,
+   "dispersion_term": 0.0958686399885319,
+   "lambda_convolution_orientation": 0.07128086889705687,
+   "priced_on_log_fit": null
+  },
+  {
+   "sigma_name": "sigma_w",
+   "sigma": 0.04898365939343176,
+   "m": 650,
+   "feasible": true,
+   "merit_sd": 0.08360983035769998,
+   "fit_ks": 0.01816671827514449,
+   "oracle_merit": 0.6017794593787555,
+   "delivered_merit": 0.5828580198260012,
+   "lambda": 0.018921439552754382,
+   "lambda_nonparametric": 0.019408602860610746,
+   "oracle_nonparametric": 0.6061652169489271,
+   "delivered_nonparametric": 0.5867566140883164,
+   "winners_curse": 0.1145699215377961,
+   "dispersion_term": 0.09564848198504172,
+   "lambda_convolution_orientation": 0.0717175065636958,
+   "priced_on_log_fit": 0.08421771058478911,
+   "forgone_s33": 0.07171750600465776
+  },
+  {
+   "sigma_name": "sigma_w",
+   "sigma": 0.04898365939343176,
+   "m": 1250,
+   "feasible": true,
+   "merit_sd": 0.08360983035769998,
+   "fit_ks": 0.01816671827514449,
+   "oracle_merit": 0.6124330489397583,
+   "delivered_merit": 0.583220178299686,
+   "lambda": 0.029212870640072275,
+   "lambda_nonparametric": 0.02044236307165148,
+   "oracle_nonparametric": 0.6075838785853991,
+   "delivered_nonparametric": 0.5871415155137476,
+   "winners_curse": 0.11915356100247865,
+   "dispersion_term": 0.08994069036240637,
+   "lambda_convolution_orientation": 0.07925936284324997,
+   "priced_on_log_fit": null
+  }
+ ],
+ "comparison": {
+  "T2_run25_lo": 0.016695081438589665,
+  "T2_run25_hi": 0.03203289852527058,
+  "T2_run50_lo": 0.01769681551008273,
+  "T2_run50_hi": 0.04405877270429703,
+  "headroom_run25": 0.028066286878505764,
+  "headroom_run50": 0.022928237017651232,
+  "T2_over_headroom_run25_lo": 0.5948446800554653,
+  "T2_over_headroom_run25_hi": 1.1413301183706848,
+  "T2_over_headroom_run50_lo": 0.7718349865477617,
+  "T2_over_headroom_run50_hi": 1.9215944370419114,
+  "priced_on_log_fit_lo": 0.07183283821052812,
+  "priced_on_log_fit_hi": 0.08421771058478911,
+  "inflation_of_the_log_fit_route_lo": 4.302634789459061,
+  "inflation_of_the_log_fit_route_hi": 2.6291005329520902,
+  "note": "s33 converts the shortfall into an equivalent random budget and prices that budget on the two-parameter logarithmic fit, which Section 10 shows overprices every lever; Lambda is already an accuracy and needs no budget conversion"
+ },
+ "sigma_curve": [
+  {
+   "sigma": 0.004614382184852058,
+   "share_of_sigma_w_variance": 0.008874107201670305,
+   "lambda_625": 0.0007260008194756029,
+   "fit_ks": 0.011524976645446314,
+   "over_headroom": 0.025867362598349344
+  },
+  {
+   "sigma": 0.009228764369704117,
+   "share_of_sigma_w_variance": 0.03549642880668122,
+   "lambda_625": 0.00288359372057867,
+   "fit_ks": 0.011524976645446314,
+   "over_headroom": 0.10274225917597372
+  },
+  {
+   "sigma": 0.013843146554556176,
+   "share_of_sigma_w_variance": 0.07986696481503276,
+   "lambda_625": 0.0064130798278631,
+   "fit_ks": 0.011524976645446355,
+   "over_headroom": 0.22849762263259987
+  },
+  {
+   "sigma": 0.018457528739408233,
+   "share_of_sigma_w_variance": 0.14198571522672487,
+   "lambda_625": 0.011227900346204911,
+   "fit_ks": 0.011524976645446258,
+   "over_headroom": 0.40004936865388013
+  },
+  {
+   "sigma": 0.02307191092426029,
+   "share_of_sigma_w_variance": 0.22185268004175762,
+   "lambda_625": 0.017286163305916147,
+   "fit_ks": 0.01152497664544637,
+   "over_headroom": 0.6159048890487381
+  },
+  {
+   "sigma": 0.027686293109112352,
+   "share_of_sigma_w_variance": 0.31946785926013105,
+   "lambda_625": 0.025001629161225503,
+   "fit_ks": 0.011524976645446314,
+   "over_headroom": 0.8908064422434414
+  },
+  {
+   "sigma": 0.03230067529396441,
+   "share_of_sigma_w_variance": 0.43483125288184493,
+   "lambda_625": 0.03257090141324426,
+   "fit_ks": 0.011313492481764942,
+   "over_headroom": 1.1604991267365794
+  },
+  {
+   "sigma": 0.03691505747881647,
+   "share_of_sigma_w_variance": 0.5679428609068995,
+   "lambda_625": 0.03147172489056116,
+   "fit_ks": 0.010920006225283885,
+   "over_headroom": 1.1213355377858483
+  },
+  {
+   "sigma": 0.041529439663668524,
+   "share_of_sigma_w_variance": 0.7188026833352947,
+   "lambda_625": 0.03190816864802437,
+   "fit_ks": 0.012345587416079606,
+   "over_headroom": 1.1368860008503963
+  },
+  {
+   "sigma": 0.04614382184852058,
+   "share_of_sigma_w_variance": 0.8874107201670305,
+   "lambda_625": 0.022326363385349768,
+   "fit_ks": 0.016150760939072528,
+   "over_headroom": 0.7954868943653587
+  },
+  {
+   "sigma": 0.050758204033372646,
+   "share_of_sigma_w_variance": 1.073766971402107,
+   "lambda_625": 0.017024251067815244,
+   "fit_ks": 0.01928476148784508,
+   "over_headroom": 0.6065729728164743
+  },
+  {
+   "sigma": 0.055372586218224704,
+   "share_of_sigma_w_variance": 1.2778714370405242,
+   "lambda_625": 0.019807140858450256,
+   "fit_ks": 0.023604459916820253,
+   "over_headroom": 0.7057271574324041
+  },
+  {
+   "sigma": 0.059986968403076754,
+   "share_of_sigma_w_variance": 1.4997241170822815,
+   "lambda_625": 0.0025549688968015127,
+   "fit_ks": 0.026310606604766917,
+   "over_headroom": 0.09103337779812283
+  },
+  {
+   "sigma": 0.06460135058792882,
+   "share_of_sigma_w_variance": 1.7393250115273797,
+   "lambda_625": 0.000986962530674096,
+   "fit_ks": 0.027978899975037885,
+   "over_headroom": 0.03516541161809151
+  },
+  {
+   "sigma": 0.06921573277278088,
+   "share_of_sigma_w_variance": 1.996674120375819,
+   "lambda_625": 0.0003941276695700324,
+   "fit_ks": 0.028451974998258023,
+   "over_headroom": 0.014042743569042275
+  },
+  {
+   "sigma": 0.07383011495763293,
+   "share_of_sigma_w_variance": 2.271771443627598,
+   "lambda_625": 2.442657414680749e-05,
+   "fit_ks": 0.028596370069816968,
+   "over_headroom": 0.0008703172689905872
+  },
+  {
+   "sigma": 0.07844449714248498,
+   "share_of_sigma_w_variance": 2.5646169812827173,
+   "lambda_625": 4.3275576814605365e-05,
+   "fit_ks": 0.0299250522269795,
+   "over_headroom": 0.0015419060241897355
+  },
+  {
+   "sigma": 0.08305887932733705,
+   "share_of_sigma_w_variance": 2.875210733341179,
+   "lambda_625": 6.82381645779051e-05,
+   "fit_ks": 0.03173710100928073,
+   "over_headroom": 0.002431321423931019
+  },
+  {
+   "sigma": 0.08767326151218911,
+   "share_of_sigma_w_variance": 3.2035526998029806,
+   "lambda_625": 7.455676264667144e-05,
+   "fit_ks": 0.034636909706793007,
+   "over_headroom": 0.0026564526675514695
+  },
+  {
+   "sigma": 0.09228764369704116,
+   "share_of_sigma_w_variance": 3.549642880668122,
+   "lambda_625": 5.512294823595276e-05,
+   "fit_ks": 0.03729173528394181,
+   "over_headroom": 0.0019640271074891644
+  }
+ ],
+ "thresholds": {
+  "exceeds_headroom": {
+   "sigma": 0.03230067529396441,
+   "share_of_sigma_w_variance": 0.43483125288184493,
+   "lambda_625": 0.03257090141324426,
+   "fit_ks": 0.011313492481764942,
+   "over_headroom": 1.1604991267365794
+  },
+  "headroom_run25": 0.028066286878505764
+ },
+ "identified_range": {
+  "ks_at_sigma_zero": 0.011524976645446314,
+  "tolerance": 1.3,
+  "sigma_max_identified": 0.041529439663668524,
+  "lambda_max_over_identified_range": 0.03257090141324426,
+  "sigma_e_inside": true,
+  "sigma_w_inside": false
+ },
+ "headline": {
+  "T2_run25_lo": 0.016695081438589665,
+  "T2_run25_hi": 0.03203289852527058,
+  "T2_run50_lo": 0.01769681551008273,
+  "T2_run50_hi": 0.04405877270429703,
+  "T2_over_headroom_lo": 0.5948446800554653,
+  "T2_over_headroom_hi": 1.1413301183706848,
+  "inflation_of_the_log_fit_route_lo": 4.302634789459061,
+  "inflation_of_the_log_fit_route_hi": 2.6291005329520902,
+  "sigma_max_supported": 0.09690202588189323,
+  "sigma_max_identified": 0.041529439663668524,
+  "mixture_ks": 0.011524976645446314,
+  "headroom_exceeded_above_share": 0.43483125288184493,
+  "two_routes_ratio_at_sigma_e": 1.9187027414690225
+ }
+}

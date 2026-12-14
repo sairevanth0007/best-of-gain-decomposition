@@ -1,0 +1,424 @@
+{
+ "seed": 20261212,
+ "splits": 2000,
+ "k_head": 200,
+ "pools": {
+  "generated": {
+   "label": "generated (language model)",
+   "n": 2418,
+   "distinct": 575,
+   "distinct_share": 0.23779983457402812,
+   "candidates_per_key": 4.205217391304348,
+   "f1": 340,
+   "f2": 77,
+   "coverage": 0.8593879239040529,
+   "coverage_se": 0.00706932235138777,
+   "chao1": 1313.8461538461538,
+   "chao1_sd": 118.69706523352923,
+   "chao1_lo": 1115.352350085373,
+   "chao1_hi": 1585.2549548771385,
+   "ace": 1341.8144769785904,
+   "observed_share_of_reachable": 0.4376463700234192,
+   "pool_maximum": 0.711,
+   "counted_ceiling_generous": 0.7095174766260004,
+   "counted_ceiling_strict": 0.6802421822473224,
+   "counted_ceiling_lo": 0.7088226892918837,
+   "counted_ceiling_hi": 0.7101076516840779,
+   "fitted_endpoint": 0.7215327498356153,
+   "fitted_endpoint_k200": 0.7205557309516326,
+   "fitted_minus_counted": 0.01201527320961493,
+   "tail_support": {
+    "k": 200,
+    "distinct_keys": 78,
+    "distinct_share": 0.39,
+    "largest_cluster": 27,
+    "largest_cluster_share": 0.135
+   },
+   "accumulation": [
+    {
+     "candidates": 25,
+     "distinct": 21.514844696694468,
+     "share_of_reachable": 0.016375467275001644
+    },
+    {
+     "candidates": 125,
+     "distinct": 80.96919375714947,
+     "share_of_reachable": 0.061627606489633675
+    },
+    {
+     "candidates": 625,
+     "distinct": 251.18572609175163,
+     "share_of_reachable": 0.1911835151752208
+    },
+    {
+     "candidates": 1250,
+     "distinct": 387.1673428305237,
+     "share_of_reachable": 0.2946824037937241
+    },
+    {
+     "candidates": 2418,
+     "distinct": 575.0,
+     "share_of_reachable": 0.4376463700234192
+    },
+    {
+     "candidates": 3630,
+     "distinct": 727.1821684896303,
+     "share_of_reachable": 0.5534758893656436
+    },
+    {
+     "candidates": 12090,
+     "distinct": 1196.5670160657219,
+     "share_of_reachable": 0.9107360192537696
+    },
+    {
+     "candidates": 24180,
+     "distinct": 1302.0957119623513,
+     "share_of_reachable": 0.9910564552406655
+    },
+    {
+     "candidates": 120900,
+     "distinct": 1313.8461537268315,
+     "share_of_reachable": 0.9999999999091809
+    }
+   ],
+   "saturation": {
+    "candidates": 24180,
+    "share_of_reachable": 0.9910564552406655
+   },
+   "effective_budget": [
+    {
+     "nominal": 25,
+     "effective": 21.514844696694468,
+     "ratio": 0.8605937878677787,
+     "e_max_nominal": 0.6520021513916562,
+     "e_max_effective": 0.6488890642097309,
+     "cost": 0.003113087181925267
+    },
+    {
+     "nominal": 125,
+     "effective": 80.96919375714947,
+     "ratio": 0.6477535500571957,
+     "e_max_nominal": 0.6789008802411797,
+     "e_max_effective": 0.6725912727485043,
+     "cost": 0.006309607492675395
+    },
+    {
+     "nominal": 625,
+     "effective": 251.18572609175163,
+     "ratio": 0.4018971617468026,
+     "e_max_nominal": 0.6970886294173174,
+     "e_max_effective": 0.6877854077664992,
+     "cost": 0.009303221650818205
+    },
+    {
+     "nominal": 1250,
+     "effective": 387.1673428305237,
+     "ratio": 0.30973387426441895,
+     "e_max_nominal": 0.7023737393021647,
+     "e_max_effective": 0.6925331761659986,
+     "cost": 0.009840563136166103
+    },
+    {
+     "nominal": 2418,
+     "effective": 575.0,
+     "ratio": 0.23779983457402812,
+     "e_max_nominal": 0.7062893961228749,
+     "e_max_effective": 0.6963502006612635,
+     "cost": 0.009939195461611372
+    }
+   ],
+   "endpoint_out_of_sample": {
+    "splits_usable": 2000,
+    "exceeded": 850,
+    "rate": 0.425,
+    "rate_lo": 0.40349893847177,
+    "rate_hi": 0.4467886186205527,
+    "margin_median": 0.01074683286203093
+   },
+   "without_best_architecture": {
+    "fitted_endpoint": 0.6909755707225096,
+    "counted_ceiling": 0.6964025313833633,
+    "richness": 1312.8461538461538,
+    "pool_maximum": 0.711,
+    "fitted_bounds_maximum": false
+   }
+  },
+  "corpus": {
+   "label": "corpus (evolutionary search)",
+   "n": 3630,
+   "distinct": 2205,
+   "distinct_share": 0.6074380165289256,
+   "candidates_per_key": 1.6462585034013606,
+   "f1": 1578,
+   "f2": 337,
+   "coverage": 0.5652892561983471,
+   "coverage_se": 0.008227771841968481,
+   "chao1": 5886.221893491124,
+   "chao1_sd": 279.3350738046509,
+   "chao1_lo": 5378.17917805589,
+   "chao1_hi": 6475.604926073196,
+   "ace": 6515.304958900117,
+   "observed_share_of_reachable": 0.3746036150010329,
+   "pool_maximum": 0.6903,
+   "counted_ceiling_generous": 0.6901520750363881,
+   "counted_ceiling_strict": 0.6899205436548105,
+   "counted_ceiling_lo": 0.6901059973704445,
+   "counted_ceiling_hi": 0.6901910040376658,
+   "fitted_endpoint": 0.6930344834699469,
+   "fitted_endpoint_k200": 0.6935943784749222,
+   "fitted_minus_counted": 0.002882408433558803,
+   "tail_support": {
+    "k": 200,
+    "distinct_keys": 150,
+    "distinct_share": 0.75,
+    "largest_cluster": 7,
+    "largest_cluster_share": 0.035
+   },
+   "accumulation": [
+    {
+     "candidates": 25,
+     "distinct": 24.81189195592924,
+     "share_of_reachable": 0.004215249170841788
+    },
+    {
+     "candidates": 125,
+     "distinct": 120.48215895339763,
+     "share_of_reachable": 0.020468504438581323
+    },
+    {
+     "candidates": 625,
+     "distinct": 537.8941225635872,
+     "share_of_reachable": 0.09138189696150949
+    },
+    {
+     "candidates": 1250,
+     "distinct": 971.0656312207798,
+     "share_of_reachable": 0.1649726511830222
+    },
+    {
+     "candidates": 2418,
+     "distinct": 1634.9170063213483,
+     "share_of_reachable": 0.2777532067095889
+    },
+    {
+     "candidates": 3630,
+     "distinct": 2205.0,
+     "share_of_reachable": 0.3746036150010329
+    },
+    {
+     "candidates": 12090,
+     "distinct": 4530.5824851450525,
+     "share_of_reachable": 0.7696927786828571
+    },
+    {
+     "candidates": 24180,
+     "distinct": 5561.028422866228,
+     "share_of_reachable": 0.9447534468613068
+    },
+    {
+     "candidates": 120900,
+     "distinct": 5886.218327971169,
+     "share_of_reachable": 0.999999394260016
+    }
+   ],
+   "saturation": {
+    "candidates": 120900,
+    "share_of_reachable": 0.999999394260016
+   },
+   "effective_budget": [
+    {
+     "nominal": 25,
+     "effective": 24.81189195592924,
+     "ratio": 0.9924756782371696,
+     "e_max_nominal": 0.6625250993474374,
+     "e_max_effective": 0.6624389771278925,
+     "cost": 8.612221954495958e-05
+    },
+    {
+     "nominal": 125,
+     "effective": 120.48215895339763,
+     "ratio": 0.963857271627181,
+     "e_max_nominal": 0.6761179322614765,
+     "e_max_effective": 0.67589649199671,
+     "cost": 0.0002214402647665592
+    },
+    {
+     "nominal": 625,
+     "effective": 537.8941225635872,
+     "ratio": 0.8606305961017395,
+     "e_max_nominal": 0.6833950981755621,
+     "e_max_effective": 0.68284190484118,
+     "cost": 0.000553193334382085
+    },
+    {
+     "nominal": 1250,
+     "effective": 971.0656312207798,
+     "ratio": 0.7768525049766238,
+     "e_max_nominal": 0.6858162602281248,
+     "e_max_effective": 0.6849561659377553,
+     "cost": 0.0008600942903694841
+    },
+    {
+     "nominal": 2418,
+     "effective": 1634.9170063213483,
+     "ratio": 0.6761443367747512,
+     "e_max_nominal": 0.687891742544509,
+     "e_max_effective": 0.6866992184720178,
+     "cost": 0.0011925240724912634
+    },
+    {
+     "nominal": 3630,
+     "effective": 2205.0,
+     "ratio": 0.6074380165289256,
+     "e_max_nominal": 0.6889227088906855,
+     "e_max_effective": 0.6876244918145922,
+     "cost": 0.0012982170760933442
+    }
+   ],
+   "endpoint_out_of_sample": {
+    "splits_usable": 2000,
+    "exceeded": 535,
+    "rate": 0.2675,
+    "rate_lo": 0.2485593240946098,
+    "rate_hi": 0.2873321028915905,
+    "margin_median": 0.004393830586023162
+   },
+   "without_best_architecture": {
+    "fitted_endpoint": 0.6913823777908855,
+    "counted_ceiling": 0.6881628897416017,
+    "richness": 5880.556213017751,
+    "pool_maximum": 0.6903,
+    "fitted_bounds_maximum": true
+   }
+  }
+ },
+ "redundancy": {
+  "coverage": {
+   "generated": 0.8593879239040529,
+   "corpus": 0.5652892561983471,
+   "difference": 0.2940986677057058
+  },
+  "distinct_share": {
+   "generated": 0.23779983457402812,
+   "corpus": 0.6074380165289256,
+   "factor": 2.5544089112468558
+  },
+  "candidates_per_key": {
+   "generated": 4.205217391304348,
+   "corpus": 1.6462585034013606,
+   "factor": 2.554408911246856
+  },
+  "reachable": {
+   "generated": 1313.8461538461538,
+   "corpus": 5886.221893491124,
+   "factor": 4.480145469284814
+  },
+  "effective_budget": [
+   {
+    "budget": 25,
+    "gen_effective": 21.514844696694468,
+    "cor_effective": 24.81189195592924,
+    "gen_ratio": 0.8605937878677787,
+    "cor_ratio": 0.9924756782371696,
+    "gen_cost": 0.003113087181925267,
+    "cor_cost": 8.612221954495958e-05,
+    "cost_factor": 36.14731713109297
+   },
+   {
+    "budget": 125,
+    "gen_effective": 80.96919375714947,
+    "cor_effective": 120.48215895339763,
+    "gen_ratio": 0.6477535500571957,
+    "cor_ratio": 0.963857271627181,
+    "gen_cost": 0.006309607492675395,
+    "cor_cost": 0.0002214402647665592,
+    "cost_factor": 28.49349687748495
+   },
+   {
+    "budget": 625,
+    "gen_effective": 251.18572609175163,
+    "cor_effective": 537.8941225635872,
+    "gen_ratio": 0.4018971617468026,
+    "cor_ratio": 0.8606305961017395,
+    "gen_cost": 0.009303221650818205,
+    "cor_cost": 0.000553193334382085,
+    "cost_factor": 16.817306125370926
+   },
+   {
+    "budget": 1250,
+    "gen_effective": 387.1673428305237,
+    "cor_effective": 971.0656312207798,
+    "gen_ratio": 0.30973387426441895,
+    "cor_ratio": 0.7768525049766238,
+    "gen_cost": 0.009840563136166103,
+    "cor_cost": 0.0008600942903694841,
+    "cost_factor": 11.441260855177562
+   },
+   {
+    "budget": 2418,
+    "gen_effective": 575.0,
+    "cor_effective": 1634.9170063213483,
+    "gen_ratio": 0.23779983457402812,
+    "cor_ratio": 0.6761443367747512,
+    "gen_cost": 0.009939195461611372,
+    "cor_cost": 0.0011925240724912634,
+    "cost_factor": 8.334586857309908
+   }
+  ],
+  "dedup_lever_run25": {
+   "generated": 0.009303221650818205,
+   "corpus": 0.000553193334382085,
+   "factor": 16.817306125370926
+  }
+ },
+ "two_routes": {
+  "generated": {
+   "fitted": 0.7215327498356153,
+   "counted": 0.7095174766260004,
+   "gap": 0.01201527320961493,
+   "tail_distinct_share": 0.39,
+   "exceedance": 0.425,
+   "fitted_bounds_maximum_without_best": false
+  },
+  "corpus": {
+   "fitted": 0.6930344834699469,
+   "counted": 0.6901520750363881,
+   "gap": 0.002882408433558803,
+   "tail_distinct_share": 0.75,
+   "exceedance": 0.2675,
+   "fitted_bounds_maximum_without_best": true
+  },
+  "gap_factor": 4.168483921197843,
+  "reading": "the two routes to Term 4 differ by 0.0120 on the pool whose tail rests on 39% distinct keys and by 0.0029 on the pool whose tail rests on 75%, so the gap tracks the redundancy of the tail rather than the estimators"
+ },
+ "continuity": {
+  "s62_chao1": null,
+  "s62_counted_ceiling": 0.7095174766260004,
+  "agrees_with_s62": true,
+  "s39_endpoint_k200": 0.7233319376304602,
+  "s39_corpus_endpoint": 0.6925806168861007,
+  "s63_dedup_gain_run25": 0.009303221650818205
+ },
+ "headline": {
+  "gen_coverage": 0.8593879239040529,
+  "cor_coverage": 0.5652892561983471,
+  "gen_distinct_share": 0.23779983457402812,
+  "cor_distinct_share": 0.6074380165289256,
+  "distinct_share_factor": 2.5544089112468558,
+  "gen_reachable": 1313.8461538461538,
+  "cor_reachable": 5886.221893491124,
+  "reachable_factor": 4.480145469284814,
+  "gen_effective_625": 251.18572609175163,
+  "cor_effective_625": 537.8941225635872,
+  "gen_dedup_625": 0.009303221650818205,
+  "cor_dedup_625": 0.000553193334382085,
+  "dedup_factor": 16.817306125370926,
+  "gen_gap": 0.01201527320961493,
+  "cor_gap": 0.002882408433558803,
+  "gap_factor": 4.168483921197843,
+  "gen_exceedance": 0.425,
+  "cor_exceedance": 0.2675,
+  "gen_tail_distinct_share": 0.39,
+  "cor_tail_distinct_share": 0.75
+ }
+}

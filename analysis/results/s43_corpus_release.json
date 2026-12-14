@@ -1,0 +1,147 @@
+{
+ "shingle_k": 10,
+ "counts": {
+  "train": 444,
+  "dev": 56,
+  "test": 54,
+  "total": 554
+ },
+ "sources": {
+  "total": 277,
+  "train": 222,
+  "dev": 28,
+  "test": 27,
+  "train_examples_per_source": [
+   2
+  ]
+ },
+ "provenance": {
+  "train_by_prefix": {
+   "ga-": 426,
+   "GenFractalNet": 18
+  },
+  "train_by_example_type": {
+   "full": 222,
+   "infill": 222
+  }
+ },
+ "disjoint": {
+  "train_dev": {
+   "shared_ids": 0,
+   "shared_sources": 0,
+   "shared_targets": 0
+  },
+  "train_test": {
+   "shared_ids": 0,
+   "shared_sources": 0,
+   "shared_targets": 0
+  },
+  "dev_test": {
+   "shared_ids": 0,
+   "shared_sources": 0,
+   "shared_targets": 0
+  }
+ },
+ "checksums": {
+  "files": {
+   "base_corpus/dev.jsonl": {
+    "expected": "44d7ba2c3bf520f1f339a32a9ae3cdbf4ecfbe4e49125f8efdc3bb3790a0497e",
+    "actual": "44d7ba2c3bf520f1f339a32a9ae3cdbf4ecfbe4e49125f8efdc3bb3790a0497e",
+    "ok": true
+   },
+   "base_corpus/test.jsonl": {
+    "expected": "08a6f8236c5f4fe3e1cfc0b40fe9de5d4ed19518cca686c67dab7fa3c5340e23",
+    "actual": "08a6f8236c5f4fe3e1cfc0b40fe9de5d4ed19518cca686c67dab7fa3c5340e23",
+    "ok": true
+   },
+   "base_corpus/train.jsonl": {
+    "expected": "8e2a72c6a03ad24aa19b1effb1248e2a762d2cfb254aa7b1059ce3077bcc08c8",
+    "actual": "8e2a72c6a03ad24aa19b1effb1248e2a762d2cfb254aa7b1059ce3077bcc08c8",
+    "ok": true
+   },
+   "heldout_split_screened/dev.jsonl": {
+    "expected": "e82cd1cbf01aec0021c5302421c44543aa6bf9c6d6fb22635ddfd16f43a20ea6",
+    "actual": "e82cd1cbf01aec0021c5302421c44543aa6bf9c6d6fb22635ddfd16f43a20ea6",
+    "ok": true
+   },
+   "heldout_split_screened/test.jsonl": {
+    "expected": "76d8b31a207962ecdf041aca2eb6ffebe08b5a954fc31b935d5166b208c54f12",
+    "actual": "76d8b31a207962ecdf041aca2eb6ffebe08b5a954fc31b935d5166b208c54f12",
+    "ok": true
+   }
+  },
+  "all_ok": true
+ },
+ "screening": {
+  "cap": 0.8,
+  "shingle_k": 10,
+  "splits": {
+   "dev": {
+    "n": 56,
+    "n_near_copy": 36,
+    "n_screened": 20,
+    "screened_file_rows": 20,
+    "screened_file_matches_cap": true,
+    "ids_cover_split": true,
+    "max_jaccard_range": [
+     0.5803,
+     0.9712
+    ]
+   },
+   "test": {
+    "n": 54,
+    "n_near_copy": 26,
+    "n_screened": 28,
+    "screened_file_rows": 28,
+    "screened_file_matches_cap": true,
+    "ids_cover_split": true,
+    "max_jaccard_range": [
+     0.4777,
+     0.9346
+    ]
+   }
+  }
+ },
+ "reference_recomputation": {
+  "tokenisations": {
+   "charnw": {
+    "n": 110,
+    "median_abs_error": 0.03308289962825273,
+    "max_abs_error": 0.20324168363883233,
+    "exact_within_1e4": 0,
+    "same_side_of_cap": 84
+   },
+   "char": {
+    "n": 110,
+    "median_abs_error": 0.03585936465916617,
+    "max_abs_error": 0.2768890920170628,
+    "exact_within_1e4": 0,
+    "same_side_of_cap": 84
+   },
+   "word": {
+    "n": 110,
+    "median_abs_error": 0.15721042047531986,
+    "max_abs_error": 0.2965764227642276,
+    "exact_within_1e4": 0,
+    "same_side_of_cap": 64
+   },
+   "ws": {
+    "n": 110,
+    "median_abs_error": 0.3795487804878049,
+    "max_abs_error": 0.5986946188340807,
+    "exact_within_1e4": 0,
+    "same_side_of_cap": 48
+   },
+   "ident": {
+    "n": 110,
+    "median_abs_error": 0.3057714285714286,
+    "max_abs_error": 0.5154809523809525,
+    "exact_within_1e4": 0,
+    "same_side_of_cap": 56
+   }
+  },
+  "closest": "charnw",
+  "reproduces_shipped_values": false,
+  "note": "the closeness code is not part of the release; the values are, so the screening is reproducible as data and not as a computation"
+ }
+}

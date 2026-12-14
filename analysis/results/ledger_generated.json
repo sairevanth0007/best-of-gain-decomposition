@@ -1,0 +1,128 @@
+{
+ "input": {
+  "path": "params_onepoch.dat",
+  "n": 2418,
+  "budget": 625,
+  "score_column": "accuracy",
+  "key_column": "params",
+  "where": "source=generated"
+ },
+ "rows": {
+  "T4": {
+   "fitted_endpoint": 0.7215327498356153,
+   "headroom_fitted": 0.02444412041829791,
+   "distinct_keys": 575,
+   "coverage": 0.8593879239040529,
+   "reachable": 1313.8461538461538,
+   "reachable_lo": 1115.352350085373,
+   "reachable_hi": 1585.2549548771385,
+   "counted_ceiling": 0.7095174766260004,
+   "headroom_counted": 0.01242884720868298,
+   "effective_budget": 251.18572609175163,
+   "effective_ratio": 0.4018971617468026,
+   "repeats_row": 0.009303221650818205
+  },
+  "T1": {
+   "valid_before": 0.347,
+   "valid_after": 0.522,
+   "multiplier": 1.5043227665706054,
+   "gain": 0.0032878311224259216,
+   "note": "an upper bound: the conversion holds the per-candidate score distribution fixed, so it credits the extra candidates with the quality of the ones already there"
+  },
+  "T2": {
+   "scales": {
+    "within_key": {
+     "value": 0.04898365939343176,
+     "kind": "upper bound",
+     "note": "candidates of equal key are not replicates, so this carries the genuine spread within a key as if it were score error"
+    }
+   },
+   "shortfall": {
+    "within_key": 0.018381448170169734
+   },
+   "span": [
+    0.018381448170169734,
+    0.018381448170169734
+   ],
+   "note": "the shortfall is already an accuracy and needs no budget conversion; the integral is biased at the pool's own merit shape by an amount a parametric bootstrap measures, so the span is to be read as an order of magnitude and the ordering of the rows as the result"
+  },
+  "T3": [
+   {
+    "lever": "generating only in 1e6-1e7",
+    "multiplier": 2.2824,
+    "gain": 0.006141060452331648
+   },
+   {
+    "lever": "generating only in 1e6.5-1e7",
+    "multiplier": 3.2624,
+    "gain": 0.008270809081780128
+   },
+   {
+    "lever": "matching the corpus's own size prior",
+    "multiplier": 1.1739,
+    "gain": 0.0013549345223441422
+   }
+  ]
+ },
+ "absent": {},
+ "notes": [
+  "the repeat key fills I4, so the total is counted as well as fitted; the counted route needs no extrapolation about accuracy and is the one to lean on where the two disagree"
+ ],
+ "operating_point": {
+  "budget": 625,
+  "expected_best": 0.6970886294173174,
+  "pool_maximum": 0.711,
+  "pool_sd": 0.09688198616998793
+ },
+ "conditions": [
+  {
+   "id": "I1",
+   "term": "T1",
+   "met": true,
+   "needs": "a per-cycle valid share and the score of every candidate",
+   "missing": null
+  },
+  {
+   "id": "I2",
+   "term": "T2",
+   "met": true,
+   "needs": "the criterion the cheap score stands in for, on the same candidates, or a repeat key to read the score's spread off",
+   "missing": null
+  },
+  {
+   "id": "I3",
+   "term": "T3",
+   "met": false,
+   "needs": "the generator's own corpus and a disjoint screened held-out set",
+   "missing": "supplied by the user as a measured multiplier (--lever); this tool prices a multiplier and does not measure one"
+  },
+  {
+   "id": "I4",
+   "term": "T4",
+   "met": true,
+   "needs": "a candidate pool carrying a key that repeats",
+   "missing": null
+  },
+  {
+   "id": "I0",
+   "term": "T1/T3",
+   "met": true,
+   "needs": "a control with the learner frozen and the rest unchanged",
+   "missing": null
+  }
+ ],
+ "rows_filled": [
+  "T1",
+  "T2",
+  "T3",
+  "T4"
+ ],
+ "rows_absent": [],
+ "ordering_smallest_first": [
+  "T3 matching the corpus's own size prior",
+  "T1 throughput",
+  "T3 generating only in 1e6-1e7",
+  "T3 generating only in 1e6.5-1e7",
+  "T2 resolution (low end)"
+ ]
+}

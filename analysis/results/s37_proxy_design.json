@@ -1,0 +1,96 @@
+{
+ "rows": [
+  {
+   "models": 6,
+   "pairs": 15,
+   "mde_pairs": 0.7930999999999677,
+   "mde_models": 0.8764999999999585
+  },
+  {
+   "models": 10,
+   "pairs": 45,
+   "mde_pairs": 0.6926999999999788,
+   "mde_models": 0.8315999999999635
+  },
+  {
+   "models": 19,
+   "pairs": 171,
+   "mde_pairs": 0.6047999999999885,
+   "mde_models": 0.7703999999999702
+  },
+  {
+   "models": 30,
+   "pairs": 435,
+   "mde_pairs": 0.5665999999999927,
+   "mde_models": 0.7276999999999749
+  },
+  {
+   "models": 50,
+   "pairs": 1225,
+   "mde_pairs": 0.5398999999999956,
+   "mde_models": 0.6841999999999797
+  },
+  {
+   "models": 100,
+   "pairs": 4950,
+   "mde_pairs": 0.5198999999999978,
+   "mde_models": 0.6348999999999851
+  }
+ ],
+ "observed": [
+  {
+   "label": "the 19 pooled models, all pairs",
+   "n": 169,
+   "agree": 108,
+   "rate": 0.6390532544378699,
+   "wilson": [
+    0.56429588495482,
+    0.7076296144027594
+   ],
+   "mde": 0.6053999999999884
+  },
+  {
+   "label": "pairs inside one funnel",
+   "n": 37,
+   "agree": 20,
+   "rate": 0.5405405405405406,
+   "wilson": [
+    0.38384046888765,
+    0.6896143019871721
+   ],
+   "mde": 0.709199999999977
+  },
+  {
+   "label": "pairs across two funnels",
+   "n": 132,
+   "agree": 88,
+   "rate": 0.6666666666666666,
+   "wilson": [
+    0.582540447787906,
+    0.7413665566082587
+   ],
+   "mde": 0.618499999999987
+  }
+ ],
+ "needed": {
+  "0.60": {
+   "target": 0.6,
+   "models_if_pairs_independent": 20,
+   "models_if_only_models_count": 189,
+   "pairs_if_pairs_independent": 190
+  },
+  "0.55": {
+   "target": 0.55,
+   "models_if_pairs_independent": 40,
+   "models_if_only_models_count": 778,
+   "pairs_if_pairs_independent": 780
+  }
+ },
+ "headline": {
+  "mde_19": 0.6053999999999884,
+  "mde_within": 0.709199999999977,
+  "mde_6": 0.7930999999999677,
+  "models_for_060": 20,
+  "models_for_060_strict": 189
+ }
+}

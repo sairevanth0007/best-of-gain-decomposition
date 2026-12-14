@@ -1,0 +1,150 @@
+{
+ "tex": "main.tex",
+ "title": {
+  "in_main_tex": "Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework",
+  "in_register": "Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework",
+  "short_form": "Best-of Gain Decomposition",
+  "matches": true,
+  "words": 12
+ },
+ "abstract": {
+  "words": 312,
+  "parts": {
+   "Background": 44,
+   "Objectives": 37,
+   "Methods": 47,
+   "Results": 121,
+   "Conclusions": 58
+  },
+  "missing_parts": [],
+  "n_quantities": 19,
+  "n_distinct_quantities": 19
+ },
+ "registered_claims_in_abstract": 65,
+ "accounted": {
+  "28": [
+   "A4"
+  ],
+  "15": [
+   "(not a claim: the number of checks in the audit protocol (Algorithm 1))"
+  ],
+  "7": [
+   "(not a claim: the parameter scale of the code generators, written \"7B\")"
+  ],
+  "12": [
+   "A10",
+   "A37",
+   "A73"
+  ],
+  "2418": [
+   "A12"
+  ],
+  "19": [
+   "A13"
+  ],
+  "625": [
+   "A18"
+  ],
+  "0.0031": [
+   "A21"
+  ],
+  "0.0060": [
+   "A78"
+  ],
+  "0.0082": [
+   "A24"
+  ],
+  "0.0167": [
+   "A25"
+  ],
+  "0.0320": [
+   "A25"
+  ],
+  "0.0089": [
+   "A79"
+  ],
+  "0.0404": [
+   "A79"
+  ],
+  "34.7": [
+   "A28"
+  ],
+  "52.2": [
+   "A29"
+  ],
+  "0.0143": [
+   "A80"
+  ],
+  "0.0157": [
+   "A81"
+  ],
+  "0.0281": [
+   "A19"
+  ]
+ },
+ "unmatched": [],
+ "stated_in_words": [
+  "A1",
+  "A2",
+  "A3",
+  "A8",
+  "A9",
+  "A11",
+  "A14",
+  "A15",
+  "A16",
+  "A17",
+  "A20",
+  "A22",
+  "A23",
+  "A26",
+  "A27",
+  "A30",
+  "A31",
+  "A32",
+  "A33",
+  "A34",
+  "A35",
+  "A36",
+  "A38",
+  "A39",
+  "A40",
+  "A41",
+  "A52",
+  "A53",
+  "A54",
+  "A55",
+  "A56",
+  "A57",
+  "A58",
+  "A59",
+  "A60",
+  "A61",
+  "A62",
+  "A63",
+  "A64",
+  "A65",
+  "A67",
+  "A68",
+  "A69",
+  "A70",
+  "A71",
+  "A72",
+  "A74",
+  "A75"
+ ],
+ "non_claim_numerals": {
+  "7": "the parameter scale of the code generators, written \"7B\"",
+  "15": "the number of checks in the audit protocol (Algorithm 1)",
+  "25": "the cycle horizon of a run, a constant of the protocol (Section 5)",
+  "50": "the extended cycle horizon, the same constant doubled"
+ },
+ "headline": {
+  "title_matches_register": 1,
+  "structured_parts_present": 5,
+  "n_unmatched_quantities": 0,
+  "n_registered_claims_in_abstract": 65,
+  "abstract_words": 312,
+  "title_words": 12
+ }
+}

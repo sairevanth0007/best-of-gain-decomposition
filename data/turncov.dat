@@ -1,0 +1,13 @@
+run generator arm turn early_log_slope
+Mistral_L Mistral llmatic 18 -0.5171
+Mistral_V Mistral vanilla 19 -0.5199
+Qwen_V Qwen vanilla 28 -0.2730
+Qwen_L Qwen llmatic 30 -0.2784
+DeepSeek_V DeepSeek vanilla 34 -0.1671
+DeepSeek_L DeepSeek llmatic 35 -0.1673
+mon-plain-1001 monitored_pipeline plain 35 nan
+mon-plain-1002 monitored_pipeline plain 26 nan
+mon-plain-1003 monitored_pipeline plain 28 nan
+mon-monitored-1001 monitored_pipeline monitored 39 nan
+mon-monitored-1002 monitored_pipeline monitored 34 nan
+mon-monitored-1003 monitored_pipeline monitored 41 nan

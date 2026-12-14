@@ -1,0 +1,254 @@
+{
+ "bracket": {
+  "both_ends_positive": true,
+  "direction_of_screening": "discarding near-copies raises the measured rise: the paired difference is positive in 11 of 12 run-and-split pairs (mean +9.75%), so a screening less aggressive than the shipped one moves the estimate towards the unscreened endpoint and no further",
+  "kept_range_over_readings": [
+   30,
+   110
+  ],
+  "kept_shipped": 48,
+  "looser_readings": [
+   "ident",
+   "word",
+   "ws"
+  ],
+  "lower_bound": "the unscreened measurement bounds the whole family from below: a reading looser than the shipped cut moves the estimate towards +24.07% and no further, and a stricter one moves it away from +24.07% in the direction the paired difference has, so no reading of the screening can take the rise to zero",
+  "no_screening": {
+   "label": "the full 56 and 54 examples, near-copies included",
+   "max": 47.08061717394363,
+   "mean": 24.073067663670923,
+   "min": -4.724486151248508,
+   "n": 12,
+   "positive": 11,
+   "share_ci": [
+    0.6461200887821221,
+    0.9851349055999992
+   ],
+   "share_positive": 0.9166666666666666,
+   "sign_p": 0.00634765625
+  },
+  "paired_difference": {
+   "label": "screened minus full, per run and split",
+   "max": 43.384918978082354,
+   "mean": 9.74628491927596,
+   "min": -1.4629149064485425,
+   "n": 12,
+   "positive": 11,
+   "sign_p": 0.00634765625
+  },
+  "shipped_cut_inside_range": true,
+  "shipped_screening": {
+   "label": "the shipped screened subsets, 20 and 28 examples",
+   "max": 51.79510606646285,
+   "mean": 33.819352582946884,
+   "min": 19.924633609233823,
+   "n": 12,
+   "positive": 12,
+   "sign_p": 0.00048828125
+  },
+  "stricter_readings": [
+   "char",
+   "charnw"
+  ]
+ },
+ "cap": 0.8,
+ "closest_on_cut": "charnw",
+ "closest_on_level": "char",
+ "limit": "the interior of the family is an argument from the direction of the paired difference and not a measurement on each alternative subset: the per-example held-out losses are not part of this release, so the rise cannot be recomputed on a subset the screening did not define. Two of the five readings are stricter than the shipped cut, so the shipped subsets are not the most conservative choice available, only a choice inside the range",
+ "n_heldout": 110,
+ "n_readings": 5,
+ "n_readings_containing_shipped": 2,
+ "reading": "no transparent recomputation reproduces the shipped closeness values, and the memorisation result does not rest on them. The five readings keep between 30 and 110 of the 110 held-out examples and the shipped cut keeps 48, so it lies inside the range rather than at either end; the rank agreement with the shipped values is 0.68 to 0.86 on every reading, so a recomputation that misses the level still orders the examples the way the screening did. The result is bounded below by the unscreened measurement, which is itself a rise: 11 of 12 run-and-split pairs, mean +24.07% (sign p = 0.0063), against 12 of 12 and +33.82% (sign p = 0.00049) on the shipped subsets, with the paired difference positive in 11 of 12. What the screening can change is the size of the rise, not its sign.",
+ "readings": {
+  "char": {
+   "dev": {
+    "in_both": 8,
+    "kept": 12,
+    "kept_shipped": 20,
+    "max_abs_error": 0.16670217530390274,
+    "median": 0.8703365260333125,
+    "median_abs_error": 0.04147275370903436,
+    "n": 56,
+    "only_reference": 4,
+    "only_shipped": 12,
+    "removed": 44,
+    "removed_shipped": 36,
+    "same_side_of_cap": 40,
+    "shipped_subset_of_reference": false,
+    "spearman": 0.776135741652983
+   },
+   "same_side_of_cap_total": 84,
+   "shipped_contained_in_both_splits": false,
+   "test": {
+    "in_both": 18,
+    "kept": 18,
+    "kept_shipped": 28,
+    "max_abs_error": 0.2768890920170628,
+    "median": 0.8596373404969778,
+    "median_abs_error": 0.026536649214659702,
+    "n": 54,
+    "only_reference": 0,
+    "only_shipped": 10,
+    "removed": 36,
+    "removed_shipped": 26,
+    "same_side_of_cap": 44,
+    "shipped_subset_of_reference": false,
+    "spearman": 0.7155067155067155
+   }
+  },
+  "charnw": {
+   "dev": {
+    "in_both": 12,
+    "kept": 20,
+    "kept_shipped": 20,
+    "max_abs_error": 0.12820366642703085,
+    "median": 0.8319315712432265,
+    "median_abs_error": 0.042824436674436694,
+    "n": 56,
+    "only_reference": 8,
+    "only_shipped": 8,
+    "removed": 36,
+    "removed_shipped": 36,
+    "same_side_of_cap": 40,
+    "shipped_subset_of_reference": false,
+    "spearman": 0.812807881773399
+   },
+   "same_side_of_cap_total": 84,
+   "shipped_contained_in_both_splits": false,
+   "test": {
+    "in_both": 20,
+    "kept": 22,
+    "kept_shipped": 28,
+    "max_abs_error": 0.20324168363883233,
+    "median": 0.8090185676392573,
+    "median_abs_error": 0.02951097560975602,
+    "n": 54,
+    "only_reference": 2,
+    "only_shipped": 8,
+    "removed": 32,
+    "removed_shipped": 26,
+    "same_side_of_cap": 44,
+    "shipped_subset_of_reference": false,
+    "spearman": 0.8095238095238095
+   }
+  },
+  "ident": {
+   "dev": {
+    "in_both": 20,
+    "kept": 50,
+    "kept_shipped": 20,
+    "max_abs_error": 0.5154809523809525,
+    "median": 0.5403198205050197,
+    "median_abs_error": 0.3032726645644461,
+    "n": 56,
+    "only_reference": 30,
+    "only_shipped": 0,
+    "removed": 6,
+    "removed_shipped": 36,
+    "same_side_of_cap": 26,
+    "shipped_subset_of_reference": true,
+    "spearman": 0.7077175697865353
+   },
+   "same_side_of_cap_total": 56,
+   "shipped_contained_in_both_splits": true,
+   "test": {
+    "in_both": 28,
+    "kept": 52,
+    "kept_shipped": 28,
+    "max_abs_error": 0.4429912280701755,
+    "median": 0.4632352941176471,
+    "median_abs_error": 0.3057714285714286,
+    "n": 54,
+    "only_reference": 24,
+    "only_shipped": 0,
+    "removed": 2,
+    "removed_shipped": 26,
+    "same_side_of_cap": 30,
+    "shipped_subset_of_reference": true,
+    "spearman": 0.851037851037851
+   }
+  },
+  "word": {
+   "dev": {
+    "in_both": 20,
+    "kept": 40,
+    "kept_shipped": 20,
+    "max_abs_error": 0.2965764227642276,
+    "median": 0.6815256104277585,
+    "median_abs_error": 0.14527854176668864,
+    "n": 56,
+    "only_reference": 20,
+    "only_shipped": 0,
+    "removed": 16,
+    "removed_shipped": 36,
+    "same_side_of_cap": 36,
+    "shipped_subset_of_reference": true,
+    "spearman": 0.7952928297755884
+   },
+   "same_side_of_cap_total": 64,
+   "shipped_contained_in_both_splits": false,
+   "test": {
+    "in_both": 26,
+    "kept": 50,
+    "kept_shipped": 28,
+    "max_abs_error": 0.24392405063291145,
+    "median": 0.6327212020033389,
+    "median_abs_error": 0.15721042047531986,
+    "n": 54,
+    "only_reference": 24,
+    "only_shipped": 2,
+    "removed": 4,
+    "removed_shipped": 26,
+    "same_side_of_cap": 28,
+    "shipped_subset_of_reference": false,
+    "spearman": 0.8560525210406879
+   }
+  },
+  "ws": {
+   "dev": {
+    "in_both": 20,
+    "kept": 56,
+    "kept_shipped": 20,
+    "max_abs_error": 0.5986946188340807,
+    "median": 0.4056148026615623,
+    "median_abs_error": 0.3768782576472174,
+    "n": 56,
+    "only_reference": 36,
+    "only_shipped": 0,
+    "removed": 0,
+    "removed_shipped": 36,
+    "same_side_of_cap": 20,
+    "shipped_subset_of_reference": true,
+    "spearman": 0.6770662287903667
+   },
+   "same_side_of_cap_total": 48,
+   "shipped_contained_in_both_splits": true,
+   "test": {
+    "in_both": 28,
+    "kept": 54,
+    "kept_shipped": 28,
+    "max_abs_error": 0.5782073170731707,
+    "median": 0.38028169014084506,
+    "median_abs_error": 0.3880225108225108,
+    "n": 54,
+    "only_reference": 26,
+    "only_shipped": 0,
+    "removed": 0,
+    "removed_shipped": 26,
+    "same_side_of_cap": 28,
+    "shipped_subset_of_reference": true,
+    "spearman": 0.8040293040293041
+   }
+  }
+ },
+ "reproduces_shipped_values": false,
+ "shingle_k": 10,
+ "shipped_contained_in": [
+  "ws",
+  "ident"
+ ],
+ "spearman_range": [
+  0.6770662287903667,
+  0.8560525210406879
+ ]
+}

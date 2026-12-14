@@ -1,0 +1,6 @@
+id factor label
+N1 16.4928 "times closer to the measured budget curve than the logarithmic fit, beyond 150 candidates"
+N2 3.8022 "the factor by which the bounded curve deflates every price the logarithmic fit would report at a 25-cycle run"
+N3 0.5948 "times the whole headroom, the worth of the row a testbed that cannot measure its own criterion loses"
+N4 5.3011 "times the fine-tuning, the worth of the selection score's own resolution"
+N5 1.9245 "times the coverage of the confidence interval for the mean, over the same 108 leave-one-run-out folds"

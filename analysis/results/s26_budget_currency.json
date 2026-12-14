@@ -1,0 +1,191 @@
+{
+ "fit": {
+  "a": 0.5353551782576863,
+  "b": 0.0283625449447957,
+  "r2": 0.793640555178722,
+  "n_max": 215
+ },
+ "conversions": {
+  "fine_tuning_yield": {
+   "from_": 0.34729,
+   "to": 0.52222,
+   "factor": 1.5037000777448244,
+   "accuracy_equivalent": 0.011569898619336293
+  },
+  "yield_hump": {
+   "from_": 0.39333,
+   "to": 0.508,
+   "factor": 1.2915363689522792,
+   "accuracy_equivalent": 0.0072560605923700375,
+   "peak_block": "11-15"
+  },
+  "yield_hump_fall": {
+   "from_": 0.508,
+   "to": 0.44667,
+   "factor": 0.879271653543307,
+   "accuracy_equivalent": -0.0036491641911440905
+  },
+  "doubling": 0.01965941806198987,
+  "tenfold": 0.06530717318926021
+ },
+ "prices": {
+  "stop_rule_hp": {
+   "accuracy": 0.0055,
+   "factor": 1.2139963891223853
+  },
+  "design_mde": [
+   {
+    "runs": 1,
+    "cycles": 10,
+    "mde": 0.075071,
+    "factor": 14.109323546706152
+   },
+   {
+    "runs": 1,
+    "cycles": 25,
+    "mde": 0.070107,
+    "factor": 11.843939096965773
+   },
+   {
+    "runs": 1,
+    "cycles": 50,
+    "mde": 0.068372,
+    "factor": 11.141134198349203
+   },
+   {
+    "runs": 3,
+    "cycles": 25,
+    "mde": 0.040476,
+    "factor": 4.166570916736464
+   },
+   {
+    "runs": 6,
+    "cycles": 25,
+    "mde": 0.028621,
+    "factor": 2.7431655070525647
+   },
+   {
+    "runs": 6,
+    "cycles": 50,
+    "mde": 0.027913,
+    "factor": 2.675536842771622
+   },
+   {
+    "runs": 12,
+    "cycles": 25,
+    "mde": 0.020238,
+    "factor": 2.041217998337381
+   },
+   {
+    "runs": 12,
+    "cycles": 50,
+    "mde": 0.019737,
+    "factor": 2.005478220834458
+   }
+  ],
+  "prior_claim": {
+   "accuracy": 0.22899999999999998,
+   "factor": 3210.007759422709,
+   "from_": 0.281,
+   "to": 0.51,
+   "cycles": 17
+  },
+  "record_patience": [
+   {
+    "k": 3,
+    "forgone": 0.02615,
+    "factor": 2.5142903731695703,
+    "saved_share": 0.87
+   },
+   {
+    "k": 5,
+    "forgone": 0.0128,
+    "factor": 1.5703514017128288,
+    "saved_share": 0.8
+   },
+   {
+    "k": 8,
+    "forgone": 0.0128,
+    "factor": 1.5703514017128288,
+    "saved_share": 0.74
+   },
+   {
+    "k": 10,
+    "forgone": 0.01198,
+    "factor": 1.5256004162646208,
+    "saved_share": 0.67
+   },
+   {
+    "k": 12,
+    "forgone": 0.01198,
+    "factor": 1.5256004162646208,
+    "saved_share": 0.63
+   },
+   {
+    "k": 15,
+    "forgone": 0.01198,
+    "factor": 1.5256004162646208,
+    "saved_share": 0.57
+   },
+   {
+    "k": 20,
+    "forgone": 0.0,
+    "factor": 1.0,
+    "saved_share": 0.3233
+   },
+   {
+    "k": 25,
+    "forgone": 0.0,
+    "factor": 1.0,
+    "saved_share": 0.2567
+   }
+  ]
+ },
+ "direct": {
+  "per_generator": {
+   "qwen": {
+    "per_cycle_diff": 0.001,
+    "ci": [
+     -0.012,
+     0.014
+    ],
+    "interval_contains_zero": true,
+    "best_frozen": 0.6779,
+    "best_finetuned_lo": 0.6681,
+    "best_finetuned_hi": 0.6839,
+    "frozen_at_least_as_good": true,
+    "frozen_above_all_finetuned": false
+   },
+   "deepseek": {
+    "per_cycle_diff": -0.0276,
+    "ci": [
+     -0.062,
+     0.007
+    ],
+    "interval_contains_zero": true,
+    "best_frozen": 0.6795,
+    "best_finetuned_lo": 0.6601,
+    "best_finetuned_hi": 0.6717,
+    "frozen_at_least_as_good": true,
+    "frozen_above_all_finetuned": true
+   }
+  },
+  "note": "the conversion is an upper bound on what the fine-tuning buys in best accuracy; the frozen-generator control measured that quantity directly and found no advantage in either generator that could be compared",
+  "generators_compared": 2,
+  "intervals_containing_zero": 2,
+  "generators_where_frozen_at_least_as_good": 2,
+  "generators_where_frozen_beats_all": 1,
+  "best_per_cycle_diff": 0.001,
+  "modelled_equivalent": 0.011569898619336293,
+  "modelled_exceeds_every_direct_estimate": true
+ },
+ "fine_tuning_vs_design": {
+  "accuracy_equivalent": 0.011569898619336293,
+  "smallest_resolvable": 0.019737,
+  "ratio": 1.7058922164637096
+ },
+ "fine_tuning_vs_prior": {
+  "ratio": 19.79274041496628,
+  "prior_gain": 0.22899999999999998
+ }
+}

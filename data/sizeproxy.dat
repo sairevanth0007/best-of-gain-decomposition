@@ -1,0 +1,12 @@
+model params proxy full ref delta batch
+ga-05b31463 3918858 0.7042 0.8899 0.9103 -0.0204 one-epoch_funnel
+ga-c862d38a 5024522 0.6824 0.9018 0.9103 -0.0085 one-epoch_funnel
+ga-bffdec63 2735882 0.6913 0.8946 0.9103 -0.0157 one-epoch_funnel
+ga-e494fa09 3918858 0.6780 0.8941 0.9103 -0.0162 one-epoch_funnel
+ga-1bd10d58 3918858 0.6673 0.8944 0.9103 -0.0158 one-epoch_funnel
+ga-ec2d4dcf 6587914 0.6568 0.9125 0.9104 +0.0021 confirmatory_funnel
+ga-0274fee4 40941450 0.6966 0.9335 0.9104 +0.0231 confirmatory_funnel
+ga-98ac1a3b 2475530 0.6974 0.8858 0.9104 -0.0246 confirmatory_funnel
+ga-a565e145 3918602 0.6990 0.9003 0.9104 -0.0101 confirmatory_funnel
+ga-e65708c7 98525194 0.7174 0.9251 0.9104 +0.0147 confirmatory_funnel
+ga-ed91aeab 98525194 0.7067 0.9251 0.9104 +0.0147 confirmatory_funnel

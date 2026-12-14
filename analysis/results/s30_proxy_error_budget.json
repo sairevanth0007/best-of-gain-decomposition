@@ -1,0 +1,107 @@
+{
+ "n_models": 19,
+ "n_pairs": 169,
+ "n_ties": 2,
+ "sigma_seed": 0.002563479777846623,
+ "sigma_mean": 0.0014800257398019099,
+ "n_seeds": 3,
+ "n_sd_models": 7,
+ "se_within": 0.0020930724738891346,
+ "se_between": 0.0029600514796038198,
+ "observed_all": 0.6390532544378699,
+ "observed_all_wilson": [
+  0.56429588495482,
+  0.7076296144027594
+ ],
+ "oracle_all": 0.9743350684449776,
+ "shortfall_all": 0.33528181400710777,
+ "criterion_share_of_shortfall": 0.07110448250489804,
+ "indistinguishable": 20,
+ "indistinguishable_share": 0.11834319526627218,
+ "sigma_e": 0.04000000000000003,
+ "sigma_e_sse": 0.6724000880540787,
+ "sigma_w": 0.04898365939343176,
+ "sigma_ratio": 0.8165988514399078,
+ "bands": [
+  {
+   "lo": 0.0,
+   "hi": 0.01,
+   "n": 45,
+   "agree": 23,
+   "observed": 0.5111111111111111,
+   "wilson": [
+    0.3700446464151413,
+    0.6504297625011497
+   ],
+   "oracle_ceiling": 0.9823284606572167,
+   "shortfall": 0.4712173495461056,
+   "predicted_sigma_e": 0.5352159888611935,
+   "predicted_sigma_w": 0.5287698031599205,
+   "median_full_gap": 0.0232
+  },
+  {
+   "lo": 0.01,
+   "hi": 0.02,
+   "n": 42,
+   "agree": 28,
+   "observed": 0.6666666666666666,
+   "wilson": [
+    0.515525073732533,
+    0.7898753293002208
+   ],
+   "oracle_ceiling": 0.9629865799640281,
+   "shortfall": 0.2963199132973615,
+   "predicted_sigma_e": 0.6045588385296878,
+   "predicted_sigma_w": 0.5857140304858253,
+   "median_full_gap": 0.0189
+  },
+  {
+   "lo": 0.02,
+   "hi": 0.03,
+   "n": 40,
+   "agree": 23,
+   "observed": 0.575,
+   "wilson": [
+    0.42195068538567143,
+    0.7149060744291073
+   ],
+   "oracle_ceiling": 0.9783242515835748,
+   "shortfall": 0.4033242515835749,
+   "predicted_sigma_e": 0.6707343167507974,
+   "predicted_sigma_w": 0.6409088298205781,
+   "median_full_gap": 0.019399999999999997
+  },
+  {
+   "lo": 0.03,
+   "hi": 0.04,
+   "n": 25,
+   "agree": 20,
+   "observed": 0.8,
+   "wilson": [
+    0.6086904962554078,
+    0.9113941531486512
+   ],
+   "oracle_ceiling": 0.9770196993326199,
+   "shortfall": 0.17701969933261985,
+   "predicted_sigma_e": 0.7319490678749663,
+   "predicted_sigma_w": 0.6933065327432245,
+   "median_full_gap": 0.0232
+  },
+  {
+   "lo": 0.04,
+   "hi": 1.0,
+   "n": 17,
+   "agree": 14,
+   "observed": 0.8235294117647058,
+   "wilson": [
+    0.5897054142515786,
+    0.9380887336382115
+   ],
+   "oracle_ceiling": 0.9678792313222817,
+   "shortfall": 0.14434981955757586,
+   "predicted_sigma_e": 0.8130486460507184,
+   "predicted_sigma_w": 0.7661139936247937,
+   "median_full_gap": 0.0262
+  }
+ ]
+}

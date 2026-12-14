@@ -1,0 +1,305 @@
+{
+ "pool": {
+  "n": 2418,
+  "mean": 0.501631224152192,
+  "max": 0.711,
+  "sigma_w": 0.04898365939343176,
+  "budget_slope": 0.0283625449447957
+ },
+ "account": {
+  "n_frozen": 8.68214519293656,
+  "n_finetuned": 13.055376690276885,
+  "n_extra": 4.373231497340326,
+  "e_max_frozen": 0.6258068862663795,
+  "e_max_finetuned": 0.6372946407685802,
+  "gain": 0.011487754502200742,
+  "gain_s42": 0.011552838087857564,
+  "agreement_with_s42": 6.508358565682215e-05,
+  "ladder": [
+   {
+    "shift_extra": 0.0,
+    "e_max": 0.6372946407685802,
+    "gain": 0.011487754502200742,
+    "share_of_full": 1.0
+   },
+   {
+    "shift_extra": 0.01,
+    "e_max": 0.6342943566966138,
+    "gain": 0.008487470430234345,
+    "share_of_full": 0.7388276297694537
+   },
+   {
+    "shift_extra": 0.02,
+    "e_max": 0.631931178451501,
+    "gain": 0.00612429218512156,
+    "share_of_full": 0.533114820999031
+   },
+   {
+    "shift_extra": 0.05,
+    "e_max": 0.6278176972392266,
+    "gain": 0.0020108109728471657,
+    "share_of_full": 0.1750395146816507
+   },
+   {
+    "shift_extra": 0.1,
+    "e_max": 0.6260061419195024,
+    "gain": 0.0001992556531229539,
+    "share_of_full": 0.01734504798868934
+   },
+   {
+    "shift_extra": 0.2,
+    "e_max": 0.6258068882056325,
+    "gain": 1.939252980420747e-09,
+    "share_of_full": 1.6881044768577174e-07
+   },
+   {
+    "shift_extra": 0.5,
+    "e_max": 0.6258100108195712,
+    "gain": 3.1245531917356573e-06,
+    "share_of_full": 0.00027198989943048293
+   }
+  ],
+  "lower_limit": 0.0,
+  "upper_limit": 0.011487754502200742,
+  "lemma": "the maximum over a superset of draws cannot fall, so degrading only the extra candidates keeps the predicted gain in [0, +0.0115] however bad they are"
+ },
+ "reconciliation": [
+  {
+   "label": "parity with the frozen generator",
+   "diff": 0.0,
+   "lo": null,
+   "hi": null,
+   "source": "definition",
+   "delta": 0.01149063231850115,
+   "c": 0.9153238004788258,
+   "delta_in_sigma_w": 0.23458092884015794,
+   "delta_as_budget_factor": 1.4995034747640215,
+   "delta_percentile_at_p95": 2.3573200992555883
+  },
+  {
+   "label": "Qwen, measured per cycle",
+   "diff": 0.001,
+   "lo": -0.012,
+   "hi": 0.014,
+   "source": "s26 direct",
+   "delta": 0.010487027636773727,
+   "c": 0.9226786606670818,
+   "delta_in_sigma_w": 0.21409236808019977,
+   "delta_as_budget_factor": 1.447371534336201,
+   "delta_percentile_at_p95": 2.1091811414392083,
+   "delta_lo": null,
+   "delta_hi": 0.023491410266920844
+  },
+  {
+   "label": "DeepSeek, measured per cycle",
+   "diff": -0.0276,
+   "lo": -0.062,
+   "hi": 0.007,
+   "source": "s26 direct",
+   "delta": 0.03909183673469378,
+   "c": 0.7118579024597051,
+   "delta_in_sigma_w": 0.7980587244556829,
+   "delta_as_budget_factor": 3.9681138043886155,
+   "delta_percentile_at_p95": 12.779156327543419,
+   "delta_lo": 0.004485835694050956,
+   "delta_hi": 0.07348697968041024
+  }
+ ],
+ "curve": [
+  {
+   "delta": 0.0,
+   "gain": 0.011487754502200742
+  },
+  {
+   "delta": 0.0025,
+   "gain": 0.00898826337121894
+  },
+  {
+   "delta": 0.005,
+   "gain": 0.0064883893299174655
+  },
+  {
+   "delta": 0.0075,
+   "gain": 0.003991813910053432
+  },
+  {
+   "delta": 0.01,
+   "gain": 0.0014859452228196401
+  },
+  {
+   "delta": 0.0125,
+   "gain": -0.0010100788821536533
+  },
+  {
+   "delta": 0.015,
+   "gain": -0.00350906879961399
+  },
+  {
+   "delta": 0.0175,
+   "gain": -0.006010832174584535
+  },
+  {
+   "delta": 0.02,
+   "gain": -0.00851021393821716
+  },
+  {
+   "delta": 0.0225,
+   "gain": -0.01101249375574953
+  },
+  {
+   "delta": 0.025,
+   "gain": -0.013509045254532559
+  },
+  {
+   "delta": 0.0275,
+   "gain": -0.01601141610376755
+  },
+  {
+   "delta": 0.03,
+   "gain": -0.018511690419293236
+  },
+  {
+   "delta": 0.0325,
+   "gain": -0.02101240939242832
+  },
+  {
+   "delta": 0.035,
+   "gain": -0.023508470109810387
+  },
+  {
+   "delta": 0.0375,
+   "gain": -0.026010107548473882
+  },
+  {
+   "delta": 0.04,
+   "gain": -0.028514470670226277
+  },
+  {
+   "delta": 0.0425,
+   "gain": -0.031012259301549605
+  },
+  {
+   "delta": 0.045,
+   "gain": -0.03350996561124109
+  },
+  {
+   "delta": 0.0475,
+   "gain": -0.03601025137767477
+  },
+  {
+   "delta": 0.05,
+   "gain": -0.03851299583663648
+  },
+  {
+   "delta": 0.0525,
+   "gain": -0.041010624280244934
+  },
+  {
+   "delta": 0.055,
+   "gain": -0.04351102548537211
+  },
+  {
+   "delta": 0.0575,
+   "gain": -0.0460098510230913
+  },
+  {
+   "delta": 0.06,
+   "gain": -0.04850705472893779
+  },
+  {
+   "delta": 0.0625,
+   "gain": -0.051014256503190136
+  },
+  {
+   "delta": 0.065,
+   "gain": -0.05351222338979311
+  },
+  {
+   "delta": 0.0675,
+   "gain": -0.05601142088257138
+  },
+  {
+   "delta": 0.07,
+   "gain": -0.058506886323137275
+  },
+  {
+   "delta": 0.0725,
+   "gain": -0.06101217948543347
+  },
+  {
+   "delta": 0.075,
+   "gain": -0.06351328943694878
+  },
+  {
+   "delta": 0.0775,
+   "gain": -0.06601260877266724
+  },
+  {
+   "delta": 0.08,
+   "gain": -0.06850800303365401
+  },
+  {
+   "delta": 0.0825,
+   "gain": -0.07101055428606695
+  },
+  {
+   "delta": 0.085,
+   "gain": -0.07351584625669849
+  },
+  {
+   "delta": 0.08750000000000001,
+   "gain": -0.07601301238477376
+  },
+  {
+   "delta": 0.09,
+   "gain": -0.07851388845441942
+  },
+  {
+   "delta": 0.0925,
+   "gain": -0.08101403665648044
+  },
+  {
+   "delta": 0.095,
+   "gain": -0.08351166296564749
+  },
+  {
+   "delta": 0.0975,
+   "gain": -0.08600994491856717
+  },
+  {
+   "delta": 0.1,
+   "gain": -0.08850740376780297
+  }
+ ],
+ "settle": {
+  "quantity": "the mean one-epoch score of the frozen control's valid candidates against the fine-tuned runs' 2,418",
+  "predicted_difference": 0.03909183673469378,
+  "predicted_difference_parity": 0.01149063231850115,
+  "available": "the per-candidate results of the frozen-generator control are in the supplementary archive; data/params_onepoch.dat carries the fine-tuned candidates only",
+  "cost": "no new run: one histogram against another",
+  "falsifies": "if the two pools differ by less than the displacement above, the frozen control's point estimate cannot be a displacement of the candidate distribution and the gap is sampling error in six runs"
+ },
+ "yield_vs_mean": {
+  "rho": -0.6853146853146853,
+  "ci": [
+   -0.9072407481952305,
+   -0.16491188989119723
+  ],
+  "reading": "the per-run yield trend runs against the per-run mean-accuracy trend, which is the direction a displacement would show, measured in ranks over cycles rather than in accuracy"
+ },
+ "headline": {
+  "gain": 0.011487754502200742,
+  "lower_limit": 0.0,
+  "upper_limit": 0.011487754502200742,
+  "measured_deepseek": -0.0276,
+  "outside_account": true,
+  "delta_parity": 0.01149063231850115,
+  "delta_deepseek": 0.03909183673469378,
+  "delta_deepseek_in_sigma_w": 0.7980587244556829,
+  "delta_deepseek_budget_factor": 3.9681138043886155,
+  "c_deepseek": 0.7118579024597051,
+  "c_parity": 0.9153238004788258,
+  "gain_at_extra_shift_050": 3.1245531917356573e-06,
+  "selected_range": 0.0606
+ }
+}

@@ -1,0 +1,5 @@
+set sd reliability
+the_19_fully_trained_models 0.0173 -4.3534
+the_whole_generated_pool 0.0969 0.8296
+the_top_10%_of_architecture_means 0.0155 -5.6573
+the_top_2%_of_architecture_means 0.0092 -17.8439

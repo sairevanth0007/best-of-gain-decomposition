@@ -1,0 +1,38 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\newcommand{\nn}[1]{\texttt{#1}}
+\setlength{\columnwidth}{252pt}
+\begin{document}
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, fill=gray!10, minimum width=26mm,
+              minimum height=7mm, font=\footnotesize, align=center},
+  chk/.style={draw=black!75, fill=black!5, rounded corners=2pt,
+              font=\scriptsize, align=left, text width=36mm, inner sep=2pt},
+  flow/.style={-{Stealth[length=2mm]}, thick},
+  link/.style={black!75, densely dashed}]
+\node[box] (seed) {Seed draw\\(vanilla or archive)};
+\node[box, below=4mm of seed] (gen) {Generate 25 candidates\\with base + adapter};
+\node[box, below=4mm of gen] (eval) {One-epoch proxy\\evaluation};
+\node[box, below=4mm of eval] (sel) {Novelty filter, selection,\\corpus update};
+\node[box, below=4mm of sel] (sft) {LoRA fine-tuning\\on the corpus};
+\draw[flow] (seed) -- (gen);
+\draw[flow] (gen) -- (eval);
+\draw[flow] (eval) -- (sel);
+\draw[flow] (sel) -- (sft);
+\draw[flow] (sft.west) -- ++(-4mm,0) |- (seed.west);
+\node[chk, right=5mm of seed] (c4) {\textbf{RQ4} Archive grows by 2 cells in cycles 26--50};
+\node[chk, right=5mm of gen] (c1) {\textbf{RQ1} 4-bit merge erased the adapter; vLLM path dropped it};
+\node[chk, right=5mm of eval] (c3) {\textbf{RQ3} Proxy's first choice is last among generated models after 50 epochs};
+\node[chk, right=5mm of sft] (c2) {\textbf{RQ2} No consistent trend; held-out loss higher at \mbox{cycle 50} than at \mbox{cycle 25}};
+\draw[link] (c4.west) -- (seed.east);
+\draw[link] (c1.west) -- (gen.east);
+\draw[link] (c3.west) -- (eval.east);
+\draw[link] (c2.west) -- (sft.east);
+\end{tikzpicture}
+\end{document}

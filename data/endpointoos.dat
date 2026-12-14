@@ -1,0 +1,9 @@
+quantity value
+exceedance_rate 0.4250
+margin_median 0.0107
+endpoint_without_best 0.6910
+pool_maximum 0.7110
+band_5.0_5.5 0.6230
+band_5.5_6.0 0.6651
+band_6.0_6.5 0.6956
+band_6.5_7.0 0.7364

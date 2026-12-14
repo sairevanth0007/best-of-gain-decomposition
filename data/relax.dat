@@ -1,0 +1,13 @@
+block label value share_of_headroom
+drift "no drift" -0.000000 -0.00000
+drift "measured point estimate" 0.000000 0.00000
+drift "upper end of the interval" 0.000003 0.00010
+drift "twice the upper end" 0.000010 0.00034
+drift "lower end of the interval" 0.000003 0.00009
+distortion "phi(M) = M (A3 holds)" 0.031561 1.12453
+distortion "a constant displacement of 0.058" 0.031561 1.12453
+distortion "a monotone compression to 0.70 of merit" 0.035970 1.28162
+distortion "a monotone compression to 0.40 of merit" 0.043998 1.56765
+distortion "a monotone convex distortion" 0.029114 1.03732
+distortion "a reversal over a window of 0.058" 0.187577 6.68336
+distortion "a reversal over a window of 0.116" 0.247608 8.82227

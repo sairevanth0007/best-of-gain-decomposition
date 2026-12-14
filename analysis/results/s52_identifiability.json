@@ -1,0 +1,123 @@
+{
+ "conditions": [
+  {
+   "id": "I1",
+   "term": "T1",
+   "name": "a yield and a score log",
+   "requirement": "the share of generated answers that reach the score, per cycle, and the score of every candidate that did",
+   "satisfied_by": "2418 candidate scores and a valid share in every one of the 5 five-cycle blocks",
+   "quantity": 2418.0,
+   "unit": "candidate scores",
+   "price_elsewhere": "688 candidates for the cheapest prospective test of a lever",
+   "blocks_if_absent": "the yield gain cannot be converted into accuracy at all, only reported as a share",
+   "met": true,
+   "feeds": [
+    "T1"
+   ]
+  },
+  {
+   "id": "I2",
+   "term": "T2",
+   "name": "the criterion, on the same candidates",
+   "requirement": "the quantity the cheap score stands in for, measured on candidates the score also ranked, with replicates of at least some of them",
+   "satisfied_by": "19 candidates trained in full giving 169 ordered pairs, 7 of them with 3 seeds",
+   "quantity": 19.0,
+   "unit": "fully trained candidates",
+   "price_elsewhere": "189 fully trained models to certify an agreement of 0.60 within a batch",
+   "blocks_if_absent": "the largest row of the ledger is left empty, and the loop is credited with what its score could not see",
+   "met": true,
+   "feeds": [
+    "T2"
+   ]
+  },
+  {
+   "id": "I3",
+   "term": "T3",
+   "name": "the corpus and a held-out set in the same space",
+   "requirement": "the generator's own training corpus, and held-out examples in the output space it generates into, disjoint from it and screened",
+   "satisfied_by": "554 corpus examples in 444/56/54 splits from 277 source models, with 20 and 28 held-out examples below the cap of 0.8",
+   "quantity": 554.0,
+   "unit": "corpus examples",
+   "price_elsewhere": "no new run: the corpus is an input, and curating it by a covariate it already carries costs no GPU",
+   "blocks_if_absent": "the proposal can be described but not priced, and the free lever of the ledger cannot be found",
+   "met": true,
+   "feeds": [
+    "T3"
+   ]
+  },
+  {
+   "id": "I4",
+   "term": "T4",
+   "name": "a pool with a repeat key",
+   "requirement": "a candidate pool large enough for a tail fit, carrying a key that repeats, so the fit has a cluster to resample rather than a row",
+   "satisfied_by": "575 distinct parameter counts over 2418 candidates, a tail of 48, and 99.9% of architecture-resampled fits bounded",
+   "quantity": 575.0,
+   "unit": "distinct repeat keys",
+   "price_elsewhere": "4690 distinct architectures to bring the endpoint to +-0.025",
+   "blocks_if_absent": "the total the other three rows are measured against is unknown, so no row can be read as a share",
+   "met": true,
+   "feeds": [
+    "T4"
+   ]
+  },
+  {
+   "id": "I0",
+   "term": "T1/T3",
+   "name": "a control with the learner frozen",
+   "requirement": "the same pipeline run with the fine-tuning switched off, so a gain in throughput can be told from a shift in the proposal",
+   "satisfied_by": "a frozen-generator control over 1529 generated answers giving a valid share of 0.347 against the loop's 0.522",
+   "quantity": 1.0,
+   "unit": "control arms",
+   "price_elsewhere": "37 runs to measure the throughput yardstick directly rather than convert it",
+   "blocks_if_absent": "T1 and T3 are confounded, and a validity gain reads as a better generator",
+   "met": true,
+   "feeds": [
+    "T1",
+    "T3"
+   ]
+  }
+ ],
+ "at_risk": {
+  "condition": "I2",
+  "term": "T2",
+  "row": "the resolution of the one-epoch score",
+  "worth_lo": 0.016695081438589665,
+  "worth_hi": 0.03203289852527058,
+  "headroom": 0.028066286878505764,
+  "share_of_headroom_lo": 0.5948446800554653,
+  "share_of_headroom_hi": 1.1413301183706848,
+  "times_t1_lo": 5.301148917973667,
+  "times_t1_hi": 10.171328961851618,
+  "rows_measurable_without": 3,
+  "rows_total": 4,
+  "note": "a testbed that cannot measure its own criterion returns three of the four rows, and the row it loses is the one that dominates the ordering"
+ },
+ "summary": {
+  "n_conditions": 5,
+  "n_met": 5,
+  "rows_covered": [
+   "T1",
+   "T2",
+   "T3",
+   "T4"
+  ],
+  "n_rows_covered": 4,
+  "endpoint": 0.7233319376304602,
+  "operating_budget": 625,
+  "headroom": 0.028066286878505764
+ },
+ "term_label": {
+  "T1": "throughput",
+  "T2": "selection fidelity",
+  "T3": "the proposal distribution",
+  "T4": "the ceiling"
+ },
+ "headline": {
+  "n_met": 5,
+  "n_conditions": 5,
+  "n_rows_covered": 4,
+  "at_risk_share_lo": 0.5948446800554653,
+  "at_risk_share_hi": 1.1413301183706848,
+  "rows_without_i2": 3
+ }
+}

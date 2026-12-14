@@ -1,0 +1,413 @@
+{
+ "inventory": [
+  {
+   "unit": "run",
+   "n_tests": 22,
+   "n_units": 12,
+   "df": 11,
+   "what": "runs at the 25-cycle horizon, six of them extended to 50",
+   "share_of_tests": 0.6666666666666666
+  },
+  {
+   "unit": "ordered pair",
+   "n_tests": 4,
+   "n_units": 169,
+   "df": null,
+   "what": "ordered pairs of those models, not independent, which is why the pair tests are clustered",
+   "share_of_tests": 0.12121212121212122
+  },
+  {
+   "unit": "model",
+   "n_tests": 3,
+   "n_units": 19,
+   "df": 18,
+   "what": "candidates trained in full under one common protocol",
+   "share_of_tests": 0.09090909090909091
+  },
+  {
+   "unit": "run cluster",
+   "n_tests": 2,
+   "n_units": 3,
+   "df": 2,
+   "what": "generator-level clusters of candidates, at a design effect of 5.38",
+   "share_of_tests": 0.06060606060606061
+  },
+  {
+   "unit": "generator family",
+   "n_tests": 1,
+   "n_units": 3,
+   "df": 2,
+   "what": "7B code generators, the binding constraint of the design",
+   "share_of_tests": 0.030303030303030304
+  },
+  {
+   "unit": "parameter count",
+   "n_tests": 1,
+   "n_units": 575,
+   "df": 574,
+   "what": "distinct parameter counts, the repeat key the tail fit resamples",
+   "share_of_tests": 0.030303030303030304
+  }
+ ],
+ "per_test": [
+  {
+   "claim": "valid share rises from block 1-5 to the maximum",
+   "family": "validity",
+   "registered": true,
+   "unit": "run cluster",
+   "n_units": 3
+  },
+  {
+   "claim": "valid share falls from the maximum to block 21-25",
+   "family": "validity",
+   "registered": true,
+   "unit": "run cluster",
+   "n_units": 3
+  },
+  {
+   "claim": "fine-tuned beats the frozen generator on validity",
+   "family": "validity",
+   "registered": true,
+   "unit": "generator family",
+   "n_units": 3
+  },
+  {
+   "claim": "shape errors fall over the cycles",
+   "family": "validity",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "answers with no code rise over the cycles",
+   "family": "validity",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "pooled best-accuracy trend over 25 cycles",
+   "family": "no-trend",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "pooled mean-accuracy trend over 25 cycles",
+   "family": "no-trend",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "pooled best-accuracy trend over 50 cycles",
+   "family": "no-trend",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the cycle index reaches the per-cycle best accuracy",
+   "family": "no-trend",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the cycle index reaches its five-cycle average",
+   "family": "no-trend",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "records arrive faster than a fixed sampler over 25 cycles",
+   "family": "no-trend",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "records arrive faster than a fixed sampler over 50 cycles",
+   "family": "no-trend",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the cycle index reaches the held-out loss",
+   "family": "losses",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the cycle index reaches the training loss",
+   "family": "losses",
+   "registered": true,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the held-out loss turns in every run of both pipelines",
+   "family": "losses",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the turn location shifts between pipelines",
+   "family": "losses",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the turn depth differs between pipelines",
+   "family": "losses",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the score agrees with full training over all pairs",
+   "family": "score",
+   "registered": false,
+   "unit": "ordered pair",
+   "n_units": 169
+  },
+  {
+   "claim": "agreement inside one funnel differs from chance",
+   "family": "score",
+   "registered": false,
+   "unit": "ordered pair",
+   "n_units": 169
+  },
+  {
+   "claim": "agreement across two funnels differs from chance",
+   "family": "score",
+   "registered": false,
+   "unit": "ordered pair",
+   "n_units": 169
+  },
+  {
+   "claim": "the outcome differs between funnels",
+   "family": "score",
+   "registered": false,
+   "unit": "model",
+   "n_units": 19
+  },
+  {
+   "claim": "the frozen funnel ends lowest",
+   "family": "score",
+   "registered": false,
+   "unit": "model",
+   "n_units": 19
+  },
+  {
+   "claim": "agreement clears chance above a score gap of 0.01",
+   "family": "score",
+   "registered": false,
+   "unit": "ordered pair",
+   "n_units": 169
+  },
+  {
+   "claim": "the score orders architecture size",
+   "family": "score",
+   "registered": false,
+   "unit": "parameter count",
+   "n_units": 575
+  },
+  {
+   "claim": "the proxy orders the one-epoch score by size",
+   "family": "score",
+   "registered": false,
+   "unit": "model",
+   "n_units": 19
+  },
+  {
+   "claim": "the competence phase dates to the first six cycles",
+   "family": "mechanism",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the strongest three-cycle window is stronger than chance",
+   "family": "mechanism",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the yield trend runs against the mean-accuracy trend",
+   "family": "mechanism",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the memorisation rise survives decontaminating the probe",
+   "family": "mechanism",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "a contaminated probe understates the rise",
+   "family": "mechanism",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the per-cycle best accuracy is non-stationary in some run",
+   "family": "series",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the parameter count drifts over the cycles",
+   "family": "series",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  },
+  {
+   "claim": "the per-cycle series is serially correlated",
+   "family": "series",
+   "registered": false,
+   "unit": "run",
+   "n_units": 12
+  }
+ ],
+ "supply": {
+  "run": {
+   "n": 12,
+   "df": 11,
+   "what": "runs at the 25-cycle horizon, six of them extended to 50"
+  },
+  "run cluster": {
+   "n": 3,
+   "df": 2,
+   "what": "generator-level clusters of candidates, at a design effect of 5.38"
+  },
+  "generator family": {
+   "n": 3,
+   "df": 2,
+   "what": "7B code generators, the binding constraint of the design"
+  },
+  "model": {
+   "n": 19,
+   "df": 18,
+   "what": "candidates trained in full under one common protocol"
+  },
+  "ordered pair": {
+   "n": 169,
+   "df": null,
+   "what": "ordered pairs of those models, not independent, which is why the pair tests are clustered"
+  },
+  "parameter count": {
+   "n": 575,
+   "df": 574,
+   "what": "distinct parameter counts, the repeat key the tail fit resamples"
+  }
+ },
+ "not_a_unit": {
+  "n_tests_with_task_unit": 0,
+  "n_tests": 33,
+  "tasks_in_design": 1,
+  "df_between_tasks": 0,
+  "df_with_a_second_task": 1,
+  "sizable_from_this_article": false,
+  "s50_entry": "a second dataset and a second loop family",
+  "s50_why": "no estimate of the between-task spread exists here, so the design cannot be sized from this article; one further task gives the first degree of freedom",
+  "note": "no stated test is estimated over tasks, so the task count is not the sample size of any claim in the article; it is the one axis along which the design has no spread to report"
+ },
+ "ladder": [
+  {
+   "axis": "generator families",
+   "n": 3,
+   "spreads": "every per-cycle and per-run quantity",
+   "source": "s6, s11, s20"
+  },
+  {
+   "axis": "seeding arms",
+   "n": 2,
+   "spreads": "the proposal and the admitted pairs",
+   "source": "s11"
+  },
+  {
+   "axis": "runs at 25 cycles",
+   "n": 12,
+   "spreads": "the trend register and its between-run variance",
+   "source": "s6, s20"
+  },
+  {
+   "axis": "runs extended to 50 cycles",
+   "n": 6,
+   "spreads": "the held-out trajectory and its turn",
+   "source": "s1"
+  },
+  {
+   "axis": "held-out runs (turn, out of sample)",
+   "n": 6,
+   "spreads": "the out-of-sample replication of the turn",
+   "source": "s36"
+  },
+  {
+   "axis": "candidates scored",
+   "n": 2418,
+   "spreads": "the pool, the budget curve and the order statistics",
+   "source": "s39, s42"
+  },
+  {
+   "axis": "distinct repeat keys in the pool",
+   "n": 575,
+   "spreads": "the tail fit and the endpoint interval",
+   "source": "s39"
+  },
+  {
+   "axis": "candidates trained in full",
+   "n": 19,
+   "spreads": "the fidelity of the one-epoch score",
+   "source": "s7, s30"
+  },
+  {
+   "axis": "seeds per replicated model",
+   "n": 3,
+   "spreads": "the criterion noise inside the error budget",
+   "source": "s30"
+  },
+  {
+   "axis": "leave-one-run-out folds",
+   "n": 108,
+   "spreads": "the calibration of the article's own intervals",
+   "source": "s49"
+  },
+  {
+   "axis": "corpus models behind the generator",
+   "n": 277,
+   "spreads": "the proposal distribution as an input",
+   "source": "s43"
+  },
+  {
+   "axis": "registered side studies",
+   "n": 8,
+   "spreads": "the robustness of the loop to changes in its own signal",
+   "source": "Appendix B"
+  }
+ ],
+ "headline": {
+  "n_tests": 33,
+  "n_unit_types": 6,
+  "n_tests_with_task_unit": 0,
+  "smallest_unit": "run cluster",
+  "smallest_unit_count": 3,
+  "smallest_unit_df": 2,
+  "tests_on_smallest": 2,
+  "ladder_axes": 12,
+  "single_run_rate": 0.2857142857142857
+ }
+}

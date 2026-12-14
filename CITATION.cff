@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Code and data for: Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework"
+type: software
+license: MIT
+version: "1.0"
+doi: "{{ZENODO_DOI}}"
+repository-code: "{{REPO_URL}}"
+authors:
+  - family-names: Mulukuledu
+    given-names: Sai Revanth
+    orcid: "https://orcid.org/0009-0007-0933-126X"
+    affiliation: "Computer Vision Lab, CAIDAS & IFI, University of Würzburg"
+  - family-names: Singh
+    given-names: Akashdeep
+    orcid: "https://orcid.org/0009-0008-7574-1002"
+    affiliation: "Computer Vision Lab, CAIDAS & IFI, University of Würzburg"
+  - family-names: Timofte
+    given-names: Radu
+    orcid: "https://orcid.org/0000-0002-1478-0402"
+    affiliation: "Computer Vision Lab, CAIDAS & IFI, University of Würzburg"
+  - family-names: Ignatov
+    given-names: Dmitry
+    orcid: "https://orcid.org/0000-0002-6339-1200"
+    affiliation: "Computer Vision Lab, CAIDAS & IFI, University of Würzburg"
+keywords:
+  - self-training
+  - best-of-n selection
+  - order statistics
+  - selection fidelity
+  - neural architecture search
+  - large language models
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework"
+  authors:
+    - family-names: Mulukuledu
+      given-names: Sai Revanth
+    - family-names: Singh
+      given-names: Akashdeep
+    - family-names: Timofte
+      given-names: Radu
+    - family-names: Ignatov
+      given-names: Dmitry
+  status: submitted

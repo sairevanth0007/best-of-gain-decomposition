@@ -1,0 +1,16 @@
+instrument truth estimate rel_error
+endpoint 0.72000 0.71744 -0.00355
+throughput 0.00286 0.00278 -0.02797
+records 3.81596 3.69583 -0.03148
+shortfall_s0.02 0.01237 0.01237 -0.00053
+shortfall_s0.04 0.02432 0.03339 0.37297
+shortfall_s0.06 0.03485 0.05031 0.44368
+
+# the repeat key: within-group merit spread read as score error
+# tau_over_sigma sigma_hat_over_sigma predicted_ratio
+# 0.00 1.0024 1.0000
+# 0.25 1.0252 1.0308
+# 0.50 1.1170 1.1180
+# 0.75 1.2527 1.2500
+# 1.00 1.4130 1.4142
+# 1.50 1.8084 1.8028

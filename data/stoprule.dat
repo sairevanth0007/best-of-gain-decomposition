@@ -1,0 +1,7 @@
+run cycle_min ruleA ruleB forgone saved hp_at_min
+Qwen_V 28 33 30 0.0000 550 1.817
+Qwen_L 30 32 30 0.0000 500 2.057
+DeepSeek_V 34 41 36 0.0000 400 1.909
+DeepSeek_L 35 38 36 0.0173 375 1.981
+Mistral_V 19 21 20 0.0000 775 1.996
+Mistral_L 18 20 19 0.0155 800 1.989

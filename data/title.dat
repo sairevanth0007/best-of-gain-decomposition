@@ -1,0 +1,5 @@
+point basis T1 T3_best T2_lo T2_hi headroom smallest_first learner_smallest resolution_largest
+cycle_generated "per candidate generated" 0.008024 0.020589 0.022406 0.027730 0.071271 "T1 throughput < T3 proposal < T2 resolution" 1 1
+cycle_valid "per valid candidate" 0.008024 0.020589 0.014563 0.018505 0.071271 "T1 throughput < T2 resolution < T3 proposal" 1 0
+run25 "at a 25-cycle run, as the ledger quotes it" 0.003149 0.008187 0.016695 0.032033 0.028066 "T1 throughput < T3 proposal < T2 resolution" 1 1
+run50 "at a 50-cycle run" 0.002574 0.006690 0.017697 0.044059 0.022928 "T1 throughput < T3 proposal < T2 resolution" 1 1

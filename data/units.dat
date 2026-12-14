@@ -1,0 +1,20 @@
+unit n_tests n_units df
+"run" 22 12 11
+"ordered pair" 4 169 NA
+"model" 3 19 18
+"run cluster" 2 3 2
+"generator family" 1 3 2
+"parameter count" 1 575 574
+# axis n
+# "generator families" 3
+# "seeding arms" 2
+# "runs at 25 cycles" 12
+# "runs extended to 50 cycles" 6
+# "held-out runs (turn, out of sample)" 6
+# "candidates scored" 2418
+# "distinct repeat keys in the pool" 575
+# "candidates trained in full" 19
+# "seeds per replicated model" 3
+# "leave-one-run-out folds" 108
+# "corpus models behind the generator" 277
+# "registered side studies" 8

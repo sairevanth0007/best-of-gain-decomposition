@@ -1,0 +1,104 @@
+{
+  "agreement_with_argmin": 6,
+  "boot": 4000,
+  "covariate": {
+    "generator_share_of_the_observed_spread": 0.9887780548628429,
+    "measurement_share": 0.0026955014806733166,
+    "residual_share": 0.008526443656483813
+  },
+  "prediction_interval": {
+    "corrected_width": 40.54994490546456,
+    "narrowing": 0.05476195135909734,
+    "raw_width": 40.604706856823654
+  },
+  "runs": [
+    {
+      "agrees_with_argmin": true,
+      "argmin": 35,
+      "hi": 35,
+      "lo": 34,
+      "rss": 2.506345000000013e-07,
+      "run": "deepseek_llmatic",
+      "se": 0.27374988584472504,
+      "valley": 35
+    },
+    {
+      "agrees_with_argmin": true,
+      "argmin": 34,
+      "hi": 34,
+      "lo": 34,
+      "rss": 1.0649325000000177e-07,
+      "run": "deepseek_vanilla",
+      "se": 0.3079931005720745,
+      "valley": 34
+    },
+    {
+      "agrees_with_argmin": true,
+      "argmin": 18,
+      "hi": 19,
+      "lo": 18,
+      "rss": 2.9781816666666733e-06,
+      "run": "mistral_llmatic",
+      "se": 0.19590239916856558,
+      "valley": 18
+    },
+    {
+      "agrees_with_argmin": true,
+      "argmin": 19,
+      "hi": 20,
+      "lo": 17,
+      "rss": 6.160542750000002e-06,
+      "run": "mistral_vanilla",
+      "se": 0.6940720423702427,
+      "valley": 19
+    },
+    {
+      "agrees_with_argmin": true,
+      "argmin": 30,
+      "hi": 30,
+      "lo": 28,
+      "rss": 9.004119999999944e-07,
+      "run": "qwen_llmatic",
+      "se": 0.41600172776083516,
+      "valley": 30
+    },
+    {
+      "agrees_with_argmin": true,
+      "argmin": 28,
+      "hi": 28,
+      "lo": 28,
+      "rss": 9.664516666666445e-08,
+      "run": "qwen_vanilla",
+      "se": 0.041796381422319326,
+      "valley": 28
+    }
+  ],
+  "seed": 20261206,
+  "spread": {
+    "argmins": [
+      35,
+      34,
+      18,
+      19,
+      30,
+      28
+    ],
+    "mean": 27.333333333333332,
+    "measurement_share": 0.0026955014806733166,
+    "sd": 7.31209044437134,
+    "sd_argmin": 7.31209044437134,
+    "total_variance": 53.46666666666666,
+    "true_sd": 7.30222891913832,
+    "turns": [
+      35,
+      34,
+      18,
+      19,
+      30,
+      28
+    ],
+    "within_run_se_mean": 0.32158592285646037,
+    "within_run_variance": 0.14411947916666665
+  },
+  "t_quantile": 2.570581835619767
+}

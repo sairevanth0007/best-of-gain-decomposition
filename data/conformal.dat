@@ -1,0 +1,5 @@
+method lo hi width nominal covered n
+parametric_t_prediction_interval 7.031 47.636 40.605 0.9500 6 6
+conformal 18.000 35.000 17.000 0.8571 4 6
+mean_+/-_2_SD 12.709 41.958 29.248 0.9500 6 6
+one-sided_conformal_lower_bound 18.000 50.000 32.000 0.8571 6 6

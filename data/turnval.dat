@@ -1,0 +1,13 @@
+set run cycle_min rise_pct inside_pi
+original Qwen_V 28 25.69 1
+original Qwen_L 30 22.04 1
+original DeepSeek_V 34 6.45 1
+original DeepSeek_L 35 13.11 1
+original Mistral_V 19 22.93 1
+original Mistral_L 18 20.69 1
+new plain-1001 35 8.04 1
+new plain-1002 26 12.25 1
+new plain-1003 28 11.32 1
+new monitored-1001 39 1.95 1
+new monitored-1002 34 3.32 1
+new monitored-1003 41 2.63 1

@@ -1,0 +1,89 @@
+{
+ "seed": 20261218,
+ "draws": 1000,
+ "clusters": 575,
+ "instrument_corrections": {
+  "best_of_n_converter": -0.02797068426088878,
+  "endpoint_estimator": -0.004339250646969162,
+  "applied_as": "divide the row by (1 + measured relative error)"
+ },
+ "shortfall_draws": {
+  "n": 80,
+  "source": "bootstrap replicates of s70 at sigma_e, both recovery routes pooled",
+  "lo": 0.0067962,
+  "median": 0.0237326,
+  "hi": 0.0426835
+ },
+ "quantities": {
+  "T1_throughput": {
+   "median": 0.0029614637954175453,
+   "lo": 0.0014453944966103523,
+   "hi": 0.003988104107626607,
+   "finite": 1000
+  },
+  "T3_corpus": {
+   "median": 0.0011751538860070854,
+   "lo": 0.0005959968976451124,
+   "hi": 0.0015956235766618754,
+   "finite": 1000
+  },
+  "T3_band67": {
+   "median": 0.005440476710094289,
+   "lo": 0.0024722919662205634,
+   "hi": 0.007232402605874322,
+   "finite": 1000
+  },
+  "T3_band657": {
+   "median": 0.007373532933905302,
+   "lo": 0.003166690247117021,
+   "hi": 0.00975183392097434,
+   "finite": 1000
+  },
+  "t2": {
+   "median": 0.0225464,
+   "lo": 0.0067962,
+   "hi": 0.0433664,
+   "finite": 1000
+  },
+  "headroom_fitted": {
+   "median": 0.02173916455139091,
+   "lo": -0.0028181959737136886,
+   "hi": 0.13881505360215152,
+   "finite": 1000
+  },
+  "headroom_counted": {
+   "median": 0.010428066629192045,
+   "lo": 0.0036767057056580343,
+   "hi": 0.014209101521079903,
+   "finite": 1000
+  }
+ },
+ "readings": {
+  "learner_is_smallest": 0.987,
+  "resolution_is_largest": 0.949,
+  "full_ordering_T1_lt_T3_lt_T2": 0.949,
+  "resolution_above_fine_tuning": 0.987,
+  "resolution_above_best_proposal_lever": 0.949,
+  "resolution_above_counted_total": 0.918,
+  "resolution_above_fitted_total": 0.507,
+  "sampling_rows_keep_their_order": 1.0
+ },
+ "readings_without_instrument_corrections": {
+  "learner_is_smallest": 0.984,
+  "resolution_is_largest": 0.956,
+  "full_ordering_T1_lt_T3_lt_T2": 0.956
+ },
+ "usable_for_fitted_total": 1000,
+ "headline": {
+  "learner_is_smallest": 0.987,
+  "resolution_is_largest": 0.949,
+  "full_ordering": 0.949,
+  "above_fine_tuning": 0.987,
+  "above_best_proposal_lever": 0.949,
+  "above_counted_total": 0.918,
+  "above_fitted_total": 0.507,
+  "sampling_order": 1.0,
+  "weakest_reading": "resolution_above_fitted_total",
+  "weakest_share": 0.507
+ }
+}

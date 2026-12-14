@@ -1,0 +1,37 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\newcommand{\nn}[1]{\texttt{#1}}
+\setlength{\columnwidth}{252pt}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[name=sc, width=0.56\columnwidth, height=46mm,
+  xlabel={Proxy (1 epoch)}, ylabel={Final acc.\ (50 ep.)},
+  xmin=0.625, xmax=0.712, ymin=0.825, ymax=0.918,
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  xtick={0.64,0.67,0.70}, xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+  legend columns=2, legend style={font=\tiny, at={(0.5,0.6)}, anchor=center, draw=none, fill=none}]
+\addplot[only marks, mark=o, black] coordinates {(0.6339,0.8723) (0.6824,0.8496) (0.6913,0.8384) (0.6673,0.8410) (0.6780,0.8411) (0.7042,0.8341)};
+\addplot[only marks, mark=triangle*, black!50] coordinates {(0.6339,0.9103) (0.6824,0.9018) (0.6913,0.8946) (0.6673,0.8944) (0.6780,0.8941) (0.7042,0.8899)};
+\legend{No aug., Aug.}
+\node[font=\tiny, anchor=west] at (axis cs:0.6355,0.9103) {ref.};
+\end{axis}
+\begin{axis}[at={(sc.east)}, anchor=west, xshift=9mm, width=0.5\columnwidth, height=46mm,
+  xlabel={Epoch}, xmin=1, xmax=50, ymin=0.6, ymax=0.92,
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1},
+  legend style={font=\tiny, at={(0.98,0.03)}, anchor=south east, draw=none, fill=none}]
+\addplot[black, thick] table[x=epoch, y=ref_noaug] {../data/curves.dat};
+\addplot[black!50, thick] table[x=epoch, y=gen_noaug] {../data/curves.dat};
+\addplot[black, thick, densely dashed] table[x=epoch, y=ref_aug] {../data/curves.dat};
+\addplot[black!50, thick, densely dashed] table[x=epoch, y=gen_aug] {../data/curves.dat};
+\legend{Ref., Best gen., Ref.\ aug., Best gen.\ aug.}
+\end{axis}
+\end{tikzpicture}
+\end{document}

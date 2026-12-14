@@ -1,0 +1,282 @@
+{
+ "per_probe": {
+  "V2": {
+   "label": "development, all 56",
+   "n_examples": 56,
+   "near_copies": 36,
+   "near_copy_share": 0.6428571428571429,
+   "clean": false,
+   "n_runs": 6,
+   "mean": 15.894505122457756,
+   "min": -4.724486151248508,
+   "max": 28.99403038004611,
+   "positive": 5,
+   "sign_p": 0.21875,
+   "per_run": {
+    "qwen vanilla": 28.99403038004611,
+    "qwen llmatic": 27.241524658276628,
+    "deepseek vanilla": -4.724486151248508,
+    "deepseek llmatic": 1.5798750200288314,
+    "mistral vanilla": 21.955571964802157,
+    "mistral llmatic": 20.32051486284132
+   },
+   "sign_p_holm": 0.21875
+  },
+  "V4": {
+   "label": "test, all 54",
+   "n_examples": 54,
+   "near_copies": 26,
+   "near_copy_share": 0.48148148148148145,
+   "clean": false,
+   "n_runs": 6,
+   "mean": 32.25163020488409,
+   "min": 21.387548515682365,
+   "max": 47.08061717394363,
+   "positive": 6,
+   "sign_p": 0.03125,
+   "per_run": {
+    "qwen vanilla": 35.5253733360362,
+    "qwen llmatic": 35.79651586407897,
+    "deepseek vanilla": 28.401533906121056,
+    "deepseek llmatic": 47.08061717394363,
+    "mistral vanilla": 25.31819243344231,
+    "mistral llmatic": 21.387548515682365
+   },
+   "sign_p_holm": 0.125
+  },
+  "V2j": {
+   "label": "development, Jaccard < 0.8 (20)",
+   "n_examples": 20,
+   "near_copies": 0,
+   "near_copy_share": 0.0,
+   "clean": true,
+   "n_runs": 6,
+   "mean": 32.085417513278706,
+   "min": 22.508374711933655,
+   "max": 40.87325019972907,
+   "positive": 6,
+   "sign_p": 0.03125,
+   "per_run": {
+    "qwen vanilla": 37.25597883069549,
+    "qwen llmatic": 30.536118673825086,
+    "deepseek vanilla": 38.66043282683385,
+    "deepseek llmatic": 40.87325019972907,
+    "mistral vanilla": 22.508374711933655,
+    "mistral llmatic": 22.678349836655087
+   },
+   "sign_p_holm": 0.125
+  },
+  "V4b": {
+   "label": "test, Jaccard < 0.8 (28)",
+   "n_examples": 28,
+   "near_copies": 0,
+   "near_copy_share": 0.0,
+   "clean": true,
+   "n_runs": 6,
+   "mean": 35.55328765261506,
+   "min": 19.924633609233823,
+   "max": 51.79510606646285,
+   "positive": 6,
+   "sign_p": 0.03125,
+   "per_run": {
+    "qwen vanilla": 37.87185471296228,
+    "qwen llmatic": 38.07091886705712,
+    "deepseek vanilla": 38.42435487414859,
+    "deepseek llmatic": 51.79510606646285,
+    "mistral vanilla": 27.232857785825693,
+    "mistral llmatic": 19.924633609233823
+   },
+   "sign_p_holm": 0.125
+  }
+ },
+ "probe_family": {
+  "size": 4,
+  "probes": [
+   "V2",
+   "V4",
+   "V2j",
+   "V4b"
+  ],
+  "p_raw": [
+   0.21875,
+   0.03125,
+   0.03125,
+   0.03125
+  ],
+  "p_holm": [
+   0.21875,
+   0.125,
+   0.125,
+   0.125
+  ],
+  "n_reject_raw": 3,
+  "n_reject_holm": 0,
+  "smallest_attainable": 0.03125
+ },
+ "run_level": {
+  "all_probes": {
+   "n": 6,
+   "positive": 6,
+   "mean": 28.9462101233089,
+   "min": 21.07776170610315,
+   "max": 35.332212115041095,
+   "sign_p": 0.03125,
+   "per_run": [
+    34.91180931493502,
+    32.91126951580945,
+    25.190458863963748,
+    35.332212115041095,
+    24.253749224000956,
+    21.07776170610315
+   ]
+  },
+  "clean_probes": {
+   "n": 6,
+   "positive": 6,
+   "mean": 33.819352582946884,
+   "min": 21.301491722944455,
+   "max": 46.33417813309596,
+   "sign_p": 0.03125,
+   "per_run": [
+    37.563916771828886,
+    34.3035187704411,
+    38.54239385049122,
+    46.33417813309596,
+    24.870616248879674,
+    21.301491722944455
+   ]
+  },
+  "paired": {
+   "n": 6,
+   "positive": 6,
+   "mean_difference": 9.74628491927596,
+   "min": 0.4474600336826118,
+   "max": 26.703869973054942,
+   "sign_p": 0.03125,
+   "per_run": [
+    5.30421491378773,
+    2.784498509263303,
+    26.703869973054942,
+    22.00393203610973,
+    1.233734049757441,
+    0.4474600336826118
+   ]
+  }
+ },
+ "all_pairs": {
+  "n": 24,
+  "positive": 23,
+  "mean": 28.9462101233089,
+  "sign_p": 2.9802322387695312e-06
+ },
+ "clean_probes": {
+  "n": 12,
+  "positive": 12,
+  "mean": 33.819352582946884,
+  "min": 19.924633609233823,
+  "max": 51.79510606646285,
+  "sign_p": 0.00048828125
+ },
+ "contaminated_probes": {
+  "n": 12,
+  "positive": 11,
+  "mean": 24.073067663670923,
+  "min": -4.724486151248508,
+  "max": 47.08061717394363
+ },
+ "paired": {
+  "n": 12,
+  "positive": 11,
+  "mean_difference": 9.74628491927596,
+  "min": -1.4629149064485425,
+  "max": 43.384918978082354,
+  "sign_p": 0.00634765625,
+  "pairs": [
+   {
+    "run": "qwen vanilla",
+    "split": "development",
+    "full": 28.99403038004611,
+    "decontaminated": 37.25597883069549,
+    "difference": 8.261948450649381
+   },
+   {
+    "run": "qwen llmatic",
+    "split": "development",
+    "full": 27.241524658276628,
+    "decontaminated": 30.536118673825086,
+    "difference": 3.2945940155484585
+   },
+   {
+    "run": "deepseek vanilla",
+    "split": "development",
+    "full": -4.724486151248508,
+    "decontaminated": 38.66043282683385,
+    "difference": 43.384918978082354
+   },
+   {
+    "run": "deepseek llmatic",
+    "split": "development",
+    "full": 1.5798750200288314,
+    "decontaminated": 40.87325019972907,
+    "difference": 39.29337517970024
+   },
+   {
+    "run": "mistral vanilla",
+    "split": "development",
+    "full": 21.955571964802157,
+    "decontaminated": 22.508374711933655,
+    "difference": 0.5528027471314978
+   },
+   {
+    "run": "mistral llmatic",
+    "split": "development",
+    "full": 20.32051486284132,
+    "decontaminated": 22.678349836655087,
+    "difference": 2.357834973813766
+   },
+   {
+    "run": "qwen vanilla",
+    "split": "test",
+    "full": 35.5253733360362,
+    "decontaminated": 37.87185471296228,
+    "difference": 2.3464813769260786
+   },
+   {
+    "run": "qwen llmatic",
+    "split": "test",
+    "full": 35.79651586407897,
+    "decontaminated": 38.07091886705712,
+    "difference": 2.274403002978147
+   },
+   {
+    "run": "deepseek vanilla",
+    "split": "test",
+    "full": 28.401533906121056,
+    "decontaminated": 38.42435487414859,
+    "difference": 10.022820968027535
+   },
+   {
+    "run": "deepseek llmatic",
+    "split": "test",
+    "full": 47.08061717394363,
+    "decontaminated": 51.79510606646285,
+    "difference": 4.7144888925192205
+   },
+   {
+    "run": "mistral vanilla",
+    "split": "test",
+    "full": 25.31819243344231,
+    "decontaminated": 27.232857785825693,
+    "difference": 1.914665352383384
+   },
+   {
+    "run": "mistral llmatic",
+    "split": "test",
+    "full": 21.387548515682365,
+    "decontaminated": 19.924633609233823,
+    "difference": -1.4629149064485425
+   }
+  ]
+ },
+ "gap_clean_minus_contaminated": 9.746284919275961
+}

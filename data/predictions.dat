@@ -1,0 +1,6 @@
+id discrepancy alternative scale
+P1 0.503484 NA "half-width of the measured interval"
+P2 0.030343 NA "the effect being priced"
+P3 0.109165 0.513010 "the measured exchange rate"
+P4 0.110558 NA "the smallest lever's own share"
+P5 0.001000 NA "the share of resampled fits required to be bounded"

@@ -1,0 +1,148 @@
+{
+  "ceiling_against_multiplicity": [
+    {
+      "counted_ceiling": 0.7095174766260004,
+      "drawn_share": 0.4376463700234192,
+      "multiplicity": 1.0,
+      "reachable": 1313.8461538461538
+    },
+    {
+      "counted_ceiling": 0.7105565935141516,
+      "drawn_share": 0.4376463700234192,
+      "multiplicity": 1.5,
+      "reachable": 1970.7692307692307
+    },
+    {
+      "counted_ceiling": 0.7108614870358558,
+      "drawn_share": 0.4376463700234192,
+      "multiplicity": 2.0,
+      "reachable": 2627.6923076923076
+    },
+    {
+      "counted_ceiling": 0.7109712442951626,
+      "drawn_share": 0.4376463700234192,
+      "multiplicity": 2.6842105263157894,
+      "reachable": 3526.63967611336
+    },
+    {
+      "counted_ceiling": 0.710986047699296,
+      "drawn_share": 0.4376463700234192,
+      "multiplicity": 3.0,
+      "reachable": 3941.5384615384614
+    },
+    {
+      "counted_ceiling": 0.7109985839682371,
+      "drawn_share": 0.4376463700234192,
+      "multiplicity": 4.0,
+      "reachable": 5255.384615384615
+    }
+  ],
+  "chao1_on_keys": 1313.8461538461538,
+  "corpus_structures": [
+    {
+      "candidates_per_count": 2.6842105263157894,
+      "counts": 57,
+      "distinct_structures": 153,
+      "key": "calls",
+      "max_structures_in_one_count": 13,
+      "models": 153,
+      "pairs_sharing_a_count": 376,
+      "pairs_structurally_identical": 0,
+      "purity": 0.0,
+      "purity_hi": 0.010113321580023272,
+      "purity_lo": 0.0,
+      "repeating_counts": 22,
+      "structures_per_count": 2.6842105263157894,
+      "structures_per_repeating_count": 5.363636363636363
+    },
+    {
+      "candidates_per_count": 2.6842105263157894,
+      "counts": 57,
+      "distinct_structures": 153,
+      "key": "skel",
+      "max_structures_in_one_count": 13,
+      "models": 153,
+      "pairs_sharing_a_count": 376,
+      "pairs_structurally_identical": 0,
+      "purity": 0.0,
+      "purity_hi": 0.010113321580023272,
+      "purity_lo": 0.0,
+      "repeating_counts": 22,
+      "structures_per_count": 2.6842105263157894,
+      "structures_per_repeating_count": 5.363636363636363
+    }
+  ],
+  "dedup_rows": [
+    {
+      "budget": 25,
+      "key_effective": 21.514844696694468,
+      "key_gain": 0.003113087181925267,
+      "key_multiplier": 1.1619884016100284,
+      "literal_effective": 24.77989040529363,
+      "literal_gain": 0.00017952606999438459,
+      "literal_multiplier": 1.0088825895153817
+    },
+    {
+      "budget": 625,
+      "key_effective": 251.18572609175163,
+      "key_gain": 0.009303221650818205,
+      "key_multiplier": 2.4881987114654107,
+      "literal_effective": 619.4972601323408,
+      "literal_gain": 7.721557143136604e-05,
+      "literal_multiplier": 1.0088825895153817
+    },
+    {
+      "budget": 1250,
+      "key_effective": 387.1673428305237,
+      "key_gain": 0.009840563136166103,
+      "key_multiplier": 3.228578089415892,
+      "literal_effective": 1238.9945202646816,
+      "literal_gain": 5.8794991681265785e-05,
+      "literal_multiplier": 1.0088825895153817
+    },
+    {
+      "budget": 2418,
+      "key_effective": 575.0,
+      "key_gain": 0.009939195461611372,
+      "key_multiplier": 4.205217391304348,
+      "literal_effective": 2396.711,
+      "literal_gain": 4.6864075471053646e-05,
+      "literal_multiplier": 1.008882589515382
+    }
+  ],
+  "headline": {
+    "article_dedup_row": 0.009303221650818205,
+    "bracket_ratio": 120.48375060058298,
+    "key_reading": 0.009303221650818205,
+    "key_repeat_share": 0.7622001654259719,
+    "literal_reading": 7.721557143136604e-05,
+    "replicate_share": 0.008804383788254757,
+    "share_of_key_repeats_that_are_replicates": 0.011551275094953881
+  },
+  "permutations": 4000,
+  "replicates": {
+    "corpus": {
+      "excess": 0.4092499999999999,
+      "key_repeat_share": 0.3925619834710744,
+      "keys": 2205,
+      "n": 3630,
+      "null_mean": 1.59075,
+      "null_sd": 1.2634335904589524,
+      "observed": 2,
+      "p": 0.4686328417895526,
+      "replicate_share": 0.0001127410468319559
+    },
+    "generated": {
+      "excess": 21.289,
+      "key_repeat_share": 0.7622001654259719,
+      "keys": 575,
+      "n": 2418,
+      "null_mean": 13.711,
+      "null_sd": 3.575119438564256,
+      "observed": 35,
+      "p": 0.00024993751562109475,
+      "replicate_share": 0.008804383788254757
+    }
+  },
+  "seed": 20261206
+}

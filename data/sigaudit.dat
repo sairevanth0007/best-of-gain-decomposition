@@ -1,0 +1,13 @@
+i p_old p_new crosses claim
+1 2.76616e-10 0.00649186 0 the_valid_share_rises_to_its_maximum
+2 0.0007715 0.146987 1 the_valid_share_falls_from_its_maximum
+3 0.0232825 0.32786 1 block_16-20_against_block_21-25
+4 0.00457115 0.00689966 0 the_competence_phase_dates_to_the_first_six_cycles
+5 2.38238e-78 0.000249938 0 the_cycle_index_reaches_the_held-out_loss
+6 0.223787 0.230942 0 the_cycle_index_reaches_the_per-cycle_best_accuracy
+7 0.0416697 0.0419677 0 the_frozen_funnel_ends_lowest
+8 0.122639 0.140693 0 the_turn_location_shifts_between_pipelines
+9 0.00487629 0.00752897 0 the_per-cycle_best_accuracy_is_non-stationary_somewhere
+10 0.000488281 0.03125 0 the_memorisation_rise_survives_decontamination
+11 0.00634766 0.03125 0 a_contaminated_probe_understates_the_rise
+12 0.013906 0.0171399 0 the_yield_trend_runs_against_the_mean-accuracy_trend

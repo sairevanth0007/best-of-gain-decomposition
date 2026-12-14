@@ -1,0 +1,9 @@
+funnel n mean_proxy mean_delta
+frozen-generator_funnel 5 0.66928 -0.02836
+one-epoch_funnel 5 0.68464 -0.01532
+monitored-loop_funnel 3 0.68927 -0.01383
+confirmatory_funnel 6 0.69565 0.00332
+# split n agree rate lo hi
+# within 37 20 0.54054 0.38384 0.68961
+# between 132 88 0.66667 0.58254 0.74137
+# all 169 108 0.63905 0.56430 0.70763

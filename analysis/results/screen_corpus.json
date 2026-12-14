@@ -1,0 +1,163 @@
+{
+ "shingle_k": 10,
+ "cap": 0.8,
+ "n_train": 444,
+ "readings": {
+  "ident": {
+   "splits": {
+    "dev": {
+     "n": 56,
+     "n_kept": 50,
+     "n_kept_shipped": 20,
+     "median_abs_error": 0.3032726645644461,
+     "max_abs_error": 0.5154809523809525,
+     "spearman_against_shipped": 0.7077175697865354,
+     "same_side_of_cap": 26,
+     "shipped_subset_contained": true
+    },
+    "test": {
+     "n": 54,
+     "n_kept": 52,
+     "n_kept_shipped": 28,
+     "median_abs_error": 0.3057714285714286,
+     "max_abs_error": 0.4429912280701755,
+     "spearman_against_shipped": 0.851037851037851,
+     "same_side_of_cap": 30,
+     "shipped_subset_contained": true
+    }
+   },
+   "n_total": 110,
+   "n_kept_total": 102,
+   "same_side_total": 56,
+   "median_abs_error_pooled": 0.3057714285714286
+  },
+  "word": {
+   "splits": {
+    "dev": {
+     "n": 56,
+     "n_kept": 40,
+     "n_kept_shipped": 20,
+     "median_abs_error": 0.14527854176668864,
+     "max_abs_error": 0.2965764227642276,
+     "spearman_against_shipped": 0.7952928297755885,
+     "same_side_of_cap": 36,
+     "shipped_subset_contained": true
+    },
+    "test": {
+     "n": 54,
+     "n_kept": 50,
+     "n_kept_shipped": 28,
+     "median_abs_error": 0.15721042047531986,
+     "max_abs_error": 0.24392405063291145,
+     "spearman_against_shipped": 0.8560525210406877,
+     "same_side_of_cap": 28,
+     "shipped_subset_contained": false
+    }
+   },
+   "n_total": 110,
+   "n_kept_total": 90,
+   "same_side_total": 64,
+   "median_abs_error_pooled": 0.15721042047531986
+  },
+  "white": {
+   "splits": {
+    "dev": {
+     "n": 56,
+     "n_kept": 56,
+     "n_kept_shipped": 20,
+     "median_abs_error": 0.3768782576472174,
+     "max_abs_error": 0.5986946188340807,
+     "spearman_against_shipped": 0.6770662287903668,
+     "same_side_of_cap": 20,
+     "shipped_subset_contained": true
+    },
+    "test": {
+     "n": 54,
+     "n_kept": 54,
+     "n_kept_shipped": 28,
+     "median_abs_error": 0.3880225108225108,
+     "max_abs_error": 0.5782073170731707,
+     "spearman_against_shipped": 0.8040293040293041,
+     "same_side_of_cap": 28,
+     "shipped_subset_contained": true
+    }
+   },
+   "n_total": 110,
+   "n_kept_total": 110,
+   "same_side_total": 48,
+   "median_abs_error_pooled": 0.3795487804878049
+  },
+  "charnw": {
+   "splits": {
+    "dev": {
+     "n": 56,
+     "n_kept": 20,
+     "n_kept_shipped": 20,
+     "median_abs_error": 0.042824436674436694,
+     "max_abs_error": 0.12820366642703085,
+     "spearman_against_shipped": 0.8128078817733991,
+     "same_side_of_cap": 40,
+     "shipped_subset_contained": false
+    },
+    "test": {
+     "n": 54,
+     "n_kept": 22,
+     "n_kept_shipped": 28,
+     "median_abs_error": 0.02951097560975602,
+     "max_abs_error": 0.20324168363883233,
+     "spearman_against_shipped": 0.8095238095238095,
+     "same_side_of_cap": 44,
+     "shipped_subset_contained": false
+    }
+   },
+   "n_total": 110,
+   "n_kept_total": 42,
+   "same_side_total": 84,
+   "median_abs_error_pooled": 0.03308289962825273
+  },
+  "char": {
+   "splits": {
+    "dev": {
+     "n": 56,
+     "n_kept": 12,
+     "n_kept_shipped": 20,
+     "median_abs_error": 0.04147275370903436,
+     "max_abs_error": 0.16670217530390274,
+     "spearman_against_shipped": 0.7761357416529832,
+     "same_side_of_cap": 40,
+     "shipped_subset_contained": false
+    },
+    "test": {
+     "n": 54,
+     "n_kept": 18,
+     "n_kept_shipped": 28,
+     "median_abs_error": 0.026536649214659702,
+     "max_abs_error": 0.2768890920170628,
+     "spearman_against_shipped": 0.7155067155067155,
+     "same_side_of_cap": 44,
+     "shipped_subset_contained": false
+    }
+   },
+   "n_total": 110,
+   "n_kept_total": 30,
+   "same_side_total": 84,
+   "median_abs_error_pooled": 0.03585936465916617
+  }
+ },
+ "shipped": {
+  "what": "maximum Jaccard overlap of 10-token shingles between each held-out example and any training target of the base corpus, as recorded when the article's screened subsets were built; the values are shipped rather than recomputed, because the code that produced them is not part of the release",
+  "shingle_k": 10,
+  "cap": 0.8,
+  "rule": "an example is in the screened subset iff max_jaccard < cap"
+ },
+ "note": "the shipped values remain the ones the article measures on; this script makes the procedure runnable and reports the gap",
+ "closest_reading": "charnw",
+ "headline": {
+  "closest_reading": "charnw",
+  "median_abs_error": 0.03308289962825273,
+  "same_side_of_cap": 84,
+  "of": 110,
+  "kept_by_recomputation": 42,
+  "kept_by_shipped_values": 48
+ }
+}

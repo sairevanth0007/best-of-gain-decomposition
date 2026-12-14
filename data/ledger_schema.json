@@ -1,0 +1,66 @@
+{
+ "title": "Candidate log for fill_ledger.py",
+ "description": "What a generate-score-fine-tune loop has to log for the accounting identity of the article to be filled in. Whitespace- or comma-separated text with one header line; '#' starts a comment line. One column is required and every other column fills one further row of the ledger, so a log with the score alone returns a ledger with one row and a list of what the other three need.",
+ "format": "delimited text, header line, whitespace or comma separated",
+ "columns": {
+  "score": {
+   "required": true,
+   "aliases": ["score", "accuracy", "proxy", "value", "fitness"],
+   "type": "number",
+   "one_row_per": "candidate that reached the score",
+   "fills": ["T4 fitted endpoint", "the currency's exchange rate", "the operating point"],
+   "note": "the quantity the loop selects on, for every candidate it scored, including the ones it did not keep. A log of only the winners is a log of an order statistic and cannot price one."
+  },
+  "key": {
+   "required": false,
+   "aliases": ["key", "params", "parameter_count", "repeat_key", "arch"],
+   "type": "string or number",
+   "one_row_per": "candidate",
+   "fills": ["T4 counted ceiling", "the effective budget", "the repeats row", "T2 within-key error scale"],
+   "note": "anything that is equal for two candidates exactly when they are the same candidate: a parameter count, a canonical form, a hash of the generated artefact. A key coarser than the candidate makes every quantity it feeds a bound in a stated direction rather than an estimate."
+  },
+  "cycle": {
+   "required": false,
+   "aliases": ["cycle", "round", "iteration"],
+   "type": "integer",
+   "fills": ["the per-cycle trends and the stopping rule of s40 and s45"],
+   "note": "not read by fill_ledger.py, which prices one operating point; the per-cycle instruments take it."
+  },
+  "run": {
+   "required": false,
+   "aliases": ["run", "seed", "replicate"],
+   "type": "string",
+   "fills": ["the unit of independence of every statistic over candidates"],
+   "note": "not read by fill_ledger.py. Without it a statistic over candidates has no clustering and its interval is too narrow by the design effect."
+  },
+  "valid": {
+   "required": false,
+   "aliases": ["valid", "trainable", "parsed"],
+   "type": "0 or 1",
+   "fills": ["the valid share the throughput row converts"],
+   "note": "fill_ledger.py takes the two shares on the command line instead, since the row prices a difference between a control and a treatment and one log holds one of them."
+  }
+ },
+ "optional_pairs_file": {
+  "description": "Candidates for which a trusted criterion was also measured, as ordered pairs. Supplies the identified reading of the score's error scale, which needs no repeat key.",
+  "columns": ["score_a", "score_b", "trusted_a", "trusted_b"],
+  "note": "one row per ordered pair of candidates both of which were evaluated under the trusted criterion. Pairs tied on either scale are dropped."
+ },
+ "command_line": {
+  "--candidates": "the candidate log above (required)",
+  "--budget": "the operating point, in candidates scored",
+  "--valid-before": "the valid share of the control, for the throughput row",
+  "--valid-after": "the valid share after the intervention being credited",
+  "--lever": "name=multiplier, repeatable: a measured proposal multiplier to price",
+  "--pairs": "the optional pairs file above",
+  "--out": "output stem; writes <stem>.json and <stem>.md",
+  "--validate-only": "check the candidate log against this schema and stop"
+ },
+ "the_five_conditions": {
+  "I1": "a per-cycle valid share and the score of every candidate that reached the score -- without it a yield gain stays a share and never becomes accuracy",
+  "I2": "the criterion the cheap score stands in for, on the same candidates, or a repeat key -- without it the largest row of most ledgers is empty",
+  "I3": "the generator's own corpus and a disjoint screened held-out set -- fill_ledger.py prices a proposal multiplier and does not measure one",
+  "I4": "a candidate pool carrying a key that repeats -- without it only the fitted tail is available and the total is an extrapolation",
+  "I0": "a control with the learner frozen and the rest unchanged -- without it throughput and the proposal are confounded"
+ }
+}

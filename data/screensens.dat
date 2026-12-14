@@ -1,0 +1,6 @@
+# tokenisation dev_kept test_kept dev_mae test_mae dev_rho test_rho same_side_of_cap shipped_contained
+charnw 20 22 0.0428 0.0295 0.8128 0.8095 84 0
+char 12 18 0.0415 0.0265 0.7761 0.7155 84 0
+word 40 50 0.1453 0.1572 0.7953 0.8561 64 0
+ws 56 54 0.3769 0.3880 0.6771 0.8040 48 1
+ident 50 52 0.3033 0.3058 0.7077 0.8510 56 1

@@ -1,0 +1,7 @@
+run argmin valley lo hi se
+deepseek_llmatic 35 35 34 35 0.2737
+deepseek_vanilla 34 34 34 34 0.3080
+mistral_llmatic 18 18 18 19 0.1959
+mistral_vanilla 19 19 17 20 0.6941
+qwen_llmatic 30 30 28 30 0.4160
+qwen_vanilla 28 28 28 28 0.0418

@@ -1,0 +1,236 @@
+{
+ "variance_components": {
+  "var_between": 0.0005649867178299324,
+  "var_cycle": 0.0015302516918367349,
+  "source": "s20, per-cycle best accuracy"
+ },
+ "power": {
+  "alpha": 0.05,
+  "power": 0.8,
+  "two_sided": true
+ },
+ "entries": [
+  {
+   "question": "the throughput yardstick, measured directly",
+   "kind": "runs",
+   "effect": 0.011552838087857564,
+   "source": "s42",
+   "cycles": 25,
+   "runs": 37,
+   "runs_exact": 36.824862598770984,
+   "candidates": 23125,
+   "unit": "the run, because the cycle index is shared",
+   "family": "confirmatory, one per contrast",
+   "outcome": "the per-cycle best accuracy, frozen against fine-tuned",
+   "audited_design_runs": 6,
+   "factor_over_audited": 6.137477099795164
+  },
+  {
+   "question": "the throughput yardstick, measured directly",
+   "kind": "runs",
+   "effect": 0.011552838087857564,
+   "source": "s42",
+   "cycles": 50,
+   "runs": 36,
+   "runs_exact": 35.025067084071125,
+   "candidates": 45000,
+   "unit": "the run, because the cycle index is shared",
+   "family": "confirmatory, one per contrast",
+   "outcome": "the per-cycle best accuracy, frozen against fine-tuned",
+   "audited_design_runs": 6,
+   "factor_over_audited": 5.837511180678521
+  },
+  {
+   "question": "the throughput prediction for the competence phase",
+   "kind": "runs",
+   "effect": 0.007035659130854577,
+   "source": "s42",
+   "cycles": 25,
+   "runs": 100,
+   "runs_exact": 99.29078130891043,
+   "candidates": 62500,
+   "unit": "the run, because the cycle index is shared",
+   "family": "confirmatory, one per contrast",
+   "outcome": "the per-cycle best accuracy, frozen against fine-tuned",
+   "audited_design_runs": 6,
+   "factor_over_audited": 16.54846355148507
+  },
+  {
+   "question": "the throughput prediction for the competence phase",
+   "kind": "runs",
+   "effect": 0.007035659130854577,
+   "source": "s42",
+   "cycles": 50,
+   "runs": 95,
+   "runs_exact": 94.43799734070124,
+   "candidates": 118750,
+   "unit": "the run, because the cycle index is shared",
+   "family": "confirmatory, one per contrast",
+   "outcome": "the per-cycle best accuracy, frozen against fine-tuned",
+   "audited_design_runs": 6,
+   "factor_over_audited": 15.739666223450207
+  },
+  {
+   "question": "the step between cycle blocks 1-3 and 4-6",
+   "kind": "runs",
+   "effect": 0.03722777777777775,
+   "source": "s42",
+   "cycles": 25,
+   "runs": 4,
+   "runs_exact": 3.5463719476753606,
+   "candidates": 2500,
+   "unit": "the run, because the cycle index is shared",
+   "family": "confirmatory, one per contrast",
+   "outcome": "the per-cycle best accuracy, frozen against fine-tuned",
+   "audited_design_runs": 6,
+   "factor_over_audited": 0.5910619912792268
+  },
+  {
+   "question": "the step between cycle blocks 1-3 and 4-6",
+   "kind": "runs",
+   "effect": 0.03722777777777775,
+   "source": "s42",
+   "cycles": 50,
+   "runs": 4,
+   "runs_exact": 3.3730449106018665,
+   "candidates": 5000,
+   "unit": "the run, because the cycle index is shared",
+   "family": "confirmatory, one per contrast",
+   "outcome": "the per-cycle best accuracy, frozen against fine-tuned",
+   "audited_design_runs": 6,
+   "factor_over_audited": 0.5621741517669777
+  },
+  {
+   "question": "the size prior, tested prospectively",
+   "kind": "candidates",
+   "effect": 0.11190476190476187,
+   "source": "s34",
+   "rate_in_band": 0.1619047619047619,
+   "rate_unconstrained": 0.050000000000000044,
+   "candidates_if_independent": 118,
+   "design_effect": 5.852357678488874,
+   "candidates": 688,
+   "cycles": 28,
+   "runs": 2,
+   "unit": "the distinct architecture, because the generator writes several candidates per parameter count",
+   "family": "confirmatory, the cheapest entry in this table",
+   "outcome": "the share of a constrained run's candidates reaching the pool's 95th percentile"
+  },
+  {
+   "question": "a raised ceiling against a raised rate",
+   "kind": "architectures",
+   "source": "s39",
+   "clusters_now": 575,
+   "width_now": 0.14278559411781655,
+   "targets": [
+    {
+     "target_width": 0.05,
+     "architectures": 4690,
+     "candidates": 19720,
+     "factor_over_pool": 8.155090355031142
+    },
+    {
+     "target_width": 0.02,
+     "architectures": 29308,
+     "candidates": 123244,
+     "factor_over_pool": 50.969314718944624
+    }
+   ],
+   "unit": "the distinct architecture, as in the cluster bootstrap of s39",
+   "family": "confirmatory",
+   "outcome": "the fitted upper endpoint of the constrained pool against the unconstrained one",
+   "candidates": 19720,
+   "architectures": 4690
+  },
+  {
+   "question": "a proxy validated within a batch, on enough models to resolve what it claims",
+   "kind": "models",
+   "source": "s37",
+   "models_if_pairs_independent": 20,
+   "models_if_only_models_count": 189,
+   "models": 189,
+   "models_055": 778,
+   "observed_within": 0.709199999999977,
+   "unit": "the model, because a pair shares both of its models",
+   "family": "confirmatory",
+   "outcome": "the pairwise agreement of the proxy with full training inside one batch, against a coin toss",
+   "cost_note": "full training, not a one-epoch score, so this is the most expensive entry per unit"
+  },
+  {
+   "question": "a prediction interval for the turn narrow enough to act on",
+   "kind": "floor",
+   "source": "s36, s41",
+   "sd_between_runs": 7.31209044437134,
+   "mean": 27.333333333333332,
+   "sweep": [
+    {
+     "runs": 6,
+     "width": 40.61131214821801
+    },
+    {
+     "runs": 12,
+     "width": 33.502147468814925
+    },
+    {
+     "runs": 25,
+     "width": 30.84769718612093
+    },
+    {
+     "runs": 50,
+     "width": 29.709987441178097
+    },
+    {
+     "runs": 100,
+     "width": 29.203177239836986
+    },
+    {
+     "runs": 1000,
+     "width": 28.677195704918805
+    }
+   ],
+   "floor_width": 28.662867852060945,
+   "target_width": 10.0,
+   "sd_needed": 2.5510672840246094,
+   "sd_reduction": 2.8662867852060945,
+   "runs": null,
+   "candidates": null,
+   "unit": "the run",
+   "family": "confirmatory",
+   "outcome": "the width of the 95% prediction interval for the cycle of the held-out minimum",
+   "reading": "the width converges to 2 z sigma = 28.7 cycles, so no number of runs of this design reaches 10 cycles; the between-run spread would have to fall by a factor of 2.9, which is a different pipeline or a covariate, not more runs"
+  }
+ ],
+ "unpowered": [
+  {
+   "question": "a second dataset and a second loop family",
+   "why": "no estimate of the between-task spread exists here, so the design cannot be sized from this article; one further task gives the first degree of freedom"
+  },
+  {
+   "question": "a loop whose own data is not diluted",
+   "why": "the intervention changes the training distribution, and the effect it would have on the held-out trajectory has no measured scale here; the dilution ratio of 7.2:1 in rows and 3.6:1 in distinct programs (s46) is what it would move"
+  },
+  {
+   "question": "the displacement the frozen control's point estimate implies (s48)",
+   "why": "this one needs no new run at all: the frozen control's per-candidate scores are in the supplementary archive, and the comparison is one histogram against another, with 0.0391 as the value to look for"
+  }
+ ],
+ "cheapest": {
+  "question": "the size prior, tested prospectively",
+  "candidates": 688
+ },
+ "headline": {
+  "runs_for_yardstick": 37,
+  "runs_for_throughput_prediction": 100,
+  "runs_for_step": 4,
+  "candidates_for_size_prior": 688,
+  "candidates_if_independent": 118,
+  "design_effect": 5.852357678488874,
+  "architectures_for_ceiling": 4690,
+  "candidates_for_ceiling": 19720,
+  "models_for_proxy": 189,
+  "turn_floor": 28.662867852060945,
+  "turn_sd": 7.31209044437134,
+  "turn_sd_reduction": 2.8662867852060945,
+  "cheapest": 688
+ }
+}

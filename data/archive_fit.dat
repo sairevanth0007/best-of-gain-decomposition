@@ -1,0 +1,15 @@
+run n tau Cmax cycle95 last_cycle last_cells
+p4-deepseek-llmatic-r1 25 5.00 29.25 14.98 25 32
+p4-deepseek-llmatic-r2 25 3.25 29.25 9.74 25 31
+p4-deepseek-llmatic-r3 25 4.50 30.25 13.48 25 33
+p4-mistral-llmatic-r1 25 5.00 30.25 14.98 25 30
+p4-mistral-llmatic-r2 25 4.75 33.00 14.23 25 33
+p4-mistral-llmatic-r3 25 3.75 25.50 11.23 25 28
+p4-qwen-llmatic-r1 25 5.00 34.25 14.98 25 36
+p4-qwen-llmatic-r2 25 6.00 34.75 17.97 25 35
+p4-qwen-llmatic-r3 25 6.00 35.00 17.97 25 34
+p5-deepseek-llmatic-r1 25 9.00 34.00 26.96 50 34
+p5-mistral-llmatic-r1 25 10.75 32.00 32.20 50 32
+p5-qwen-llmatic-r1 25 7.50 37.75 22.47 50 38
+p6-qwen14b-llmatic-r1 25 4.00 35.75 11.98 25 38
+p6-qwen7b-llmatic-r1 25 4.50 32.50 13.48 25 34
