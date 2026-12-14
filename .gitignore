@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .venv/
 supplementary_min/
+analysis/results/run_all_output.txt
+analysis/results/run_all_stage2_output.txt

@@ -125,9 +125,11 @@ python analysis/scripts/verify_article_numbers.py analysis/results
 `--stage2`). `verify_article_numbers.py` prints one line per number and ends with
 `2306 of 2306 numbers agree`; it exits non-zero on any disagreement.
 
-**Runtime.** A full run took 53 minutes on a desktop CPU (Windows 11,
-Python 3.13.5, two runs in parallel). `s70_shortfall_calibration.py`, which
-calibrates the shortfall integral by simulation, takes most of it.
+**Runtime.** A full run from a clean clone took 21 minutes on a desktop CPU
+(Windows 11, Python 3.13.5). `s70_shortfall_calibration.py`, which calibrates
+the shortfall integral by simulation, takes most of it. The console log
+`run_all_output.txt` records absolute paths of your machine and is ignored by
+git.
 
 **What "reproduces" means here.** A full rerun on Python 3.13.5 reproduced every
 one of the 21,110 numeric values in the committed reports to within 8.4e-11
