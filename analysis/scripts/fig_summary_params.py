@@ -28,8 +28,7 @@ from matplotlib.lines import Line2D
 RC = {"font.family": "serif", "font.serif": ["STIXGeneral"], "mathtext.fontset": "stix"}
 
 
-def fig_summary(data, figdir):
-    plt.rcParams.update(RC)
+def _fig_summary(data, figdir):
     SIG = {("Qwen", "Vanilla", "25", "yield"), ("DeepSeek", "Vanilla", "50", "yield"),
            ("DeepSeek", "Vanilla", "50", "dupl"), ("Qwen", "LLMatic_R1", "50", "best")}
     rows = [l.split() for l in open(os.path.join(data, "trend_ci.dat")).read().splitlines()[1:]]
@@ -86,8 +85,7 @@ def fig_summary(data, figdir):
     print("rows plotted:", len(rows), "significant marked:", sorted(SIG))
 
 
-def fig_params(data, figdir):
-    plt.rcParams.update(RC)
+def _fig_params(data, figdir):
     rows = []
     for l in open(os.path.join(data, "params_full.dat")).read().splitlines()[1:]:
         if l.strip():
@@ -125,6 +123,23 @@ def fig_params(data, figdir):
           % (len(gen), gp[len(gp) // 2] / 1e6, gp[0] / 1e6, gp[-1] / 1e6, st.median(a for _, a in gen)))
     print("ga- corpus with params and epoch-1 acc: n=%d; params median %.2f M, range %.2f-%.2f M; acc median %.4f"
           % (len(corp), cp[len(cp) // 2] / 1e6, cp[0] / 1e6, cp[-1] / 1e6, st.median(a for _, a in corp)))
+
+
+def _isolated(fn, data, figdir):
+    # matplotlib defaults plus the fonts of the supplement's scripts, whatever
+    # an earlier figure script in the same process (run_all.py) has set
+    with matplotlib.rc_context():
+        plt.rcdefaults()
+        plt.rcParams.update(RC)
+        fn(data, figdir)
+
+
+def fig_summary(data, figdir):
+    _isolated(_fig_summary, data, figdir)
+
+
+def fig_params(data, figdir):
+    _isolated(_fig_params, data, figdir)
 
 
 if __name__ == "__main__":
