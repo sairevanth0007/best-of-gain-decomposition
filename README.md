@@ -61,8 +61,8 @@ repository.
 ## Install
 
 ```bash
-git clone {{REPO_URL}}.git
-cd {{REPO_NAME}}
+git clone https://github.com/sairevanth0007/best-of-gain-decomposition.git
+cd best-of-gain-decomposition
 python3 -m venv .venv
 . .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
