@@ -2060,7 +2060,7 @@ ok  s70: non-parametric at sigma_w replicates, 2.5th percentile article     0.02
 ok  s70: non-parametric at sigma_w replicates, 97.5th percentile article     0.0496  computed 0.0496348
 ok  s70: the error on a long upper tail              article     -0.049  computed -0.0487477
 ok  s70: on a mild one                               article      0.183  computed 0.182822
-ok  s70: on the shape of Section 4.4                 article      0.312  computed 0.312148
+ok  s70: on the shape of Section 4.2                 article      0.312  computed 0.312148
 ok  s70: on the shortest                             article      1.331  computed 1.3307
 ok  s70: bootstrap replicates per cell               article         40  computed 40
 ok  s73: corpus models with a recorded parameter count (calls) article        153  computed 153

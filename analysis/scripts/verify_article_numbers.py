@@ -2301,7 +2301,7 @@ for b,lo,hi,lab in ((mix_e,0.0051,0.0449,'mixture'),(np_e,0.0185,0.0393,'non-par
 shp=lambda lab: s70['shape_sweep']['per_shape'][lab]['at_sigma_e']
 chk('s70: the error on a long upper tail',-0.049,shp('long upper tail'),5e-3)
 chk('s70: on a mild one',0.183,shp('mild upper tail'),5e-3)
-chk('s70: on the shape of Section 4.4',0.312,shp('short upper tail (as Section 4.4)'),5e-3)
+chk('s70: on the shape of Section 4.2',0.312,shp('short upper tail (as Section 4.2)'),5e-3)
 chk('s70: on the shortest',1.331,shp('shortest upper tail'),5e-3)
 chk('s70: bootstrap replicates per cell',40,s70['boot'],0)
 

@@ -33,7 +33,7 @@
     "rel_error": -0.45413126023729866,
     "pool_sd": 0.10015644065489715,
     "noise_share": 0.0998438036996181,
-    "label": "short upper tail (as Section 4.4)"
+    "label": "short upper tail (as Section 4.2)"
    },
    {
     "alpha": 5.0,
@@ -45,7 +45,7 @@
     "rel_error": -0.12374703309990587,
     "pool_sd": 0.10264507401132215,
     "noise_share": 0.19484617447685723,
-    "label": "short upper tail (as Section 4.4)"
+    "label": "short upper tail (as Section 4.2)"
    },
    {
     "alpha": 5.0,
@@ -57,7 +57,7 @@
     "rel_error": 0.13283039291918652,
     "pool_sd": 0.1036574558464037,
     "noise_share": 0.2894147821306075,
-    "label": "short upper tail (as Section 4.4)"
+    "label": "short upper tail (as Section 4.2)"
    },
    {
     "alpha": 5.0,
@@ -69,7 +69,7 @@
     "rel_error": 0.3121484992935164,
     "pool_sd": 0.1083214366246355,
     "noise_share": 0.3692713210461872,
-    "label": "short upper tail (as Section 4.4)"
+    "label": "short upper tail (as Section 4.2)"
    },
    {
     "alpha": 5.0,
@@ -81,7 +81,7 @@
     "rel_error": 0.43557523066500625,
     "pool_sd": 0.11124268092869867,
     "noise_share": 0.44946777246448827,
-    "label": "short upper tail (as Section 4.4)"
+    "label": "short upper tail (as Section 4.2)"
    },
    {
     "alpha": 5.0,
@@ -93,7 +93,7 @@
     "rel_error": 0.16772306848776775,
     "pool_sd": 0.11752768898114378,
     "noise_share": 0.5105179938459135,
-    "label": "short upper tail (as Section 4.4)"
+    "label": "short upper tail (as Section 4.2)"
    },
    {
     "alpha": 8.0,
@@ -313,7 +313,7 @@
    }
   ],
   "per_shape": {
-   "short upper tail (as Section 4.4)": {
+   "short upper tail (as Section 4.2)": {
     "lo": -0.45413126023729866,
     "hi": 0.43557523066500625,
     "at_sigma_e": 0.3121484992935164,
@@ -340,7 +340,7 @@
   },
   "r2_against_noise_share": 0.13498187256022082,
   "r2_within_shape": {
-   "short upper tail (as Section 4.4)": 0.7453347548187277,
+   "short upper tail (as Section 4.2)": 0.7453347548187277,
    "shortest upper tail": 0.0021695394617878617,
    "long upper tail": 0.09702401374312052,
    "mild upper tail": 0.9571070316234306

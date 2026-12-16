@@ -1,8 +1,9 @@
 # The component ablation, read off the candidates the loop failed on
 
-This file is the long form of **Section 13 of the article**
-(`sec:component`), which states the result, Table 8, which carries the
-decomposition, and Figures 15 and 16. The article states what was found; this
+This file is the long form of **Section S13.1 of the supplementary material**
+(`sec:component`), which states the result, Table S35, which carries the
+decomposition, and Figure S40. Section 6.1 of the article states the net
+difference. The supplement states what was found; this
 file states how it was computed, what was checked against an independent
 implementation, and what the design cannot settle. Every number in both is
 produced by `analysis/scripts/s81_component_ablation.py`, written to
@@ -11,7 +12,7 @@ by `verify_article_numbers.py` like every other number in the article.
 
 ## What is being ablated, and why this is an ablation at all
 
-Section 12.2 of the article (`sec:ablation`) and `s79` already carry something
+Section S12.1 of the supplement (`sec:ablation`) and `s79` already carry something
 called an ablation, and it is not this one. They ablate the **log**: a column is deleted
 from `data/params_onepoch.dat`, `fill_ledger.py` is run on what is left, and the
 rows it can still fill are recorded. That measures observability. No component
@@ -286,14 +287,14 @@ GPU, a network or any part of the pipeline.
 
 ## Where it sits in the article
 
-Section 13, between the protocol of Section 12 and the Discussion, framed
-against Section 12.2: that section ablates the log and measures observability;
-this one removes a component and prices it. Section 6.1 points forward to it
-from the place the frozen control is first used, and Section 15 records its two
-limits beside the article's own.
+In the supplement, as Section S13.1, framed
+against Section S12.1: that section ablates the log and measures observability;
+this one removes a component and prices it. Section 6.1 of the article states
+the net validity difference and points to it, and Section 14 of the article
+records its limits beside the article's own.
 
-The tests of Section 13 were specified after these data were seen, so they are
+The tests of Section S13.1 were specified after these data were seen, so they are
 **not** added to the analysis register of Section 4.1. That register still
-holds 33 tests in six families with its counts unchanged; Section 13's
+holds 33 tests in six families with its counts unchanged; Section S13.1's
 contrasts form a family of their own and carry Holm inside it. The article says
 so in both places, so the accounting is deliberate rather than an omission.

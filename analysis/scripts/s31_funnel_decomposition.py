@@ -37,7 +37,7 @@ from lib_stats import (wilson, binom_test, spearman, icc_oneway, kruskal,
                        mannwhitney, exact_ranksum, holm, perm_test_2sample)
 
 NICE = {'frozen-generator_funnel': 'frozen generator',
-        'one-epoch_funnel': 'one-epoch (Table 4)',
+        'one-epoch_funnel': 'one-epoch (Table S6)',
         'monitored-loop_funnel': 'monitored loop',
         'confirmatory_funnel': 'confirmatory'}
 

@@ -169,7 +169,7 @@ cd figures && for f in fig_loop fig_h fig_proxy fig_percycle; do pdflatex src/$f
 
 ## Map: table or figure -> script -> output
 
-### Tables of the article
+### Tables of the article, and the five that moved to the supplement
 
 The tables are typeset in the manuscript; their numbers are read from these
 reports and checked by `verify_article_numbers.py`.
@@ -177,14 +177,14 @@ reports and checked by `verify_article_numbers.py`.
 | Table | Content | Script | Report |
 |---|---|---|---|
 | Table 1 (`tab:ident`) | the five observability conditions | `s52_identifiability.py`; each condition measured by `s79_observability_ablation.py` | `s52_identifiability.json`, `s79_observability_ablation.json`, `ablation/ledger_*.json` |
-| Table 2 (`tab:novelty`) | contributions and their evidence | `s54_novelty_ledger.py` (collates the section reports), `s55_abstract_claims.py` | `s54_novelty_ledger.json`, `s55_abstract_claims.json` |
-| Table 3 (`tab:predictions`) | five predictions and what the data return | `s54_novelty_ledger.py`, from `s42`, `s39`, `s70`, `s6` | `s54_novelty_ledger.json` |
-| Table 4 (`tab:translate`) | the four terms in other loops | none (no numbers) | none |
-| Table 5 (`tab:units`) | independent unit of each registered test | `s53_replication_units.py`, register of `s44_significance_audit.py` | `s53_replication_units.json`, `s44_significance_audit.json` |
-| Table 6 (`tab:t2corrected`) | shortfall, bias of each route, corrected span | `s70_shortfall_calibration.py` | `s70_shortfall_calibration.json` |
-| Table 7 (`tab:ledger`) | the ledger in one currency | `s51_accounting_ledger.py` (with `s59_ledger_currency.py`, `s47_allocation.py`) | `s51_accounting_ledger.json` |
-| Table 8 (`tab:practice`) | six common readings against the data | `s80_practice_cost.py` | `s80_practice_cost.json` |
-| Table 9 (`tab:component`) | validity change by failure channel | `s81_component_ablation.py` | `s81_component_ablation.json` |
+| Table 2 (`tab:predictions`) | five predictions and what the data return | `s54_novelty_ledger.py`, from `s42`, `s39`, `s70`, `s6` | `s54_novelty_ledger.json` |
+| Table 3 (`tab:translate`) | the four terms in other loops | none (no numbers) | none |
+| Table 4 (`tab:ledger`) | the ledger in one currency | `s51_accounting_ledger.py` (with `s59_ledger_currency.py`, `s47_allocation.py`) | `s51_accounting_ledger.json` |
+| Table S31 (`tab:units`) | independent unit of each registered test | `s53_replication_units.py`, register of `s44_significance_audit.py` | `s53_replication_units.json`, `s44_significance_audit.json` |
+| Table S32 (`tab:t2corrected`) | shortfall, bias of each route, corrected span | `s70_shortfall_calibration.py` | `s70_shortfall_calibration.json` |
+| Table S33 (`tab:novelty`) | contributions and their evidence | `s54_novelty_ledger.py` (collates the section reports), `s55_abstract_claims.py` | `s54_novelty_ledger.json`, `s55_abstract_claims.json` |
+| Table S34 (`tab:practice`) | six common readings against the data | `s80_practice_cost.py` | `s80_practice_cost.json` |
+| Table S35 (`tab:component`) | validity change by failure channel | `s81_component_ablation.py` | `s81_component_ablation.json` |
 
 Tables numbered with an S live in the supplement; each section of the
 supplement names the script that produces it, and `analysis/scripts/README.md`
@@ -195,21 +195,15 @@ lists which report every script reads.
 | Figure | Output file | Produced by | Reads |
 |---|---|---|---|
 | Figure 1 | `figures/fig_ledger.pdf` | `make_figures.py` (`fig_ledger`) | `s39_sampling_ceiling.json`, `s47_allocation.json`, `s51_accounting_ledger.json` |
-| Figure 2 | `figures/fig_scope.pdf` | `make_figures.py` (`fig_scope`) | `s52_identifiability.json`, `s53_replication_units.json` |
-| Figure 3 | `figures/fig_loop.pdf` | `figures/src/fig_loop.tex (pgfplots/TikZ)` | see the source |
-| Figure 4 | `figures/fig_throughput.pdf` | `make_figures.py` (`fig_throughput`) | `bestofn.dat`, `ksweep.dat`, `s42_throughput_bestofn.json` |
-| Figure 5 | `figures/fig_nullloop.pdf` | `make_figures.py` (`fig_nullloop`) | `nullloop.dat`, `s77_null_loop.json` |
-| Figure 6 | `figures/fig_htraj.pdf` | `make_figures.py` (`fig_htraj`) | `htraj50.dat`, `s1_heldout_trajectory.json` |
-| Figure 7 | `figures/fig_stoproc.pdf` | `make_figures.py` (`fig_stoproc`) | `s40_stop_operating.json`, `stoproc.dat` |
-| Figure 8 | `figures/fig_errbudget.pdf` | `make_figures.py` (`fig_errbudget`) | `errbudget.dat`, `s30_proxy_error_budget.json`, `s33_selection_value.json`, `selvalue.dat` |
-| Figure 9 | `figures/fig_proxyceil.pdf` | `make_figures.py` (`fig_proxyceil`) | `s76_proxy_ceiling.json` |
-| Figure 10 | `figures/fig_sizebudget.pdf` | `make_figures.py` (`fig_sizebudget`) | `s34_size_budget.json`, `sizebudget.dat` |
-| Figure 11 | `figures/fig_ceiling.pdf` | `make_figures.py` (`fig_ceiling`) | `ceiling.dat`, `ordstat.dat`, `s39_sampling_ceiling.json` |
-| Figure 12 | `figures/fig_keyres.pdf` | `make_figures.py` (`fig_keyres`) | `s73_key_resolution.json` |
-| Figure 13 | `figures/fig_freebound.pdf` | `make_figures.py` (`fig_freebound`) | `modelclass.dat`, `s75_endpoint_freebound.json` |
-| Figure 14 | `figures/fig_protonoise.pdf` | `make_figures.py` (`fig_protonoise`) | `s74_protocol_noise.json` |
-| Figure 15 | `figures/fig_currency.pdf` | `make_figures.py` (`fig_currency`) | `s59_ledger_currency.json` |
-| Figure 16 | `figures/fig_ablation.pdf` | `fig_ablation_patch.py` (`fig_ablation`) | results of s81 (`s81_component_ablation.json`) |
+| Figure 2 | `figures/fig_loop.pdf` | `figures/src/fig_loop.tex (pgfplots/TikZ)` | see the source |
+| Figure 3 | `figures/fig_throughput.pdf` | `make_figures.py` (`fig_throughput`) | `bestofn.dat`, `ksweep.dat`, `s42_throughput_bestofn.json` |
+| Figure 4 | `figures/fig_htraj.pdf` | `make_figures.py` (`fig_htraj`) | `htraj50.dat`, `s1_heldout_trajectory.json` |
+| Figure 5 | `figures/fig_stoproc.pdf` | `make_figures.py` (`fig_stoproc`) | `s40_stop_operating.json`, `stoproc.dat` |
+| Figure 6 | `figures/fig_errbudget.pdf` | `make_figures.py` (`fig_errbudget`) | `errbudget.dat`, `s30_proxy_error_budget.json`, `s33_selection_value.json`, `selvalue.dat` |
+| Figure 7 | `figures/fig_sizebudget.pdf` | `make_figures.py` (`fig_sizebudget`) | `s34_size_budget.json`, `sizebudget.dat` |
+| Figure 8 | `figures/fig_ceiling.pdf` | `make_figures.py` (`fig_ceiling`) | `ceiling.dat`, `ordstat.dat`, `s39_sampling_ceiling.json` |
+| Figure 9 | `figures/fig_protonoise.pdf` | `make_figures.py` (`fig_protonoise`) | `s74_protocol_noise.json` |
+| Figure 10 | `figures/fig_currency.pdf` | `make_figures.py` (`fig_currency`) | `s59_ledger_currency.json` |
 | Figure S1 | `figures/fig_singlerun.pdf` | `make_figures.py` (`fig_singlerun`) | `s22_single_run_risk.json`, `singlerun.dat` |
 | Figure S2 | `figures/fig_percycle.pdf` | `figures/src/fig_percycle.tex (pgfplots)` | see the source |
 | Figure S3 | `figures/fig_synchrony.pdf` | `make_figures.py` (`fig_synchrony`) | `s35_cycle_synchrony.json` |
@@ -244,6 +238,12 @@ lists which report every script reads.
 | Figure S32 | `figures/fig_secondpool.pdf` | `make_figures.py` (`fig_secondpool`) | `redundancy.dat`, `s69_second_pool.json` |
 | Figure S33 | `figures/fig_alloc.pdf` | `make_figures.py` (`fig_alloc`) | `s47_allocation.json` |
 | Figure S34 | `figures/fig_novelty.pdf` | `make_figures.py` (`fig_novelty`) | `s54_novelty_ledger.json` |
+| Figure S35 | `figures/fig_scope.pdf` | `make_figures.py` (`fig_scope`) | `s52_identifiability.json`, `s53_replication_units.json` |
+| Figure S36 | `figures/fig_nullloop.pdf` | `make_figures.py` (`fig_nullloop`) | `nullloop.dat`, `s77_null_loop.json` |
+| Figure S37 | `figures/fig_proxyceil.pdf` | `make_figures.py` (`fig_proxyceil`) | `s76_proxy_ceiling.json` |
+| Figure S38 | `figures/fig_keyres.pdf` | `make_figures.py` (`fig_keyres`) | `s73_key_resolution.json` |
+| Figure S39 | `figures/fig_freebound.pdf` | `make_figures.py` (`fig_freebound`) | `modelclass.dat`, `s75_endpoint_freebound.json` |
+| Figure S40 | `figures/fig_ablation.pdf` | `fig_ablation_patch.py` (`fig_ablation`) | results of s81 (`s81_component_ablation.json`) |
 | not placed | `figures/fig_ablation_deff.pdf` | `fig_ablation_patch.py` (`fig_ablation_deff`) | results of s81 (`s81_component_ablation.json`) |
 
 ---

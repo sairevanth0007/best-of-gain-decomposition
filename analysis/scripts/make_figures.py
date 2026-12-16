@@ -1843,7 +1843,7 @@ def fig_shortcal(data,figdir,results):
     ax[1].legend(frameon=False,loc='upper center',fontsize=5.8,ncol=3,
                  bbox_to_anchor=(0.5,1.015),handletextpad=0.4,columnspacing=1.1)
     R=s71['readings']
-    ax[1].annotate('over the draws of Section 11.4 the resolution is the largest\n'
+    ax[1].annotate('over the draws of Section S11.2 the resolution is the largest\n'
                    'row in %.1f%% and above the counted total in %.1f%%'
                    %(100*R['resolution_is_largest'],
                      100*R['resolution_above_counted_total']),

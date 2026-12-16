@@ -82,7 +82,7 @@ SIGMA_W = 0.0490              # read off the spread within a repeat key
 SHAPE_SIGMAS = [0.01, 0.02, 0.03, 0.04, 0.05, 0.06]
 # (alpha, beta, label): the shape s60 uses, one with a shorter upper tail, one
 # with a longer one, and a symmetric one
-SHAPES = [(5.0, 2.2, 'short upper tail (as Section 4.4)'),
+SHAPES = [(5.0, 2.2, 'short upper tail (as Section 4.2)'),
           (8.0, 1.5, 'shortest upper tail'),
           (2.0, 5.0, 'long upper tail'),
           (3.0, 2.0, 'mild upper tail')]

@@ -11,7 +11,7 @@
   },
   {
    "funnel": "one-epoch_funnel",
-   "label": "one-epoch (Table 4)",
+   "label": "one-epoch (Table S6)",
    "n": 5,
    "mean_proxy": 0.68464,
    "mean_delta": -0.01532
