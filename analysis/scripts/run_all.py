@@ -139,7 +139,7 @@ def main():
                 else: print('s56: %s not found, keeping the committed s56 report' % a.tex)
             else: load(name).run(a.out,a.data)
         print('\n'+'='*78)
-        # the worked ledgers: the entry point of Section 12.1 run on the two
+        # the worked ledgers: the entry point of Section 12 run on the two
         # pools the article ships, so that what a reader would run on their own
         # logs is what produced the ledger they are reading
         fl=load('fill_ledger')
