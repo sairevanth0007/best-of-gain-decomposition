@@ -26,8 +26,8 @@ The contrast between the two arms is therefore a deletion of the fine-tuning
 and of nothing else, which is what an ablation is.
 
 The evidence it is read from is the record of unsuccessful experiments. Of the
-3,082 nonduplicate candidates of the two arms, **1,740 failed** — 742 with the
-component present and 998 with it ablated — and the pipeline recorded the
+3,082 nonduplicate candidates of the two arms, **1,740 failed** (742 with the
+component present and 998 with it ablated), and the pipeline recorded the
 category of the first failure of each: a shape mismatch, an unsatisfied
 interface, an answer with no code in it, a syntax or import error, a floor
 violation, or something else. That record is what makes the ablation
@@ -107,7 +107,7 @@ unit the design supplies. Both halves of that sentence are the result.
 
 This is what the record of unsuccessful experiments buys, and it is the part
 that a scalar yield cannot give. The validity difference is minus the sum of
-the six failure differences — an identity, residual 8.3e-17 — so each failure
+the six failure differences (an identity, residual 8.3e-17), so each failure
 mode carries a signed share of what the component is worth.
 
 | channel | points of validity | 95% cluster interval | share of the net |
@@ -185,7 +185,7 @@ resolve it.
 
 The reading that survives both: **how much the deletion costs, and through
 which failure mode, depends on the generator.** The direction of the headline
-does not — all three generators lose validity — but `no code` is the one
+does not (all three generators lose validity), but `no code` is the one
 channel whose odds ratio is homogeneous across them, and `shape`, the largest
 channel, is the one that varies most. A common odds ratio is reported here only
 with its homogeneity test beside it.
@@ -207,7 +207,7 @@ freedom** instead of three and two, and it is the better-powered leg.
 | floor | -0.041 | [-0.164, +0.083] | 0.5168 | 1.0000 | 0% | 5/12 |
 
 **The two legs agree on the mechanism.** The two channels the arm contrast
-identifies — shape closing, no code opening — are exactly the two whose
+identifies (shape closing, no code opening) are exactly the two whose
 dose-response survives Holm at eleven degrees of freedom, and each moves in the
 direction the arm contrast predicts. The scalar valid share has no significant
 dose-response at all (rho +0.165, Holm p = 0.60), which is the cancellation
@@ -220,7 +220,7 @@ Against a frozen baseline of 0.3473, the difference in valid share detectable at
 80% power is 0.0488 treating candidates as independent, **0.1587 at the measured
 design effect**, and 0.3092 at the pessimistic whole-arm value. The observed
 difference is +0.1749. So the headline is detectable at the design effect the
-project measured and would not be at the pessimistic one — a margin of about
+project measured and would not be at the pessimistic one, a margin of about
 10%, which is the honest width of this result.
 
 - **Settled.** The fine-tuning raises validity in all three generators; the

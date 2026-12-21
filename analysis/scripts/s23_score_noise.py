@@ -29,8 +29,8 @@ each band of Table 15 and reports how many of the bands it falls inside.
 Reads only data/params_onepoch.dat and data/scoreres.dat (shipped with the
 article).  Writes analysis/results/s23_score_noise.json and data/noisepred.dat.
 
-Used in Section 7.1 (sec:proxypooled), Section 7.2 (sec:sizescore),
-Fig. fig_noisepred and Appendix D (tab:power).
+Used in Sections 8 and 9 of the article; Sections S3 and S15.1 of the
+supplement; Figure S6.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

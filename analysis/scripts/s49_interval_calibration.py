@@ -49,8 +49,8 @@ instead of being reconstructed from eight sections.
 Reads the reports of s6, s23, s36, s39, s40, s41, s42 and s45.  Writes
 analysis/results/s49_interval_calibration.json and data/calib.dat.
 
-Used in Section 4.2 (sec:calibration), its table, Fig. 3, the reporting
-checklist and Appendix D.
+Used in Section 4.2 of the article; Sections S3 and S15.1 of the supplement;
+Figure S13.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

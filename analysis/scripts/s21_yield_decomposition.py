@@ -26,7 +26,7 @@ Reads only data/errorblocks.dat and analysis/results/s13_yield_hump.json
 (both shipped with the article).
 Writes analysis/results/s21_yield_decomposition.json and data/yielddecomp.dat.
 
-Used in Section 6.5 (sec:hump).
+Used in Section 6.1 of the article.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -30,8 +30,8 @@ decomposition is of relative and not absolute change.
 Reads data/percycle50.dat (shipped with the article).  Writes
 analysis/results/s35_cycle_synchrony.json and data/synchrony.dat.
 
-Used in Section 6.1 (sec:synchrony), its table, Fig. 6, the reporting
-checklist, Appendix D and the threats section.
+Used in Sections 12 and 14 of the article; Sections S7.1 and S15.1 of the
+supplement; Figure S3.
 """
 import itertools, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

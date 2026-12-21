@@ -49,7 +49,8 @@ What it fills, and from what:
 Reads only the files named on the command line.  Writes `<out>.json` and
 `<out>.md`.  Standard library only, and no GPU.
 
-Used in Section 12 (sec:checklist, sec:instruments).
+Used in Section 12 of the article; Data and Code Availability of the article;
+Sections S3 and S12.1 of the supplement.
 """
 import argparse, json, math, os, statistics, sys
 

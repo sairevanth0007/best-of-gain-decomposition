@@ -29,7 +29,8 @@ the reports of s30, s31, s67 and s74 where they are present.  Writes
 analysis/results/s76_proxy_ceiling.json, data/proxyceil.dat and
 data/restrict.dat.  Standard library only.
 
-Used in Section 8.6 (sec:proxyceil) and Section 12.1 (sec:logging).
+Used in Sections 3.5 and 8 of the article; Sections S3 and S9.1 of the
+supplement; Figure S37.
 """
 import json, math, os, random, sys
 

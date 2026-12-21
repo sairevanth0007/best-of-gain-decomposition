@@ -1,15 +1,39 @@
 {
   "title": "Code and data for: Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework",
   "upload_type": "software",
-  "description": "Analysis scripts, plot data, results and figures that reproduce every number, table and figure of the article \"Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework\" (submitted to the Journal of Artificial Intelligence Research). Code is released under the MIT License; data, results and figures under CC BY 4.0 (LICENSE-DATA).",
+  "description": "Analysis scripts, plot data, results, figures and the supplementary material of the article \"Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework\" (submitted to the Journal of Artificial Intelligence Research). The scripts reproduce every number, table and figure of the article. The folder supplement/ holds supplementary.pdf (the figures, tables and sections the article cites with an S) and the supplement archive (three zip files with the data, pipeline logs and run records). Code is released under the MIT License; data, results, figures and the supplementary material are released under CC BY 4.0 (LICENSE-DATA).",
   "creators": [
-    {"name": "Mulukuledu, Sai Revanth", "affiliation": "Computer Vision Lab, CAIDAS & IFI, University of Würzburg", "orcid": "0009-0007-0933-126X"},
-    {"name": "Singh, Akashdeep", "affiliation": "Computer Vision Lab, CAIDAS & IFI, University of Würzburg", "orcid": "0009-0008-7574-1002"},
-    {"name": "Timofte, Radu", "affiliation": "Computer Vision Lab, CAIDAS & IFI, University of Würzburg", "orcid": "0000-0002-1478-0402"},
-    {"name": "Ignatov, Dmitry", "affiliation": "Computer Vision Lab, CAIDAS & IFI, University of Würzburg", "orcid": "0000-0002-6339-1200"}
+    {
+      "name": "Mulukuledu, Sai Revanth",
+      "affiliation": "Computer Vision Lab, CAIDAS & IFI, University of Würzburg",
+      "orcid": "0009-0007-0933-126X"
+    },
+    {
+      "name": "Singh, Akashdeep",
+      "affiliation": "Computer Vision Lab, CAIDAS & IFI, University of Würzburg",
+      "orcid": "0009-0008-7574-1002"
+    },
+    {
+      "name": "Timofte, Radu",
+      "affiliation": "Computer Vision Lab, CAIDAS & IFI, University of Würzburg",
+      "orcid": "0000-0002-1478-0402"
+    },
+    {
+      "name": "Ignatov, Dmitry",
+      "affiliation": "Computer Vision Lab, CAIDAS & IFI, University of Würzburg",
+      "orcid": "0000-0002-6339-1200"
+    }
   ],
   "license": "MIT",
   "access_right": "open",
-  "keywords": ["self-training", "best-of-n selection", "order statistics", "selection fidelity", "neural architecture search", "large language models", "reproducibility"],
+  "keywords": [
+    "self-training",
+    "best-of-n selection",
+    "order statistics",
+    "selection fidelity",
+    "neural architecture search",
+    "large language models",
+    "reproducibility"
+  ],
   "version": "1.0"
 }

@@ -49,8 +49,8 @@ data/percycle50.dat (all shipped with the article) and the reports of s1, s36
 and s40.  Writes analysis/results/s45_conformal_stop.json,
 data/seqstop.dat and data/conformal.dat.
 
-Used in Section 6.6 (sec:conformal), Section 6.4, the reporting checklist,
-Appendix D and the threats section.
+Used in Sections 4.2, 7.2, 12 and 14 of the article; Sections S3, S4 and S15.1
+of the supplement; Figure S22.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

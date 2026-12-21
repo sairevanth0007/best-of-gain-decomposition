@@ -14,7 +14,7 @@ needed): analysis/results/s1_heldout_trajectory.json and
 analysis/results/s8_corpus_dilution.json.  Writes
 analysis/results/s11_arm_invariance.json and data/arminv.dat.
 
-Used in Section 5.7 (Table 9, Fig. 8).
+Used in Figure S5.
 """
 import json, math, os, statistics as st, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

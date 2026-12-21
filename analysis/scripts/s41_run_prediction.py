@@ -28,7 +28,8 @@ that is the point of the table.
 Reads data/trend_ci.dat (shipped with the article) and the report of s6 and
 s22.  Writes analysis/results/s41_run_prediction.json and data/runpi.dat.
 
-Used in Section 3.4 (sec:singlerun), the reporting checklist and Appendix D.
+Used in Sections 4.2 and 12 of the article; Sections S3, S4 and S15.1 of the
+supplement.
 """
 import json, math, os, sys
 

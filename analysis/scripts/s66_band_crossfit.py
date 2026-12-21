@@ -32,7 +32,8 @@ Reads data/params_onepoch.dat and, where it is present, the report of s34.
 Writes analysis/results/s66_band_crossfit.json and data/bandcf.dat.  Standard
 library only.
 
-Used in Section 9.2 (sec:sizebudget) and Section 13 (sec:threats).
+Used in Sections 9 and 14 of the article; Sections S3, S10.1 and S14 of the
+supplement; Figure S30.
 """
 import json, math, os, random, sys
 

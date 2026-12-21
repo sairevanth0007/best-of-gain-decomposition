@@ -33,7 +33,8 @@ Reads data/params_onepoch.dat and the reports of s30, s67 and s73 where they
 are present.  Writes analysis/results/s74_protocol_noise.json and
 data/protonoise.dat.  Standard library only.
 
-Used in Section 8.5 (sec:protonoise) and Section 12.1 (sec:logging).
+Used in Sections 3.5, 8, 11.1 and 11.2 of the article; Section S3 of the
+supplement; Figure 9.
 """
 import json, math, os, random, sys
 

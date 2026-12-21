@@ -41,7 +41,8 @@ reports of s62 and s63 where they are present.  Writes
 analysis/results/s73_key_resolution.json and data/keyres.dat.  Standard library
 only.
 
-Used in Section 10.6 (sec:keyres) and Section 13 (sec:limits).
+Used in Section 10 of the article; Sections S3, S7.2 and S10.3 of the
+supplement; Figure S38.
 """
 import json, math, os, random, re, sys
 

@@ -30,7 +30,7 @@ Reads data/htraj50.dat and the reports of s1, s50 and s64 where they are
 present.  Writes analysis/results/s78_turn_precision.json and data/turnprec.dat.
 Standard library only.
 
-Used in Section 7.4 (sec:turnprec) and Appendix C.
+Used in Sections S3, S8.1, S8.2 and S15.1 of the supplement.
 """
 import json, math, os, random, sys
 

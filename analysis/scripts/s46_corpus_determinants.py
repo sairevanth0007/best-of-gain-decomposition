@@ -50,8 +50,8 @@ data/sizebudget.dat, data/params_onepoch.dat (all shipped with the article) and
 the reports of s8, s26, s39 and s43.  Writes
 analysis/results/s46_corpus_determinants.json and data/corpuseff.dat.
 
-Used in Section 3.1 (sec:corpuseff), Section 6.4, Section 7.5, Section 7.8,
-the reporting checklist and the threats section.
+Used in Sections 9, 11.2 and 14 of the article; Section S4 of the supplement;
+Figure S29.
 """
 import json, math, os, re, statistics, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

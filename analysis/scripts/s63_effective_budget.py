@@ -42,8 +42,8 @@ Reads data/params_onepoch.dat and, where they are present, the reports of s51
 analysis/results/s63_effective_budget.json, data/effbudget.dat and
 data/ledger5.dat.  Standard library only.
 
-Used in Section 6 (sec:term1), Section 11 (sec:ledger) and Section 3.3
-(sec:predictions).
+Used in Sections 3.4 and 11 of the article; Sections S3, S7.2 and S14 of the
+supplement; Figure S20.
 """
 import json, math, os, sys
 

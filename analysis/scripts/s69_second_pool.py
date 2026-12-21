@@ -51,8 +51,7 @@ data/secondpool.dat and data/redundancy.dat.  Standard library only, and it
 imports the estimator functions of s62 rather than reimplementing them, so the
 two pools are measured by the same code.
 
-Used in Section 10.5 (sec:secondpool), Section 6.5 (sec:effbudget),
-Table "secondpool" and Figure "fig_secondpool".
+Used in Sections S3, S7.2, S10.2 and S14 of the supplement; Figure S32.
 """
 import json, math, os, random, sys
 

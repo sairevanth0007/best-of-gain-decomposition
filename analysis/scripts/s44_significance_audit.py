@@ -41,7 +41,8 @@ Reads the reports of the scripts named in REGISTER (all shipped with the
 article).  Writes analysis/results/s44_significance_audit.json and
 data/sigaudit.dat.
 
-Used in Section 3.5 (Table 12) and Appendix D.
+Used in Sections 4 and 4.1 of the article; Sections S3 and S15.1 of the
+supplement; Table S31; Figure S12.
 """
 import json, math, os, sys
 

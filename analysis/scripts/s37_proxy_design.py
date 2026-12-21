@@ -23,7 +23,7 @@ needed to certify an agreement of 0.60 and of 0.55.
 Reads nothing but the reports of s18 and s31.  Writes
 analysis/results/s37_proxy_design.json and data/proxydesign.dat.
 
-Used in Section 7.1 (sec:errbudget), Appendix D and the reporting checklist.
+Used in Section 8 of the article; Sections S4 and S15.1 of the supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

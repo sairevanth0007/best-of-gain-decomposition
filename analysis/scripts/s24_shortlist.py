@@ -25,8 +25,7 @@ first, coarse cut.
 Reads only data/proxy_pooled.dat (shipped with the article).  Writes
 analysis/results/s24_shortlist.json and data/shortlist.dat.
 
-Used in Section 7.1 (sec:proxypooled), its shortlist table and the reporting
-checklist.
+Used in Sections 8 and 12 of the article.
 """
 import itertools, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

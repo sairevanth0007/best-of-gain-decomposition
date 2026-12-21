@@ -46,8 +46,8 @@ Reads data/params_onepoch.dat and, where they are present, the reports of s23
 scale).  Writes analysis/results/s72_band_resolution.json and
 data/bandres.dat.  Standard library only.
 
-Used in Section 9.2 (sec:sizebudget), Section 11.2 (sec:allocation),
-Table "bandres" and Figure "fig_bandres".
+Used in Sections 9 and 11.2 of the article; Section S3 of the supplement;
+Figure S11.
 """
 import json, math, os, random, sys
 

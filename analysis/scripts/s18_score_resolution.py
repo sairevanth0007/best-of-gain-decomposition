@@ -18,7 +18,7 @@ pipeline actually selects, which is what makes the threshold interpretable.
 Reads only data/proxy_pooled.dat (shipped with the article).
 Writes analysis/results/s18_score_resolution.json and data/scoreres.dat.
 
-Used in Section 7.1 (sec:proxypooled) and Appendix D (Table 21).
+Used in Section 8 of the article; Section S15.1 of the supplement; Figure S26.
 """
 import itertools, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

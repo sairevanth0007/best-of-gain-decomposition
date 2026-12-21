@@ -33,8 +33,8 @@ Reads data/params_onepoch.dat and, where they are present, the reports of s39
 and s51.  Writes analysis/results/s65_price_intervals.json and
 data/priceci.dat.  Standard library only.
 
-Used in Section 10 (sec:ceiling), Section 11 (sec:ledger) and Section 4.2
-(sec:calibration).
+Used in Sections 4.2, 10 and 11 of the article; Sections S3, S11.1 and S14 of
+the supplement.
 """
 import json, math, os, random, sys
 

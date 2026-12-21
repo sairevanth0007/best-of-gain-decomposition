@@ -26,7 +26,7 @@ shown to be worse.
 Reads only data/params_onepoch.dat (shipped with the article).  Writes
 analysis/results/s29_size_envelope.json and data/envelope.dat.
 
-Used in Section 7.2 (sec:sizescore), its envelope table and Appendix E.
+Used in Section 9 of the article; Section S15.2 of the supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

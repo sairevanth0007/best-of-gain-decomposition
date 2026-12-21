@@ -48,7 +48,8 @@ Reads data/htraj50.dat and data/htraj_min.dat (shipped with the article) and
 the reports of s1, s2 and s25.  Writes analysis/results/s40_stop_operating.json
 and data/stoproc.dat.
 
-Used in Section 4.5 (sec:stoprule), the reporting checklist and Appendix D.
+Used in Sections 7.2 and 12 of the article; Sections S3, S4 and S15.1 of the
+supplement; Figure 5.
 """
 import json, math, os, sys
 

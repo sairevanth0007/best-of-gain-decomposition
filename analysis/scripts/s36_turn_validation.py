@@ -28,8 +28,8 @@ Reads data/htraj_min.dat and data/htraj_monitored.dat (shipped with the
 article) and the reports of s1 and s3.  Writes
 analysis/results/s36_turn_validation.json and data/turnval.dat.
 
-Used in Section 6.3 (sec:htraj), Appendix C, the reporting checklist and the
-threats section.
+Used in Sections 7.1, 7.2 and 14 of the article; Sections S4 and S15.1 of the
+supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

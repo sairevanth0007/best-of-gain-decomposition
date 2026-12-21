@@ -25,7 +25,7 @@ writes analysis/results/s79_observability_ablation.json, data/ablation.dat and
 the per-ablation ledgers under analysis/results/ablation/.  Standard library
 only.
 
-Used in Section 12.3 (sec:ablation) and Table 1.
+Used in Sections S3 and S12.1 of the supplement; Table 1.
 """
 import importlib.util, json, os, shutil, sys, tempfile
 

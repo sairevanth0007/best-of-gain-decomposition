@@ -6,6 +6,11 @@ writes its numbers to `analysis/results/` and, where a figure uses them, the
 plot data to `data/`. They have no third-party dependencies beyond the Python
 standard library, except the three figure scripts (make_figures.py, fig_ablation_patch.py
 and fig_summary_params.py), which use matplotlib.
+The "Used in" line at the top of each script names the sections, tables
+and figures of the submitted article and its supplement that use the script.
+Other section numbers in the scripts' comments refer to earlier drafts of
+the article and are kept as written.
+
 
 The scripts come in two stages. `s1` to `s10` read the supplementary archive.
 `s11` to `s81` read only the reports and plot data that the first stage wrote

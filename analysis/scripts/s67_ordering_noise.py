@@ -36,7 +36,8 @@ present, the reports of s23 and s30.  Writes
 analysis/results/s67_ordering_noise.json and data/ordnoise.dat.  Standard
 library only.
 
-Used in Section 8.2 (sec:errbudget) and Section 4.4 (sec:recovery).
+Used in Sections 4.2 and 8 of the article; Sections S3 and S14 of the
+supplement; Figure S28.
 """
 import json, math, os, sys
 

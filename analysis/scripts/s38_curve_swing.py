@@ -28,8 +28,7 @@ population, and the text says so.
 Reads data/curves.dat (shipped with the article) and the reports of s18 and
 s26.  Writes analysis/results/s38_curve_swing.json and data/curveswing.dat.
 
-Used in Section 7.3 (sec:scorebudget), the discussion and the reporting
-checklist.
+Used in Sections 8 and 13 of the article.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

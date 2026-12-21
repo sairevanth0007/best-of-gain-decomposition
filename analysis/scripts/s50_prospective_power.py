@@ -26,8 +26,8 @@ pipeline -- is the experiment the measurements point to most directly.
 Reads the reports of s20, s26, s34, s36, s37, s39, s41, s42, s46, s47 and s48.
 Writes analysis/results/s50_prospective_power.json and data/prospective.dat.
 
-Used in Appendix F (app:prospective), its table, the discussion and the
-conclusion.
+Used in Sections 13 and 15 of the article; Sections S3 and S15.3 of the
+supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -13,7 +13,7 @@ on a score would have ordered the two as full training does.
 Reads only analysis/results/s7_proxy_pooled.json and data/curves.dat.  Writes
 analysis/results/s14_size_proxy.json and data/sizeproxy.dat.
 
-Used in Section 6.2 (Table 11, Fig. 10).
+Used in Section 8 of the article; Figure S8.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

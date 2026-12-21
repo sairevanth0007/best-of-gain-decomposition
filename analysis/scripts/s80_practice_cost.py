@@ -22,7 +22,7 @@ Reads the reports of s26, s39, s41, s49, s51, s62, s73, s74, s75 and s76.
 Writes analysis/results/s80_practice_cost.json and data/practice.dat.  Standard
 library only.
 
-Used in Section 12.4 (sec:practice) and Table 2.
+Used in Sections S3 and S12.1 of the supplement; Table S34.
 """
 import json, os, sys
 

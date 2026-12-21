@@ -18,7 +18,7 @@ one that a single run cannot separate from a trend.
 Reads only data/percycle50.dat (shipped with the article).
 Writes analysis/results/s20_design_power.json and data/designpower.dat.
 
-Used in Appendix D (Table 22) and the reporting checklist.
+Used in Section 12 of the article; Sections S4 and S15.1 of the supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

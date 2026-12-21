@@ -32,8 +32,8 @@ Reads only data/budget.dat, data/yieldhump.dat, data/errorpooled.dat,
 data/designpower.dat and data/recstop.dat (shipped with the article or written
 by s25).  Writes analysis/results/s26_budget_currency.json.
 
-Used in Section 6.5 (sec:errors), Section 6.6 (sec:hump), Appendix D and
-Appendix E.
+Used in Sections 2 and 6.1 of the article; Sections S15.1 and S15.2 of the
+supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

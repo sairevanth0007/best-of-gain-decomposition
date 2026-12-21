@@ -15,7 +15,7 @@ design can produce.
 Reads only data/percycle50.dat and analysis/results/s1_heldout_trajectory.json.
 Writes analysis/results/s12_stationarity.json and data/blockbest.dat.
 
-Used in Section 5.1 and Appendix D (Table 12).
+Used in Sections S7.1 and S15.1 of the supplement.
 """
 import json, math, os, statistics as st, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

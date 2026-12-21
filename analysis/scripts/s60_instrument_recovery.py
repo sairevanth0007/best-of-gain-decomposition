@@ -54,7 +54,7 @@ coverage are checked against the frequencies they assert.
 Reads nothing.  Writes analysis/results/s60_instrument_recovery.json and
 data/recovery.dat.  Pure Python and a fixed seed, so it reproduces exactly.
 
-Used in Section 4.4 (sec:recovery), Table "recovery" and Figure "fig_recovery".
+Used in Section 4.2 of the article; Section S3 of the supplement; Figure S14.
 """
 import json, math, os, random, sys
 

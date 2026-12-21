@@ -48,8 +48,8 @@ Reads data/params_onepoch.dat (shipped with the article) and the reports of
 s13, s23, s26, s39 and s42.  Writes
 analysis/results/s48_yardstick_breakdown.json and data/breakdown.dat.
 
-Used in Section 6.10 (sec:breakdown), its table, Fig. 9, the threats section
-and the reporting checklist.
+Used in Sections 6.2 and 14 of the article; Sections S3 and S4 of the
+supplement; Figure S18.
 """
 import bisect, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

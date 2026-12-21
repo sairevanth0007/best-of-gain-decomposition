@@ -1599,7 +1599,7 @@ def fig_turncov(data,figdir,results):
     ax[1].set_yticks([0,1]); ax[1].set_yticklabels(names,fontsize=6.8)
     ax[1].set_xlim(0,max(widths)*1.22)
     ax[1].set_xlabel('width of the 95% prediction interval (cycles)')
-    ax[1].set_title('(b) the interval Appendix C could not buy with runs',fontsize=8)
+    ax[1].set_title('(b) the interval runs cannot buy (Section S15.3)',fontsize=8)
     ax[1].grid(axis='x',alpha=0.2,lw=0.4)
     gl=P['generator_level']
     ax[1].annotate('exact permutation $p$ = %.4f,\nthe design\'s floor; the cycle-%d '

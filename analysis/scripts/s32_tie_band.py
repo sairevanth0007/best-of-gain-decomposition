@@ -24,8 +24,8 @@ Reads data/params_onepoch.dat (shipped with the article) and the report of
 s18 for the resolving threshold.  Writes
 analysis/results/s32_tie_band.json and data/tieband.dat.
 
-Used in Section 7.1 (sec:funnel), Fig. 17, the reporting checklist and the
-discussion.
+Used in Sections 8 and 12 of the article; Section S4 of the supplement; Figure
+S27.
 """
 import itertools, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

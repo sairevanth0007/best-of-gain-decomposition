@@ -45,8 +45,8 @@ back to the article's point estimates for any that is absent.  Writes
 analysis/results/s71_ledger_robustness.json and data/ledgerrobust.dat.
 Standard library only.
 
-Used in Section 11.4 (sec:ledgerrobust), Section 4.4 (sec:recovery) and
-Table "ledgerrobust".
+Used in Section 4.2 of the article; Sections S3 and S11.2 of the supplement;
+Figure S10.
 """
 import json, math, os, random, sys
 

@@ -35,7 +35,8 @@ Reads data/params_onepoch.dat and the reports of s39, s62 and s51 where they are
 present.  Writes analysis/results/s75_endpoint_freebound.json,
 data/freebound.dat and data/modelclass.dat.  Standard library only.
 
-Used in Section 10.7 (sec:freebound) and Section 11 (sec:ledger).
+Used in Sections 10 and 11 of the article; Sections S3 and S10.4 of the
+supplement; Figure S39.
 """
 import json, math, os, sys
 

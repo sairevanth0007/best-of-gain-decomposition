@@ -26,8 +26,7 @@ not favour either; the direction, not the size, is what the sign test uses.
 Reads only data/h_phaseb.dat (shipped with the article).  Writes
 analysis/results/s28_probe_contamination.json and data/probecontam.dat.
 
-Used in Section 6.3 (sec:htraj), its table, the reporting checklist and the
-threats section.
+Used in Sections 7.1, 12 and 14 of the article; Section S4 of the supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

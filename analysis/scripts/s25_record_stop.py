@@ -27,7 +27,7 @@ Reads only data/percycle50.dat and analysis/results/s5_record_test.json (both
 produced earlier in this project).  Writes
 analysis/results/s25_record_stop.json and data/recstop.dat.
 
-Used in Section 6.4 (sec:stoprule), its table and the reporting checklist.
+Used in Sections 7.2 and 12 of the article; Section S4 of the supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

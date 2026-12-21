@@ -46,7 +46,8 @@ Reads only data/params_onepoch.dat, data/percycle50.dat, data/yieldhump.dat
 and the reports of s4, s13 and s26.  Writes
 analysis/results/s42_throughput_bestofn.json and data/throughput.dat.
 
-Used in Section 6.8 (Table 20, Fig. 13).
+Used in Sections 6.2 and 12 of the article; Section S3 of the supplement; Table
+2; Figure 3.
 """
 import json, math, os, random, sys
 

@@ -22,7 +22,7 @@ Reads only data/htraj50.dat, data/htraj_min.dat, data/htraj_monitored.dat and
 analysis/results/s1_heldout_trajectory.json (all shipped with the article).
 Writes analysis/results/s19_trajectory_collapse.json and data/collapse.dat.
 
-Used in Section 5.3 (sec:collapse) and Section 5.4.
+Used in Section 7.1 of the article; Figure S4.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

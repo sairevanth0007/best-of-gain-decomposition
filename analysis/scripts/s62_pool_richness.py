@@ -48,7 +48,8 @@ present, the report of s39 for the comparison.  Writes
 analysis/results/s62_pool_richness.json, data/richness.dat and
 data/endpointoos.dat.  Standard library only.
 
-Used in Section 10 (sec:ceiling) and Section 4.4 (sec:recovery).
+Used in Sections 4.2 and 10 of the article; Sections S3 and S14 of the
+supplement; Figure S31.
 """
 import json, math, os, random, sys
 

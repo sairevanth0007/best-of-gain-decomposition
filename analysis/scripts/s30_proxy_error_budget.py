@@ -36,8 +36,8 @@ Reads data/proxy_pooled.dat, data/params_full.dat, data/scoreres.dat (all
 shipped with the article) and the reports of s18 and s23.  Writes
 analysis/results/s30_proxy_error_budget.json and data/errbudget.dat.
 
-Used in Section 7.1 (sec:errbudget), its table, Fig. 16, the reporting
-checklist, Appendix D and the threats section.
+Used in Sections 8, 12 and 14 of the article; Section S15.1 of the supplement;
+Figure 6.
 """
 import itertools, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

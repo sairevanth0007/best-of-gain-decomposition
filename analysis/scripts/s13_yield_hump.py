@@ -27,7 +27,7 @@ Reads only analysis/results/s4_failure_modes.json, analysis/results/
 s6_trend_meta.json and data/params_onepoch.dat.  Writes
 analysis/results/s13_yield_hump.json and data/yieldhump.dat.
 
-Used in Section 5.6 (Table 8, Fig. 7) and Section 2.
+Used in Sections 2 and 6.1 of the article; Figure S17.
 """
 import json, math, os, statistics as st, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

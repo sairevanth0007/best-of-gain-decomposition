@@ -53,7 +53,8 @@ article) and the reports of s8 and s26.  Writes
 analysis/results/s39_sampling_ceiling.json, data/ceiling.dat and
 data/ordstat.dat.
 
-Used in Section 7.6 (sec:ceiling), Section 6.3, Appendix D and Appendix E.
+Used in Sections 6.1 and 10 of the article; Sections S3, S15.1 and S15.2 of the
+supplement; Table 2; Figures 1 and 8.
 """
 import json, math, os, random, sys
 

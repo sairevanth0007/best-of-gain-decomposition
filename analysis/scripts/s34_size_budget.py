@@ -30,8 +30,8 @@ Reads data/params_onepoch.dat (shipped with the article) and the reports of
 s17 and s26.  Writes analysis/results/s34_size_budget.json and
 data/sizebudget.dat.
 
-Used in Section 7.2 (sec:sizebudget), its table, Fig. 18, Algorithm 1, the
-reporting checklist, the discussion and the threats section.
+Used in Sections 9, 12, 13 and 14 of the article; Section S4 of the supplement;
+Figure 7.
 """
 import json, math, os, random, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

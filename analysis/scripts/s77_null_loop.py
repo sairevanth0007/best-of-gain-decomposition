@@ -29,7 +29,8 @@ Reads data/percycle50.dat and data/params_onepoch.dat.  Writes
 analysis/results/s77_null_loop.json and data/nullloop.dat.  Standard library
 only.
 
-Used in Section 6.7 (sec:nullloop).
+Used in Section 3.1 of the article; Sections S3, S7.1 and S7.3 of the
+supplement; Figure S36.
 """
 import json, math, os, random, sys
 

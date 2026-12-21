@@ -15,7 +15,7 @@ Reads only analysis/results/s6_trend_meta.json, s7_proxy_pooled.json,
 s1_heldout_trajectory.json and data/percycle50.dat.  Writes
 analysis/results/s15_equivalence.json.
 
-Used in Section 5.3, Section 5.4 and Appendix D (Table 12).
+Used in Sections 7.1 and 7.2 of the article; Section S15.1 of the supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

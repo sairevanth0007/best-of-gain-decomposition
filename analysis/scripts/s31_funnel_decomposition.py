@@ -27,8 +27,8 @@ cannot attribute, because funnel, selection protocol and run differ together.
 Reads data/proxy_pooled.dat (shipped with the article).  Writes
 analysis/results/s31_funnel_decomposition.json and data/funnel.dat.
 
-Used in Section 7.1 (sec:funnel), its table, Fig. 17, the reporting checklist,
-Appendix D and the threats section.
+Used in Sections 8, 12 and 14 of the article; Sections S4 and S15.1 of the
+supplement; Figure S27.
 """
 import itertools, json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

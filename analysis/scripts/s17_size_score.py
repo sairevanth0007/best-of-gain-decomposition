@@ -28,7 +28,7 @@ The script computes
 Reads only data/params_onepoch.dat (shipped with the article).
 Writes analysis/results/s17_size_score.json and data/sizeacc.dat.
 
-Used in Section 7.1 (sec:sizescore) and Appendix E.
+Used in Section 9 of the article; Section S15.2 of the supplement; Figure S7.
 """
 import json, math, os, random, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

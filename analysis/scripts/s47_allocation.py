@@ -51,8 +51,8 @@ Reads data/params_onepoch.dat and data/sizebudget.dat (shipped with the
 article) and the reports of s23, s26, s30, s33, s34, s39, s42 and s46.  Writes
 analysis/results/s47_allocation.json and data/alloc.dat.
 
-Used in Section 7.8 (sec:allocation), its table, Fig. 14, the discussion and
-the reporting checklist.
+Used in Sections 11.2, 12 and 13 of the article; Sections S3 and S4 of the
+supplement; Table 4; Figures 1 and S33.
 """
 import json, math, os, random, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -43,8 +43,8 @@ shipped with the article) and, where it is present, the report of s45.  Writes
 analysis/results/s64_turn_covariate.json and data/turncov.dat.  Standard
 library only.
 
-Used in Section 7.1 (sec:htraj), Section 7.2 (sec:stoprule) and
-Appendix C (app:power).
+Used in Sections 7.1 and 7.2 of the article; Sections S3, S8.1, S14 and S15.1
+of the supplement; Figure S23.
 """
 import itertools, json, math, os, sys
 

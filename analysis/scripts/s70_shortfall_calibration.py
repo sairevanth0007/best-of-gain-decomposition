@@ -52,8 +52,8 @@ data/t2corrected.dat.  Standard library only; a fixed seed, so it reproduces
 exactly.  The bootstrap dominates the runtime: about five minutes at the
 default of 40 replicates per cell.
 
-Used in Section 4.4 (sec:recovery), Section 11.1 (sec:identt2),
-Table "t2corrected" and Figure "fig_shortcal".
+Used in Sections 4.2, 11.1 and 11.2 of the article; Sections S3 and S11.2 of
+the supplement; Tables 2 and S32; Figure S10.
 """
 import json, math, os, random, statistics, sys
 

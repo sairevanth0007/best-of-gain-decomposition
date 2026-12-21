@@ -26,8 +26,8 @@ Reads only data/trend_ci.dat and data/trend_meta.dat (shipped with the
 article).  Writes analysis/results/s22_single_run_risk.json and
 data/singlerun.dat.
 
-Used in Section 6.2 (sec:singlerun), its table and figure, in the reporting
-checklist and in Appendix D (tab:trendci, tab:power).
+Used in Sections 4.2 and 12 of the article; Section S15.1 of the supplement;
+Figure S1.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

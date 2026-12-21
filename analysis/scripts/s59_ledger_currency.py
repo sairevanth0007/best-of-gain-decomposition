@@ -69,7 +69,7 @@ ledger of s51 reads this report in turn, so nothing here depends on it.  Writes
 analysis/results/s59_ledger_currency.json and data/t2sigma.dat.  Derives nothing from the raw logs: it is a reanalysis of the
 pool the article already ships.
 
-Used in Sections 3.2, 7.1 and 11, Table "currency" and Figure "fig_currency".
+Used in Section S3 of the supplement; Table 4; Figure 10.
 """
 import json, math, os, sys
 

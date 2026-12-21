@@ -36,8 +36,8 @@ Reads data/params_onepoch.dat (shipped with the article) and the reports of
 s23, s26 and s30.  Writes analysis/results/s33_selection_value.json and
 data/selvalue.dat.
 
-Used in Section 7.1 (sec:errbudget), its table, Fig. 16, the discussion and
-the reporting checklist.
+Used in Sections 8 and 13 of the article; Section S4 of the supplement; Figure
+6.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

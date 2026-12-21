@@ -12,7 +12,7 @@ gets better at the others.
 Reads only analysis/results/s4_failure_modes.json and s6_trend_meta.json.
 Writes analysis/results/s16_robustness.json and data/errorgen.dat.
 
-Used in Section 5.5 (Table 7) and Section 5.6.
+Used in Section 6.1 of the article.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

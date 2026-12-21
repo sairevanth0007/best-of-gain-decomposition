@@ -1,5 +1,5 @@
 # The analysis scripts use only the Python standard library (tested with Python 3.13.5).
-# The two figure scripts (make_figures.py, fig_ablation_patch.py) need matplotlib.
+# The three figure scripts (make_figures.py, fig_ablation_patch.py, fig_summary_params.py) need matplotlib.
 # Versions below are the exact environment the committed outputs were produced with.
 matplotlib==3.11.2
 contourpy==1.4.0

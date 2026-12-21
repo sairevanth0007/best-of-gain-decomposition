@@ -46,7 +46,7 @@ prices a non-monotone distortion of the size the data allow.
 Reads data/params_onepoch.dat and the reports of s6, s30, s39, s51 and s59.
 Writes analysis/results/s61_assumption_relaxation.json and data/relax.dat.
 
-Used in Section 3.3 (sec:relaxed) and Section 14.
+Used in Section 3.2 of the article.
 """
 import json, math, os, sys
 

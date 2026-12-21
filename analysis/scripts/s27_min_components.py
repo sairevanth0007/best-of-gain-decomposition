@@ -26,7 +26,7 @@ reader can see what they rest on.
 Reads only data/htraj_min.dat and data/htraj50.dat (shipped with the article).
 Writes analysis/results/s27_min_components.json.
 
-Used in Section 6.4 (sec:stoprule), Section 6.3 (sec:htraj) and Appendix D.
+Used in Sections 7.1 and 7.2 of the article; Section S15.1 of the supplement.
 """
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -55,8 +55,8 @@ data/ablation_strata.dat, data/ablation_components.dat, data/ablation_decomp.dat
 and data/ablation_dose.dat.  Standard library only, no GPU, no other part of the
 project.
 
-Used in Section 13 (sec:component), Table 8 and Figures 15 and 16; the long
-form is ABLATION.md.
+Used in Data and Code Availability of the article; Section S13.1 of the
+supplement; Table S35; Figure S40; the long form is ABLATION.md.
 """
 import json
 import math
