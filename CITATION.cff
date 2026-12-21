@@ -4,6 +4,8 @@ title: "Code and data for: Where Do Best-of Gains in Self-Training Come From? A 
 type: software
 license: MIT
 version: "1.0"
+doi: "10.5281/zenodo.25486905"
+date-released: "2026-12-21"
 repository-code: "https://github.com/sairevanth0007/best-of-gain-decomposition"
 authors:
   - family-names: Mulukuledu
