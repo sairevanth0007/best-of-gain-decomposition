@@ -2,7 +2,7 @@
 
 **Code, data, results and figures for the article**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25486905.svg)](https://doi.org/10.5281/zenodo.25486905)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25487709.svg)](https://doi.org/10.5281/zenodo.25487709)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue.svg)](LICENSE-DATA)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
@@ -80,8 +80,8 @@ matplotlib is needed, and only for the figures.
 ## Getting the supplementary archive
 
 The supplementary material of the article is published with the data and code
-in this repository and in the Zenodo record of release v1.0
-(https://doi.org/10.5281/zenodo.25486905). It has two
+in this repository and in the Zenodo record of release v1.1
+(https://doi.org/10.5281/zenodo.25487709). It has two
 parts, both in `supplement/`:
 
 - `supplementary.pdf`, the document with the figures and tables the article
@@ -288,7 +288,7 @@ measurements.
 ## Citation
 
 See `CITATION.cff`. Please cite the article and this archive,
-version 1.0, DOI [10.5281/zenodo.25486905](https://doi.org/10.5281/zenodo.25486905).
+version 1.1, DOI [10.5281/zenodo.25487709](https://doi.org/10.5281/zenodo.25487709).
 
 ## License
 

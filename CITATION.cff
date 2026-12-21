@@ -3,8 +3,8 @@ message: "If you use this code or data, please cite the article and this archive
 title: "Code and data for: Where Do Best-of Gains in Self-Training Come From? A Four-Term Accounting Framework"
 type: software
 license: MIT
-version: "1.0"
-doi: "10.5281/zenodo.25486905"
+version: "1.1"
+doi: "10.5281/zenodo.25487709"
 date-released: "2026-12-21"
 repository-code: "https://github.com/sairevanth0007/best-of-gain-decomposition"
 authors:
